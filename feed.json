@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-19T06:50:14Z",
-  "next_update": "2026-11-23",
+  "generated_at": "2026-11-23T06:53:27Z",
+  "next_update": "2026-11-26",
   "coverage_note": "Covers publications up to 19 November 2026. Updates run every Monday and Thursday.",
   "regions": [
     {
@@ -35,28 +35,28 @@
       "name": "European Commission / Council / Parliament",
       "region": "eu",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "eba",
       "name": "European Banking Authority (EBA)",
       "region": "eu",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "esma",
       "name": "European Securities and Markets Authority (ESMA)",
       "region": "eu",
       "url": "https://www.esma.europa.eu/press-news/esma-news",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "amla",
       "name": "Anti-Money Laundering Authority (AMLA)",
       "region": "eu",
       "url": "https://www.amla.europa.eu/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "ecb",
@@ -70,7 +70,7 @@
       "name": "HM Treasury",
       "region": "uk",
       "url": "https://www.gov.uk/government/organisations/hm-treasury",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fca",
@@ -84,14 +84,14 @@
       "name": "Bank of England / PRA",
       "region": "uk",
       "url": "https://www.bankofengland.co.uk/news",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "psr",
       "name": "Payment Systems Regulator (PSR)",
       "region": "uk",
       "url": "https://www.psr.org.uk/news-and-updates/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "congress",
@@ -105,49 +105,49 @@
       "name": "US Treasury / OFAC",
       "region": "us",
       "url": "https://home.treasury.gov/news/press-releases",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fincen",
       "name": "FinCEN",
       "region": "us",
       "url": "https://www.fincen.gov/news-room",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "occ",
       "name": "OCC",
       "region": "us",
       "url": "https://www.occ.gov/news-events/newsroom/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fed",
       "name": "Federal Reserve Board",
       "region": "us",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fdic",
       "name": "FDIC",
       "region": "us",
       "url": "https://www.fdic.gov/news/press-releases",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "sec",
       "name": "SEC",
       "region": "us",
       "url": "https://www.sec.gov/newsroom/press-releases",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "cftc",
       "name": "CFTC",
       "region": "us",
       "url": "https://www.cftc.gov/PressRoom/PressReleases",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fatf",
@@ -161,14 +161,14 @@
       "name": "Financial Stability Board (FSB)",
       "region": "global",
       "url": "https://www.fsb.org/press/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "bis",
       "name": "Bank for International Settlements (BIS)",
       "region": "global",
       "url": "https://www.bis.org/press/index.htm",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "bcbs",
@@ -182,7 +182,7 @@
       "name": "Wolfsberg Group",
       "region": "global",
       "url": "https://wolfsberg-group.org/news",
-      "status": "unreachable"
+      "status": "checked"
     }
   ],
   "trackers": [
@@ -517,13 +517,24 @@
           "done": true
         },
         {
+          "date": "2026-11-19",
+          "label": "Trilogue (18–19 Nov) ends without political agreement",
+          "done": true
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Further trilogue suggested (also 16 Dec)",
+          "done": false,
+          "approx": true
+        },
+        {
           "date": "2026-12",
           "label": "Target to conclude legislative process",
           "done": false,
           "approx": true
         }
       ],
-      "next": "The Irish Presidency is aiming for a political agreement on 18 November 2026 if possible; open issues include merchant fees and services for persons sanctioned by third countries.",
+      "next": "Further trilogues suggested for 3 and 16 December 2026; open issues include merchant acceptance exceptions, PSP remuneration, staged rollout and the holding-limit procedure. The Council seeks agreement before year-end.",
       "authorities": [
         "European Parliament",
         "Council of the EU",
@@ -550,9 +561,14 @@
           "label": "Agence Europe — negotiations intensify on digital euro (6 Nov 2026)",
           "url": "https://agenceurope.eu/en/bulletin/article/13977/18/negotiations-intensify-between-european-parliament-and-eu-council-on-digital-euro",
           "quality": "secondary"
+        },
+        {
+          "label": "Agence Europe — negotiators to meet in December (19 Nov 2026)",
+          "url": "https://agenceurope.eu/en/bulletin/article/13985/21/european-parliament-and-eu-council-negotiators-to-meet-in-december-to-finalise-digital-euro-arrangements",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-11-12"
+      "updated": "2026-11-23"
     },
     {
       "id": "uk-crypto",
@@ -1113,7 +1129,8 @@
         "The proposal envisages a 12-month implementation period after the final rule.",
         "Related: the AML rule for investment advisers is delayed to 1 January 2028, and FinCEN intends to revisit it. On 11 August 2026 FinCEN finalised a narrower Corporate Transparency Act beneficial-ownership reporting rule. This does not remove banks' CDD obligations.",
         "On 12 June 2026 FinCEN updated its Section 314(b) fact sheet to state that information sharing on fraud is covered by the safe harbour.",
-        "On 6 November 2026 FinCEN and the Fed withdrew their 2020 proposal to cut the funds-transfer recordkeeping and travel rule threshold to USD 250; the USD 3,000 threshold stays."
+        "On 6 November 2026 FinCEN and the Fed withdrew their 2020 proposal to cut the funds-transfer recordkeeping and travel rule threshold to USD 250; the USD 3,000 threshold stays.",
+        "On 17 November 2026 FinCEN proposed revising the CDD Rule: beneficial ownership would be verified at first account opening, when facts call it into question, or when risk-based ongoing CDD requires it, rather than at each new account."
       ],
       "timeline": [
         {
@@ -1127,6 +1144,17 @@
           "done": true
         },
         {
+          "date": "2026-11-17",
+          "label": "CDD Rule revision proposed",
+          "done": true
+        },
+        {
+          "date": "2027-01",
+          "label": "CDD proposal comment period closes (60 days after 19 Nov 2026 FR publication)",
+          "done": false,
+          "approx": true
+        },
+        {
           "date": "2027",
           "label": "Final rule expected",
           "done": false,
@@ -1138,14 +1166,20 @@
           "done": false
         }
       ],
-      "next": "Final rule.",
+      "next": "Final programme rule; comments on the CDD Rule proposal close in January 2027.",
       "authorities": [
         "FinCEN",
         "OCC",
         "FDIC",
-        "NCUA"
+        "NCUA",
+        "US Treasury"
       ],
       "links": [
+        {
+          "label": "FinCEN — CDD proposed rule (17 Nov 2026)",
+          "url": "https://www.fincen.gov/news/news-releases/fincen-issues-proposed-rule-strengthen-customer-due-diligence-requirements-covered-financial-institutions",
+          "quality": "primary"
+        },
         {
           "label": "Federal Register — investment adviser rule delay",
           "url": "https://www.federalregister.gov/documents/2026/01/02/2025-24184/delaying-the-effective-date-of-the-anti-money-launderingcountering-the-financing-of-terrorism",
@@ -1157,7 +1191,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-09"
+      "updated": "2026-11-23"
     },
     {
       "id": "fatf",
@@ -1256,7 +1290,8 @@
         "On 12 October 2026 the FSB sent the G20 a note on cross-border vulnerabilities and financial-stability monitoring of global stablecoin arrangements. It puts the market at about $300bn, roughly 99% pegged to the US dollar.",
         "The note says global stablecoins and national frameworks have not been tested in severe stress or insolvency. It identifies run spillovers to traditional markets and redemption concentration in multi-issuer arrangements as risks.",
         "In a letter dated 8 October 2026, FSB Chair Andrew Bailey said cross-border oversight and crisis-management arrangements for stablecoins remain immature or not yet developed. The G20 finance ministers and central bank governors met on 15 October.",
-        "The FSB also finalised practices for responsible use of AI in finance."
+        "The FSB also finalised practices for responsible use of AI in finance.",
+        "On 17 November 2026 the FSB said possible 2027 work includes a stocktake of cross-border regulatory and supervisory frameworks for stablecoins; the 2027 work programme follows in early 2027."
       ],
       "timeline": [
         {
@@ -1273,9 +1308,20 @@
           "date": "2026-10-15",
           "label": "G20 finance ministers and central bank governors meeting",
           "done": true
+        },
+        {
+          "date": "2026-11-17",
+          "label": "2027 priorities published",
+          "done": true
+        },
+        {
+          "date": "2027-03",
+          "label": "2027 work programme published",
+          "done": false,
+          "approx": true
         }
       ],
-      "next": "Continued monitoring and cross-border cooperation work.",
+      "next": "Publication of the FSB 2027 work programme (early 2027), which may include a stocktake of cross-border stablecoin frameworks.",
       "authorities": [
         "FSB",
         "G20"
@@ -1285,9 +1331,14 @@
           "label": "FSB — crypto-assets and global stablecoins",
           "url": "https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/",
           "quality": "primary"
+        },
+        {
+          "label": "FSB — priorities for 2027 (17 Nov 2026)",
+          "url": "https://www.fsb.org/2026/11/fsb-sets-out-its-priorities-for-2027/",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-11-23"
     },
     {
       "id": "bcbs-crypto",
@@ -1299,7 +1350,7 @@
       "summary": "The Basel Committee's global standard for banks' capital, liquidity and disclosure treatment of cryptoasset exposures, including tokenised assets and stablecoins. It is not self-executing: each jurisdiction implements it.",
       "points": [
         "The implementation date was 1 January 2026, alongside a Pillar 3 disclosure framework.",
-        "In November 2025 the Committee agreed to expedite a targeted review of elements of the standard. In February and May 2026 it noted progress and said an update would come later in 2026.",
+        "In November 2025 the Committee agreed to expedite a targeted review of elements of the standard. In February and May 2026 it noted progress; after its 18 November 2026 meeting it said it continues to review targeted elements, without giving a date.",
         "In the UK, the PRA is expected to consult on implementation in Q4 2026."
       ],
       "timeline": [
@@ -1319,18 +1370,28 @@
           "done": true
         },
         {
+          "date": "2026-11-18",
+          "label": "Committee meeting: review continues, no outcome announced",
+          "done": true
+        },
+        {
           "date": "2026-12",
           "label": "Update on targeted review expected",
           "done": false,
           "approx": true
         }
       ],
-      "next": "Outcome of the targeted review. The Committee said on 1 October 2026 that it expects to give an update by the end of the year; its next meeting is listed for 18 November 2026.",
+      "next": "Outcome of the targeted review (no date given after the 18 November 2026 meeting). A consultation on revised liquidity risk principles is planned for December 2026.",
       "authorities": [
         "Basel Committee (BIS)",
         "National prudential regulators"
       ],
       "links": [
+        {
+          "label": "BIS — Basel Committee meeting, 18 Nov 2026",
+          "url": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system",
+          "quality": "primary"
+        },
         {
           "label": "BIS — Basel Committee meeting, 20 May 2026",
           "url": "https://bis.org/press/p260520.htm",
@@ -1342,7 +1403,7 @@
           "quality": "primary"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-11-23"
     },
     {
       "id": "wolfsberg",
@@ -2850,19 +2911,284 @@
       "title": "OFAC designates Hezbollah-linked charity, money changer and gold-trading network",
       "summary": "OFAC designated three Lebanon-based individuals and three entities, including a Lebanese charity and a money changer's gold-trading companies in Lebanon and Turkey, for channelling funds to Hezbollah.",
       "what_changed": [
-        "Designees include the Ta'awanu Association, a southern Lebanon relief charity, and its founder; Treasury states the charity diverted donor funds to Hezbollah.",
+        "Designees include the Wa Ta'awanu Association, a southern Lebanon relief charity, and its founder; Treasury states the charity diverted donor funds to Hezbollah.",
         "Money changer Hassan Khechen and his brother Ibrahim Khechen are designated; Treasury states they moved substantial funds from the IRGC-Quds Force to Lebanon for Hezbollah through gold and cash smuggling.",
         "Entities include Gold Global Company and the Turkey-based Sankari Gold Kuyumculuk Ticaret Limited Sirketi, both described as controlled by Hassan Khechen.",
-        "Details are taken from Reuters' report; the Treasury press release could not be read on this run, so the legal authority and full identifiers are not confirmed here."
+        "Designations were made under counter-terrorism authority EO 13224; several entries carry Hizballah Financial Sanctions Regulations tags, and Treasury flags secondary-sanctions exposure for foreign financial institutions."
       ],
       "who": "US persons and financial institutions screening customers and payments, particularly money service businesses, precious-metals dealers and banks with Lebanon or Turkey exposure; charities and NPO-facing institutions.",
       "dates": "Announced 18 November 2026; effective immediately.",
       "tracker": null,
       "links": [
         {
+          "label": "US Treasury — Operation Economic Outcast targets Iran's proxy networks (sb0692)",
+          "url": "https://home.treasury.gov/news/press-releases/sb0692/",
+          "quality": "primary"
+        },
+        {
+          "label": "OFAC — recent actions, 18 Nov 2026",
+          "url": "https://ofac.treasury.gov/recent-actions/20261118",
+          "quality": "primary"
+        },
+        {
           "label": "Reuters via Al-Monitor — US sanctions Hezbollah-linked charity in push against Iran's proxies (18 Nov 2026)",
           "url": "https://www.al-monitor.com/originals/2026/11/us-sanctions-hezbollah-linked-charity-push-against-irans-proxies-treasury-says",
           "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-17-fincen-cdd-proposed-rule",
+      "region": "us",
+      "date": "2026-11-17",
+      "added": "2026-11-23",
+      "authority": "FinCEN / US Treasury",
+      "type": "Proposed rule",
+      "title": "FinCEN proposes revised Customer Due Diligence rule for covered financial institutions",
+      "summary": "FinCEN proposed amendments to the CDD Rule that would end the requirement to identify and verify legal entity customers' beneficial owners at every new account opening, codify February 2026 exceptive relief and move minimum beneficial-ownership data into the rule text.",
+      "what_changed": [
+        "Beneficial ownership would be collected and verified when a legal entity customer first opens an account, when facts reasonably call earlier information into question, or when risk-based ongoing CDD requires it; institutions may still re-verify at each opening.",
+        "Codifies FinCEN's exceptive relief FIN-2026-R001 of 13 February 2026.",
+        "Minimum data (name, date of birth, address, identifying number) moves from the optional Appendix A certification form into the rule; an ITIN would not substitute for an SSN for US beneficial owners.",
+        "Expressly permits use of third-party sources where the customer certifies accuracy; per Morrison Foerster, the 25% ownership and control prongs are unchanged.",
+        "Presented as part of implementing Executive Order 14406. Comments are due 60 days after Federal Register publication on 19 November 2026; Morrison Foerster gives 19 January 2027."
+      ],
+      "who": "Banks, broker-dealers, mutual funds, futures commission merchants and introducing brokers in commodities subject to the CDD Rule.",
+      "dates": "Announced 17 November 2026; published in the Federal Register 19 November 2026; 60-day comment period.",
+      "tracker": "bsa-reform",
+      "links": [
+        {
+          "label": "FinCEN — proposed rule to strengthen CDD requirements (17 Nov 2026)",
+          "url": "https://www.fincen.gov/news/news-releases/fincen-issues-proposed-rule-strengthen-customer-due-diligence-requirements-covered-financial-institutions",
+          "quality": "primary"
+        },
+        {
+          "label": "Federal Register — Customer Due Diligence Requirements for Covered Financial Institutions (19 Nov 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions",
+          "quality": "primary"
+        },
+        {
+          "label": "US Treasury — press release sb0691",
+          "url": "https://home.treasury.gov/news/press-releases/sb0691",
+          "quality": "primary"
+        },
+        {
+          "label": "Morrison Foerster — FinCEN proposes to codify beneficial ownership relief",
+          "url": "https://www.mofo.com/resources/insights/261120-fincen-proposes-codify-beneficial-ownership",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-bcbs-meeting-november",
+      "region": "global",
+      "date": "2026-11-18",
+      "added": "2026-11-23",
+      "authority": "Basel Committee (BIS)",
+      "type": "Committee meeting outcome",
+      "title": "Basel Committee continues cryptoasset standard review and agrees to consult on liquidity risk principles",
+      "summary": "At its 18 November 2026 meeting the Basel Committee said it continues to review targeted elements of the prudential standard for banks' cryptoasset exposures, without giving a date, and agreed to consult on targeted revisions to its 2008 liquidity risk principles.",
+      "what_changed": [
+        "No outcome or timetable was announced for the targeted review of the cryptoasset standard; the Committee had earlier indicated an update by end-2026.",
+        "A consultation on targeted revisions to the 2008 Principles for Sound Liquidity Risk Management and Supervision is planned for December 2026.",
+        "A consultation on technical amendments to the counterparty credit risk and LCR standards is scheduled for later in November 2026.",
+        "Information security and reliance on third parties are named as leading supervisory priorities, with focus on incident response, contingency planning and resilience of critical services; digital fraud was also discussed.",
+        "Details are taken from a republication of the release; the bis.org release text could not be read on this run."
+      ],
+      "who": "Internationally active banks and prudential supervisors implementing Basel standards, including the cryptoasset standard (SCO60).",
+      "dates": "Meeting 18 November 2026. Liquidity consultation planned December 2026.",
+      "tracker": "bcbs-crypto",
+      "links": [
+        {
+          "label": "BIS — Basel Committee discusses risks and vulnerabilities faced by global banking system (18 Nov 2026)",
+          "url": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system",
+          "quality": "primary"
+        },
+        {
+          "label": "EuropaWire — republication of the Basel Committee release (20 Nov 2026)",
+          "url": "https://news.europawire.eu/basel-committee-targets-cyber-resilience-and-banking-risks-as-it-advances-liquidity-guidance/eu-press-release/2026/11/20/19/12/04/189002/",
+          "quality": "lower"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-fca-pra-boe-gc26-9-cyber-resilience",
+      "region": "uk",
+      "date": "2026-11-19",
+      "added": "2026-11-23",
+      "authority": "FCA / PRA / Bank of England",
+      "type": "Guidance consultation",
+      "title": "UK regulators consult on cyber risk and resilience guidance (GC26/9) and publish AI and quantum effective practices",
+      "summary": "The FCA, PRA and Bank of England jointly consulted on guidance setting out how firms in scope of the operational resilience regime should manage cyber risk and resilience, aligned with the NCSC Cyber Assessment Framework, without new rules.",
+      "what_changed": [
+        "Guidance covers six areas: governance and risk management; identifying critical IT infrastructure and cyber risk; protecting it, including controls over third parties and supply chains; prompt detection; response and recovery; and lessons learned.",
+        "Applies to firms already within the regulators' operational resilience requirements.",
+        "Separate effective-practice documents on cyber risk relating to AI and to quantum computing were published; they are not under formal consultation, but feedback on their usefulness is invited.",
+        "Consultation closes 26 February 2027; final guidance is to follow in 2027."
+      ],
+      "who": "Banks, insurers, FMIs, payment and e-money firms and other firms in scope of UK operational resilience rules.",
+      "dates": "Published 19 November 2026; consultation closes 26 February 2027.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "FCA — UK financial watchdogs clarify cyber expectations as attacks rise (19 Nov 2026)",
+          "url": "https://www.fca.org.uk/news/press-releases/uk-financial-watchdogs-clarify-cyber-expectations-attacks-rise",
+          "quality": "primary"
+        },
+        {
+          "label": "Bank of England — cyber resilience guidance consultation and AI and quantum effective practices",
+          "url": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
+          "quality": "primary"
+        },
+        {
+          "label": "FCA — GC26/9 Cyber risk and resilience management",
+          "url": "https://www.fca.org.uk/publications/guidance-consultations/gc26-9-cyber-risk-resilience-management",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-17-hmt-five-further-ctps",
+      "region": "uk",
+      "date": "2026-11-17",
+      "added": "2026-11-23",
+      "authority": "HM Treasury",
+      "type": "Designation (statutory instrument)",
+      "title": "HM Treasury designates five further critical third parties, including Form3 and Bottomline",
+      "summary": "HM Treasury designated BlackRock Financial Management, Bloomberg, Bottomline Technologies, Broadridge Financial Solutions and Form3 UK as critical third parties, bringing the total to nine, with oversight of their systemic services by the Bank of England, PRA and FCA.",
+      "what_changed": [
+        "Second cohort of designations; the first four, cloud and technology providers, were designated in July 2026.",
+        "Oversight applies to the specific critical services provided to the UK financial sector, not to the firms as a whole.",
+        "Made by the Critical Third Parties (Designation) (Amendment) Regulations 2026 (SI 2026/1203), in force 23 November 2026 according to Digital Policy Alert; gov.uk gives no in-force date.",
+        "Includes payment infrastructure providers Form3 and Bottomline, relevant to firms' third-party and payments resilience mapping."
+      ],
+      "who": "The designated firms; banks, insurers, FMIs and payment firms relying on their services.",
+      "dates": "Announced 17 November 2026; SI 2026/1203 reported in force 23 November 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "GOV.UK — Five further Critical Third Parties designated (17 Nov 2026)",
+          "url": "https://www.gov.uk/government/news/five-further-critical-third-parties-designated",
+          "quality": "primary"
+        },
+        {
+          "label": "Digital Policy Alert — SI 2026/1203",
+          "url": "https://digitalpolicyalert.org/event/45868-hm-treasurys-critical-third-parties-designation-amendment-regulations-2026-si-20261203-designating-blackrock-bloomberg-bottomline-broadridge-and-form3-as-critical-third-parties-enter-into-force",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-ofac-se-asia-cyber-scam-designations",
+      "region": "us",
+      "date": "2026-11-19",
+      "added": "2026-11-23",
+      "authority": "US Treasury / OFAC",
+      "type": "Sanctions designations",
+      "title": "OFAC designates Cambodia-based scam compound operator and DKBA leaders under cyber sanctions",
+      "summary": "OFAC designated three individuals and two companies linked to Southeast Asian scam centres under EO 13694 as amended, in furtherance of EO 14390 on cybercrime and fraud against US persons.",
+      "what_changed": [
+        "Designated Zhao Hui, described as a Cambodia-based scam compound operator, and his companies Bei Fang Bo Lin Construction Decoration and ZHZ Investment Consulting.",
+        "Designated DKBA commander-in-chief Saw Shwe Wah and colonel Saw A One as armed-group facilitators of scam operations.",
+        "Treasury links the targets to virtual currency investment fraud against US and European victims; no digital currency addresses were listed for these designees.",
+        "Same-day OFAC action also designated drug-trafficking networks under EO 14059, issued Illicit Drugs GL 1 (wind-down) and amended Russia-related GL 131L on the Lukoil International sale."
+      ],
+      "who": "US persons and financial institutions screening customers and payments, including VASPs and institutions with Cambodia, Myanmar or Thailand exposure.",
+      "dates": "19 November 2026; effective immediately.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "US Treasury — Treasury targets cyber scam operators and armed group facilitators in Southeast Asia (sb0695)",
+          "url": "https://home.treasury.gov/news/press-releases/sb0695",
+          "quality": "primary"
+        },
+        {
+          "label": "OFAC — recent actions, 19 Nov 2026",
+          "url": "https://ofac.treasury.gov/recent-actions/20261119",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-digital-euro-trilogue-no-agreement",
+      "region": "eu",
+      "date": "2026-11-19",
+      "added": "2026-11-23",
+      "authority": "Council of the EU / European Parliament",
+      "type": "Trilogue",
+      "title": "Digital euro trilogue ends without political agreement; further rounds pencilled in for December",
+      "summary": "The trilogue held overnight on 18–19 November 2026 did not reach the political agreement targeted by the Irish Presidency. Further meetings on 3 and 16 December were suggested, with the Council seeking agreement before year-end.",
+      "what_changed": [
+        "Outstanding issues reported: exceptions to mandatory merchant acceptance, the PSP remuneration model, a staged rollout (MEPs seek a completion deadline) and the procedure for setting holding limits.",
+        "The Council wants to keep the power to set the holding-limit ceiling on an ECB recommendation.",
+        "Wording on access for persons sanctioned by third countries was reported as close to agreed.",
+        "AML provisions and cash for essential services were not discussed at this round.",
+        "Reported by Agence Europe and Table.Media; no official communiqué was found."
+      ],
+      "who": "Banks, PSPs, e-money and crypto-asset service providers that would distribute the digital euro; merchants and acquirers.",
+      "dates": "Trilogue 18–19 November 2026; next rounds suggested for 3 and 16 December 2026.",
+      "tracker": "digital-euro",
+      "links": [
+        {
+          "label": "Agence Europe — negotiators to meet in December to finalise digital euro (19 Nov 2026)",
+          "url": "https://agenceurope.eu/en/bulletin/article/13985/21/european-parliament-and-eu-council-negotiators-to-meet-in-december-to-finalise-digital-euro-arrangements",
+          "quality": "secondary"
+        },
+        {
+          "label": "Table.Media — Council and Parliament still far from agreement (20 Nov 2026)",
+          "url": "https://table.media/en/europe/news/digital-euro-the-council-and-parliament-are-still-far-from-agreement",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-uk-si-2026-1215-fmi-sandbox-enactments",
+      "region": "uk",
+      "date": "2026-11-18",
+      "added": "2026-11-23",
+      "authority": "HM Treasury / UK Parliament",
+      "type": "Statutory instrument",
+      "title": "UK widens enactments that FMI sandboxes can modify, including the Payment Services Regulations 2017",
+      "summary": "The Financial Services and Markets Act 2023 (Addition of Relevant Enactments) Regulations 2026 add further legislation to the list in FSMA 2023 s.17(3) that may be modified for FMI sandboxes established under s.13, such as the Digital Securities Sandbox.",
+      "what_changed": [
+        "Added enactments include the Payment Services Regulations 2017, the Insolvency Act 1986, the Companies Act 1989, the National Debt Act 1870 and the Finance Act 1916.",
+        "Allows sandbox arrangements to disapply or modify these provisions for participants testing new technology such as DLT-based settlement.",
+        "Made under the affirmative procedure on 18 November 2026; in force 19 November 2026."
+      ],
+      "who": "FMI sandbox participants and applicants, including firms testing tokenised securities and DLT settlement.",
+      "dates": "Made 18 November 2026; in force 19 November 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "legislation.gov.uk — SI 2026/1215",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1215/pdfs/uksi_20261215_en.pdf",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-17-fsb-priorities-2027",
+      "region": "global",
+      "date": "2026-11-17",
+      "added": "2026-11-23",
+      "authority": "FSB",
+      "type": "Work programme",
+      "title": "FSB sets out 2027 priorities, including cross-border payments and possible stablecoin framework stocktake",
+      "summary": "After its 16–17 November 2026 plenary in Basel, the FSB outlined its 2027 priorities, including progressing the G20 cross-border payments roadmap and possible further work on stablecoins, AI-related fraud and operational resilience.",
+      "what_changed": [
+        "Plenary discussed findings on stablecoins and whether further action is needed; possible 2027 work includes a stocktake of cross-border regulatory and supervisory frameworks.",
+        "Progressing the G20 Roadmap for Enhancing Cross-border Payments remains a priority.",
+        "Possible further work on the nexus between AI and fraud, and on operational resilience in the context of AI.",
+        "The finalised 2027 work programme is to be published in early 2027."
+      ],
+      "who": "G20 authorities, payment system operators and stablecoin issuers subject to national frameworks implementing FSB recommendations.",
+      "dates": "17 November 2026; 2027 work programme due early 2027.",
+      "tracker": "fsb-stablecoins",
+      "links": [
+        {
+          "label": "FSB — FSB sets out its priorities for 2027 (17 Nov 2026)",
+          "url": "https://www.fsb.org/2026/11/fsb-sets-out-its-priorities-for-2027/",
+          "quality": "primary"
         }
       ]
     }
@@ -3000,7 +3326,7 @@
       "date": "2026-11-18",
       "approx": true,
       "region": "eu",
-      "title": "Digital euro: Irish Presidency target for political agreement",
+      "title": "Digital euro: Irish Presidency target for political agreement (not reached)",
       "tracker": "digital-euro"
     },
     {
@@ -3032,6 +3358,33 @@
       "region": "global",
       "title": "FATF June 2027 plenary (21–25 Jun)",
       "tracker": "fatf"
+    },
+    {
+      "date": "2026-12-03",
+      "approx": true,
+      "region": "eu",
+      "title": "Digital euro: further trilogue suggested (also 16 Dec)",
+      "tracker": "digital-euro"
+    },
+    {
+      "date": "2026-12-31",
+      "approx": true,
+      "region": "global",
+      "title": "Basel Committee consultation on revised liquidity risk principles (December 2026)",
+      "tracker": "bcbs-crypto"
+    },
+    {
+      "date": "2027-01-19",
+      "approx": true,
+      "region": "us",
+      "title": "Comments due on FinCEN CDD Rule proposal (60 days after 19 Nov FR publication)",
+      "tracker": "bsa-reform"
+    },
+    {
+      "date": "2027-02-26",
+      "region": "uk",
+      "title": "FCA/PRA/BoE cyber resilience guidance consultation (GC26/9) closes",
+      "tracker": null
     }
   ]
 }
