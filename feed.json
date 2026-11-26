@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T06:53:27Z",
-  "next_update": "2026-11-26",
-  "coverage_note": "Covers publications up to 19 November 2026. Updates run every Monday and Thursday.",
+  "generated_at": "2026-11-26T06:54:33Z",
+  "next_update": "2026-11-30",
+  "coverage_note": "Covers publications up to 25 November 2026. Updates run every Monday and Thursday.",
   "regions": [
     {
       "id": "eu",
@@ -63,7 +63,7 @@
       "name": "European Central Bank (ECB)",
       "region": "eu",
       "url": "https://www.ecb.europa.eu/press/pr/html/index.en.html",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "hmt",
@@ -119,7 +119,7 @@
       "name": "OCC",
       "region": "us",
       "url": "https://www.occ.gov/news-events/newsroom/",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "fed",
@@ -133,7 +133,7 @@
       "name": "FDIC",
       "region": "us",
       "url": "https://www.fdic.gov/news/press-releases",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "sec",
@@ -154,7 +154,7 @@
       "name": "Financial Action Task Force (FATF)",
       "region": "global",
       "url": "https://www.fatf-gafi.org/en/publications.html",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fsb",
@@ -317,6 +317,16 @@
           "done": false
         },
         {
+          "date": "2026-11-23",
+          "label": "AMLA consults on supervisory-colleges RTS (closes 23 Dec 2026)",
+          "done": true
+        },
+        {
+          "date": "2026-11-24",
+          "label": "AMLA consults on guidelines for fine base amounts (closes 25 Feb 2027)",
+          "done": true
+        },
+        {
           "date": "2027-07-01",
           "label": "AMLA begins first selection of directly supervised entities",
           "done": false
@@ -333,7 +343,7 @@
           "approx": true
         }
       ],
-      "next": "Commission adoption of the submitted RTS as delegated acts. Further AMLA consultations on the remaining mandates.",
+      "next": "Commission adoption of the submitted RTS as delegated acts. AMLA consultations on supervisory-colleges RTS close 23 December 2026 and on fine base-amount guidelines 25 February 2027.",
       "authorities": [
         "AMLA",
         "European Commission",
@@ -356,7 +366,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-11-26"
     },
     {
       "id": "mica",
@@ -392,6 +402,11 @@
           "date": "2026-10-14",
           "label": "EBA classifies USDC as a significant EMT",
           "done": true
+        },
+        {
+          "date": "2026-11-25",
+          "label": "EBA report on EMTs and stablecoins in DeFi",
+          "done": true
         }
       ],
       "next": "Commission review of MiCA under Article 140, and the outcome of the MISP negotiations on ESMA supervision.",
@@ -417,7 +432,7 @@
           "quality": "primary"
         }
       ],
-      "updated": "2026-11-12"
+      "updated": "2026-11-26"
     },
     {
       "id": "misp",
@@ -582,7 +597,8 @@
         "On 30 June 2026 the FCA published five final policy statements: PS26/9 (admissions, disclosures and market abuse), PS26/10 (stablecoin issuance, backing assets and redemption), PS26/11 (trading platforms, intermediaries, lending, staking and custody, with CASS 17), PS26/12 (prudential) and PS26/13 (how the wider Handbook, including the Consumer Duty, applies).",
         "Stablecoin issuers may not pay holders interest or income generated from the backing-asset pool.",
         "The authorisation gateway for firms with existing UK crypto business opened on 30 September 2026 and closes on 28 February 2027.",
-        "Until the regime starts, the FCA's hold over crypto firms still comes from MLR registration and the financial promotions rules."
+        "Until the regime starts, the FCA's hold over crypto firms still comes from MLR registration and the financial promotions rules.",
+        "SI 2026/1219 excludes dealing and arranging in UK qualifying stablecoins and own-account market making, and from 10 December 2026 stops stablecoin backing arrangements being treated as e-money, CIS or AIFs."
       ],
       "timeline": [
         {
@@ -611,6 +627,16 @@
           "done": true
         },
         {
+          "date": "2026-11-18",
+          "label": "Cryptoassets (Miscellaneous Amendments) Regulations made (SI 2026/1219)",
+          "done": true
+        },
+        {
+          "date": "2026-12-10",
+          "label": "SI 2026/1219 stablecoin backing-asset provisions commence",
+          "done": false
+        },
+        {
           "date": "2027-01",
           "label": "Final DeFi guidance expected",
           "done": false,
@@ -627,7 +653,7 @@
           "done": false
         }
       ],
-      "next": "The guidance consultations close, final guidance follows in January 2027, and the FCA processes applications.",
+      "next": "Stablecoin backing-asset provisions of SI 2026/1219 commence on 10 December 2026; final DeFi and perimeter guidance follows in January 2027, and the FCA processes applications.",
       "authorities": [
         "HM Treasury",
         "FCA"
@@ -652,9 +678,14 @@
           "label": "Freshfields — the five policy statements",
           "url": "https://www.freshfields.com/en/our-thinking/briefings/2026/07/set-in-stone-five-landmark-crypto-policy-statements",
           "quality": "secondary"
+        },
+        {
+          "label": "legislation.gov.uk — Explanatory Memorandum to SI 2026/1219",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1219/pdfs/uksiem_20261219_en_001.pdf",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-11-19"
+      "updated": "2026-11-26"
     },
     {
       "id": "uk-systemic-stablecoins",
@@ -3191,6 +3222,290 @@
           "quality": "primary"
         }
       ]
+    },
+    {
+      "id": "2026-11-24-fincen-sdtm-relief",
+      "region": "us",
+      "date": "2026-11-24",
+      "authority": "FinCEN / OCC / Federal Reserve / FDIC / NCUA",
+      "type": "Exceptive relief / supervisory statement",
+      "title": "FinCEN gives SDTM filers until 30 December for BSA reports after service disruption; banking agencies pledge no enforcement",
+      "summary": "FinCEN Order FIN-2026-R002 lets institutions that file BSA reports via Secure Data Transfer Mode (SDTM), and BOI filers, submit reports due 18 November to 29 December 2026 by 30 December 2026. The federal banking agencies and NCUA issued a matching statement of supervisory policy.",
+      "what_changed": [
+        "Order issued under 31 U.S.C. 5318(a)(7) and 31 CFR 1010.970; covers institutions that used SDTM as of 18 November 2026 for reports under 31 CFR chapter X. No individual form types are named.",
+        "Separate limb: reporting companies' BOI reports and individuals' FinCEN ID updates due in the same window may also be filed by 30 December, with no SDTM condition.",
+        "OCC, Fed, FDIC and NCUA staff will take no supervisory or enforcement action (including citing violations) for late SARs and other BSA reports caused by the disruption, for the duration of FinCEN's relief.",
+        "Institutions are expected to document delayed submissions and attempted filing dates; ongoing monitoring duties continue and the FinCEN hotline for urgent SAR information is unaffected.",
+        "The order describes a service disruption without giving a cause; press reports cite Treasury confirming a cybersecurity incident involving unauthorised access to FinCEN systems."
+      ],
+      "who": "SDTM batch filers (banks, MSBs, casinos, broker-dealers and others filing BSA reports), BOI reporting companies.",
+      "dates": "Order 24 November 2026; joint statement dated 24 November (published 25 November); new deadline 30 December 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "FinCEN — Temporary, limited exceptive relief (24 Nov 2026)",
+          "url": "https://www.fincen.gov/news/news-releases/temporary-limited-exceptive-relief-certain-bank-secrecy-act-corporate-transparency-act-submissions",
+          "quality": "primary"
+        },
+        {
+          "label": "FinCEN — Order FIN-2026-R002 (PDF)",
+          "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "NCUA — Joint statement of supervisory policy for BSA reporting (Fed, FDIC, NCUA, OCC)",
+          "url": "https://ncua.gov/newsroom/press-release/2026/joint-statement-supervisory-policy-bank-secrecy-act-reporting-response-service-disruption",
+          "quality": "primary"
+        },
+        {
+          "label": "ABC News — FinCEN cybersecurity incident",
+          "url": "https://abcnews.com/US/treasurys-fincen-cybersecurity-incident-includes-unauthorized-access-systems/story?id=138432822",
+          "quality": "secondary"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "id": "2026-11-23-fincen-fta-iran-shadow-banking",
+      "region": "us",
+      "date": "2026-11-23",
+      "authority": "FinCEN / US Treasury",
+      "type": "Financial trend analysis",
+      "title": "FinCEN analysis links about $14.7bn in SAR-reported activity to potential Iranian shadow banking",
+      "summary": "A FinCEN Financial Trend Analysis of BSA reports identifies about $14.7 billion of activity between January 2025 and August 2026 potentially linked to Iranian shadow banking networks.",
+      "what_changed": [
+        "Largest corridors identified: mainland China-based banks to UAE-based banks (about $2.6bn), Singapore to UAE (about $981m) and UK to UAE (about $922m).",
+        "Flags front companies registered in the Marshall Islands and British Virgin Islands, often at addresses linked to corporate registration agents.",
+        "Activity spans shipping, trading and oil-related sectors.",
+        "Builds on FinCEN's June 2025 Iran advisory and 2026 alerts on the IRGC, commercial aviation and religious charity networks."
+      ],
+      "who": "US financial institutions with correspondent, trade-finance or MSB exposure to UAE, China, Singapore and Hong Kong counterparties.",
+      "dates": "23 November 2026; data period January 2025 to August 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "US Treasury — Treasury identifies nearly $15 billion in potential Iranian shadow banking (23 Nov 2026)",
+          "url": "https://home.treasury.gov/news/press-releases/sb0698",
+          "quality": "primary"
+        },
+        {
+          "label": "FinCEN — Financial Trend Analysis: Iran shadow banking (PDF)",
+          "url": "https://www.fincen.gov/sites/default/files/100/FTA-Iran-Shadow-Banking.pdf",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "id": "2026-11-23-ofac-iran-shadow-banking",
+      "region": "us",
+      "date": "2026-11-23",
+      "authority": "US Treasury / OFAC",
+      "type": "Sanctions designations",
+      "title": "OFAC designates 30 targets in Iranian shadow banking networks",
+      "summary": "Under Operation Economic Outcast, OFAC added 8 individuals and 22 entities, mainly Iran-based exchange houses and UAE front companies, to the SDN List.",
+      "what_changed": [
+        "Most designations under E.O. 13902 (Iran financial sector); one metals-sector designation under E.O. 13871; one entity designated under E.O. 13224 (SDGT/IFSR).",
+        "Targets include Iran-based exchange houses and 'rahbar' companies, with front companies in Dubai, Türkiye and Hong Kong.",
+        "No general licences were issued with the action."
+      ],
+      "who": "All US persons; non-US financial institutions face secondary sanctions risk for significant transactions with IFSR-tagged persons.",
+      "dates": "23 November 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "US Treasury — Operation Economic Outcast disrupts Iran's global shadow banking networks",
+          "url": "https://home.treasury.gov/news/press-releases/sb0699",
+          "quality": "primary"
+        },
+        {
+          "label": "OFAC — Recent actions: Iran-related designations (23 Nov 2026)",
+          "url": "https://ofac.treasury.gov/recent-actions/20261123",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "id": "2026-11-23-amla-colleges-rts",
+      "region": "eu",
+      "date": "2026-11-23",
+      "authority": "AMLA",
+      "type": "Consultation",
+      "title": "AMLA consults on draft RTS for AML/CFT supervisory colleges",
+      "summary": "AMLA opened two consultations on draft RTS governing AML/CFT supervisory colleges, one for the financial sector (AMLD6 Article 49(14)) and one for the non-financial sector (Article 50(13)), and published its first report on college cooperation.",
+      "what_changed": [
+        "Financial-sector colleges become mandatory where Article 49(1) thresholds are met; the lead supervisor sets meeting frequency by group risk (at least yearly for high-risk groups).",
+        "Information to be exchanged includes intended sanctions and, where permissible, FIU feedback on STR quality and quantity; third-country supervisors need an assessment and a signed agreement to join.",
+        "Would repeal the 2019 ESA Joint Guidelines on AML/CFT colleges; existing colleges carry over. Proposed application date 10 July 2027.",
+        "Non-financial draft covers lead-supervisor selection, coordinating supervisors, legal privilege safeguards and joint colleges.",
+        "Responses by 23 December 2026; public hearings on 14 December 2026."
+      ],
+      "who": "National AML/CFT supervisors of cross-border groups; indirectly, cross-border financial and non-financial groups.",
+      "dates": "Launched 23 November 2026; hearings 14 December 2026; closes 23 December 2026.",
+      "tracker": "aml-package",
+      "links": [
+        {
+          "label": "AMLA — AMLA consults on AML/CFT supervisory colleges in the EU (23 Nov 2026)",
+          "url": "https://www.amla.europa.eu/press-release-amla-consults-amlcft-supervisory-colleges-eu_en",
+          "quality": "primary"
+        },
+        {
+          "label": "AMLA — Report on cooperation in AML/CFT supervisory colleges",
+          "url": "https://www.amla.europa.eu/amla-publishes-report-cooperation-amlcft-supervisory-colleges_en",
+          "quality": "primary"
+        },
+        {
+          "label": "RegReportingDesk — AML/CFT colleges RTS consultation",
+          "url": "https://regreportingdesk.com/amla-aml-cft-supervisory-colleges-draft-rts/",
+          "quality": "lower"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "id": "2026-11-24-amla-fines-guidelines",
+      "region": "eu",
+      "date": "2026-11-24",
+      "authority": "AMLA",
+      "type": "Consultation",
+      "title": "AMLA consults on a common methodology for setting the base amount of AML/CFT fines",
+      "summary": "AMLA published draft Guidelines setting a common method for supervisors to determine the base amount of pecuniary sanctions for AML/CFT breaches, complementing its enforcement RTS on breach gravity.",
+      "what_changed": [
+        "Base amount would be set as a percentage of total annual turnover (legal persons) or gross annual income (natural persons), scaled by the gravity category of the breach.",
+        "Builds on the RTS on enforcement already submitted to the Commission, which classify breach gravity; statutory maximum fines still apply.",
+        "Public hearing 12 January 2027; consultation closes 25 February 2027 (one secondary source reports the paper itself gives 23 February).",
+        "Final guidelines planned for Q2 2027, applying to sanction proceedings opened from 10 July 2027 (per secondary source)."
+      ],
+      "who": "National AML/CFT supervisors and AMLA; firms subject to AMLR supervision.",
+      "dates": "Published 24 November 2026; hearing 12 January 2027; closes 25 February 2027.",
+      "tracker": "aml-package",
+      "links": [
+        {
+          "label": "AMLA — AMLA consults on methodology for setting AML/CFT fines",
+          "url": "https://www.amla.europa.eu/press-release-amla-consults-methodology-setting-amlcft-fines_en",
+          "quality": "primary"
+        },
+        {
+          "label": "Regulation Tomorrow — AMLA consults on methodology for setting AML/CFT fines",
+          "url": "https://www.regulationtomorrow.com/2026/11/amla-consults-on-methodology-for-setting-aml-cft-fines/",
+          "quality": "secondary"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "id": "2026-11-25-eba-stablecoins-defi",
+      "region": "eu",
+      "date": "2026-11-25",
+      "authority": "EBA",
+      "type": "Report",
+      "title": "EBA reports on the use of EMTs and other stablecoins in DeFi",
+      "summary": "The EBA published a market-monitoring report on EMTs and other selected stablecoins in decentralised finance, finding they are central to DeFi liquidity, collateral and settlement, and flagging consumer-protection and regulatory-arbitrage risks.",
+      "what_changed": [
+        "Sample covered six blockchains, four DEXs and six lending protocols, mostly June–July 2026 data; USDC is the most used MiCA-authorised EMT, while non-authorised USDT dominates overall.",
+        "The report says DeFi structures may be used to circumvent MiCA's authorisation requirement (Article 48) and the ban on interest for EMTs (Article 50), without finding that any product breaches Article 50.",
+        "Notes a data gap: CASPs are not required to report DeFi access provided on clients' behalf; repeats the EBA's September 2026 call for the Commission to consider extra requirements on CASPs offering DeFi lending access.",
+        "Monitoring report only; it creates no new guidelines or reporting templates."
+      ],
+      "who": "EMT issuers, CASPs, national competent authorities and the Commission (MiCA review).",
+      "dates": "25 November 2026.",
+      "tracker": "mica",
+      "links": [
+        {
+          "label": "EBA — The EBA examines the use of stablecoins, including EMTs, in decentralised finance (25 Nov 2026)",
+          "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-examines-use-stablecoins-including-emts-decentralised-finance",
+          "quality": "primary"
+        },
+        {
+          "label": "RegReportingDesk — EBA report on stablecoins in DeFi",
+          "url": "https://regreportingdesk.com/eba-report-stablecoins-defi-emts-casps/",
+          "quality": "lower"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "id": "2026-11-23-ecb-dlt-collateral",
+      "region": "eu",
+      "date": "2026-11-23",
+      "authority": "ECB",
+      "type": "Policy decision",
+      "title": "ECB to accept assets issued on DLT Pilot Regime platforms as Eurosystem collateral",
+      "summary": "The Governing Council approved accepting marketable assets issued on DLT platforms licensed under the DLT Pilot Regime as eligible collateral, provided they meet standard eligibility criteria and settle via an eligible CSD link on T2S.",
+      "what_changed": [
+        "Assets must meet all existing eligibility criteria and be mobilised through an eligible link to a CSD operating an eligible securities settlement system, with settlement on TARGET2-Securities.",
+        "The DLT platform must hold a DLT Pilot Regime licence and meet Eurosystem requirements on legal certainty and operational safety.",
+        "Detailed requirements are due in spring 2027, with implementation planned for June 2027.",
+        "Extends the January 2026 decision on assets issued in CSDs using DLT-based services; assets issued and settled entirely on DLT networks remain outside scope."
+      ],
+      "who": "Eurosystem counterparties, DLT market infrastructures and issuers of tokenised securities.",
+      "dates": "23 November 2026; implementation planned June 2027.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "ECB — ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral (23 Nov 2026)",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "id": "2026-11-23-hmt-pf-nra-2026",
+      "region": "uk",
+      "date": "2026-11-23",
+      "authority": "HM Treasury",
+      "type": "National risk assessment",
+      "title": "HM Treasury publishes the 2026 national risk assessment of proliferation financing",
+      "summary": "HM Treasury published an updated national risk assessment of proliferation financing, replacing the UK's first PF NRA of 2021.",
+      "what_changed": [
+        "Provides an updated assessment of UK proliferation financing risk drawing on evidence from government and non-government partners (62-page policy paper).",
+        "Relevant persons under the MLRs must assess PF risk (regulation 18A, in force since 2022) and should reflect the updated NRA in their risk assessments.",
+        "Detailed sector ratings and threat findings were not reviewed on this run; see the paper."
+      ],
+      "who": "Firms and supervisors in the UK regulated sector, particularly trade finance, correspondent banking, MSBs and cryptoasset businesses.",
+      "dates": "23 November 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "GOV.UK — National risk assessment of proliferation financing 2026",
+          "url": "https://www.gov.uk/government/publications/national-risk-assessment-of-proliferation-financing-2026",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "id": "2026-11-18-uk-si-2026-1219-crypto-amendments",
+      "region": "uk",
+      "date": "2026-11-18",
+      "authority": "HM Treasury",
+      "type": "Statutory instrument",
+      "title": "UK makes Cryptoassets (Miscellaneous Amendments) Regulations 2026, including stablecoin exclusions",
+      "summary": "SI 2026/1219 amends the UK cryptoasset regime ahead of October 2027, adding exclusions for UK qualifying stablecoins and market-making, and bringing forward provisions that stop stablecoin backing arrangements being treated as e-money, CIS or AIFs.",
+      "what_changed": [
+        "Dealing and arranging in UK qualifying stablecoins (issued by a Part 4A firm) are excluded from the regulated activities; lending and borrowing stay in scope.",
+        "New exclusions for temporary holding of UK stablecoin in a payment transaction, issuers' backing-asset arrangements, certain CSD arrangements, own-account market making and non-discretionary technical interface providers.",
+        "Issuing qualifying stablecoin becomes a controlled activity for financial promotions; excluded firms keep their AML obligations.",
+        "Regs 43, 46 and 47 (backing assets not CIS/AIF; stablecoins not e-money) commence on 10 December 2026; RAO and FPO changes commence 25 October 2027."
+      ],
+      "who": "Stablecoin issuers, cryptoasset trading platforms, custodians, payment firms using stablecoins.",
+      "dates": "Made 18 November 2026; most provisions in force 19 November 2026; regs 43, 46, 47 from 10 December 2026.",
+      "tracker": "uk-crypto",
+      "links": [
+        {
+          "label": "legislation.gov.uk — Explanatory Memorandum to SI 2026/1219",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1219/pdfs/uksiem_20261219_en_001.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "VASP Tracker — SI 2026/1219 summary",
+          "url": "https://vasptracker.com/en/news/2026-11-18-uk-makes-cryptoassets-miscellaneous-amendments-regulations-stablecoin-exclusions/",
+          "quality": "lower"
+        }
+      ],
+      "added": "2026-11-26"
     }
   ],
   "upcoming": [
@@ -3384,6 +3699,49 @@
       "date": "2027-02-26",
       "region": "uk",
       "title": "FCA/PRA/BoE cyber resilience guidance consultation (GC26/9) closes",
+      "tracker": null
+    },
+    {
+      "date": "2026-12-10",
+      "region": "uk",
+      "title": "SI 2026/1219: stablecoin backing-asset provisions commence (not e-money/CIS/AIF)",
+      "tracker": "uk-crypto"
+    },
+    {
+      "date": "2026-12-14",
+      "region": "eu",
+      "title": "AMLA public hearings on supervisory-colleges RTS",
+      "tracker": "aml-package"
+    },
+    {
+      "date": "2026-12-23",
+      "region": "eu",
+      "title": "AMLA supervisory-colleges RTS consultations close",
+      "tracker": "aml-package"
+    },
+    {
+      "date": "2026-12-30",
+      "region": "us",
+      "title": "Extended deadline for SDTM BSA filings and BOI reports (FinCEN Order FIN-2026-R002)",
+      "tracker": null
+    },
+    {
+      "date": "2027-01-12",
+      "region": "eu",
+      "title": "AMLA public hearing on fine base-amount guidelines",
+      "tracker": "aml-package"
+    },
+    {
+      "date": "2027-02-25",
+      "region": "eu",
+      "title": "AMLA consultation on fine base-amount guidelines closes",
+      "tracker": "aml-package"
+    },
+    {
+      "date": "2027-06-30",
+      "approx": true,
+      "region": "eu",
+      "title": "ECB acceptance of DLT Pilot Regime assets as collateral planned to take effect (June 2027)",
       "tracker": null
     }
   ]
