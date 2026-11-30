@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-26T06:54:33Z",
-  "next_update": "2026-11-30",
+  "generated_at": "2026-11-30T06:55:08Z",
+  "next_update": "2026-12-03",
   "coverage_note": "Covers publications up to 25 November 2026. Updates run every Monday and Thursday.",
   "regions": [
     {
@@ -91,7 +91,7 @@
       "name": "Payment Systems Regulator (PSR)",
       "region": "uk",
       "url": "https://www.psr.org.uk/news-and-updates/",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "congress",
@@ -119,7 +119,7 @@
       "name": "OCC",
       "region": "us",
       "url": "https://www.occ.gov/news-events/newsroom/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fed",
@@ -327,6 +327,11 @@
           "done": true
         },
         {
+          "date": "2026-11-26",
+          "label": "AMLA consults on Guidelines on outsourcing, reliance and third-party arrangements (closes 26 Feb 2027)",
+          "done": true
+        },
+        {
           "date": "2027-07-01",
           "label": "AMLA begins first selection of directly supervised entities",
           "done": false
@@ -343,7 +348,7 @@
           "approx": true
         }
       ],
-      "next": "Commission adoption of the submitted RTS as delegated acts. AMLA consultations on supervisory-colleges RTS close 23 December 2026 and on fine base-amount guidelines 25 February 2027.",
+      "next": "Commission adoption of the submitted RTS as delegated acts. AMLA consultations close on supervisory-colleges RTS (23 December 2026), fine base-amount guidelines (25 February 2027) and outsourcing/reliance guidelines (26 February 2027).",
       "authorities": [
         "AMLA",
         "European Commission",
@@ -364,9 +369,14 @@
           "label": "Norton Rose Fulbright — AMLA finalises key standards (1 Oct 2026)",
           "url": "https://www.regulationtomorrow.com/2026/10/amla-finalises-key-standards-for-the-private-sector/",
           "quality": "secondary"
+        },
+        {
+          "label": "AMLA — consultation on outsourcing, reliance and third-party arrangements guidelines",
+          "url": "https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-11-26"
+      "updated": "2026-11-30"
     },
     {
       "id": "mica",
@@ -3506,6 +3516,125 @@
         }
       ],
       "added": "2026-11-26"
+    },
+    {
+      "id": "2026-11-26-eu-amla-outsourcing-reliance-guidelines-consultation",
+      "region": "eu",
+      "date": "2026-11-26",
+      "authority": "AMLA",
+      "type": "Consultation",
+      "title": "AMLA consults on draft Guidelines on outsourcing, reliance on CDD and other third-party arrangements",
+      "summary": "AMLA has opened a consultation on own-initiative draft Guidelines setting a common framework for how obliged entities use third parties to support AML/CFT compliance, covering outsourcing, reliance on CDD performed by another obliged entity and other third-party arrangements.",
+      "what_changed": [
+        "Covers outsourcing under Article 18 AMLR, reliance on CDD by other obliged entities under Articles 48–49 AMLR, and other third-party arrangements, including for targeted financial sanctions evasion controls.",
+        "Sets expectations across the life cycle: initial risk assessment, written agreement, allocation of responsibilities, identification of critical functions and ongoing oversight.",
+        "Confirms that responsibility for AML/CFT compliance remains with the obliged entity; applies proportionately across financial and non-financial sectors.",
+        "Addressed to obliged entities under Article 3 AMLR and their supervisors; issued under Article 54(1) of the AMLA Regulation. AMLA seeks evidence from smaller firms and service providers on proportionality and simplification for lower-risk cases."
+      ],
+      "who": "All AMLR obliged entities (financial and non-financial) that outsource AML/CFT tasks or rely on third-party CDD; service providers; national AML/CFT supervisors.",
+      "dates": "Published 26 November 2026; public hearing 10 February 2027; comments close 26 February 2027.",
+      "tracker": "aml-package",
+      "links": [
+        {
+          "label": "AMLA — press release: consultation on draft Guidelines for reliance, outsourcing and third-party arrangements",
+          "url": "https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en",
+          "quality": "primary"
+        },
+        {
+          "label": "Norton Rose Fulbright (Regulation Tomorrow) — AMLA consults on outsourcing and reliance guidelines",
+          "url": "https://www.regulationtomorrow.com/2026/11/amla-consults-on-draft-guidelines-on-outsourcing-reliance-on-cdd-performed-by-another-obliged-entity-and-other-third-party-arrangements/",
+          "quality": "secondary"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "id": "2026-11-23-eu-commission-22nd-russia-sanctions-package-proposal",
+      "region": "eu",
+      "date": "2026-11-23",
+      "authority": "European Commission",
+      "type": "Sanctions proposal",
+      "title": "Commission proposes 22nd Russia sanctions package, extending the bank transaction ban and targeting crypto and payment networks",
+      "summary": "The Commission presented its proposed 22nd package of sanctions against Russia, which would extend the transaction ban to around 60 Russian banks and target crypto and payment networks in Russia and in third countries used for evasion. The package needs unanimous Council adoption.",
+      "what_changed": [
+        "Transaction ban extended to some 60 Russian banks, all of which would be removed from SWIFT.",
+        "Measures against crypto and payment networks used to evade sanctions, in Russia and in third countries; the Commission also announced a Crypto Sanctions Task Force.",
+        "Non-financial measures include an expanded energy-services ban, more than 70 further shadow-fleet vessels and a proposed ban on tankers insured in Russia.",
+        "The Commission statement gives no further detail on the crypto and payment measures; the legal texts were not published with it."
+      ],
+      "who": "EU banks, PSPs, CASPs and other operators screening Russia-related and third-country payment and crypto flows.",
+      "dates": "Proposed 23 November 2026; applies only once adopted by the Council (no date announced).",
+      "tracker": null,
+      "links": [
+        {
+          "label": "European Commission — Statement by President von der Leyen on the 22nd package of sanctions (STATEMENT/26/2563)",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/statement_26_2563/STATEMENT_26_2563_EN.pdf",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "id": "2026-11-23-us-cftc-staff-advisory-crypto-financial-resources",
+      "region": "us",
+      "date": "2026-11-23",
+      "authority": "CFTC",
+      "type": "Staff advisory",
+      "title": "CFTC staff say SEFs, DCMs and DCOs may count bitcoin, ether and payment stablecoins towards financial resources requirements",
+      "summary": "CFTC Staff Letter 26-31, from the Divisions of Market Oversight and Clearing and Risk, sets out how registered trading venues and clearing houses may use crypto assets to meet their financial resources requirements.",
+      "what_changed": [
+        "Bitcoin, ether and payment stablecoins may count towards the requirement to hold financial resources covering at least 12 months of operating costs, subject to haircuts.",
+        "Crypto assets are not cash or highly liquid securities under GAAP, so they cannot be used for the separate liquidity requirement.",
+        "Covers CFTC Regulations 37.1301 (SEFs), 38.1101(a) (DCMs) and 39.11(a)(2) (DCOs).",
+        "Staff guidance only: creates no new rules or rights, is not a no-action position and does not necessarily reflect the Commission's views."
+      ],
+      "who": "Swap execution facilities, designated contract markets and derivatives clearing organisations.",
+      "dates": "Issued 23 November 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "CFTC — press release 9331-26",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9331-26",
+          "quality": "primary"
+        },
+        {
+          "label": "CFTC — Staff Letter No. 26-31",
+          "url": "https://www.cftc.gov/csl/26-31/download",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "id": "2026-11-24-uk-fca-agentic-ai-approach",
+      "region": "uk",
+      "date": "2026-11-24",
+      "authority": "FCA",
+      "type": "Supervisory statement",
+      "title": "FCA publishes its approach to agentic AI, setting expectations for firms and technology providers",
+      "summary": "The FCA added an 'Our approach to Agentic AI' page to its AI hub, following a DRCF statement on personal AI agents, setting out more specific expectations for firms building or deploying agentic AI in financial services.",
+      "what_changed": [
+        "Responsibility for regulatory obligations stays with the firm and its senior managers, including where a third-party provider is used; SMFs must be able to understand, oversee and challenge the models in their area.",
+        "Firms must show they understand the systems used, their degree of autonomy, the risks and the controls needed in real time and under stress.",
+        "AI providers should help consumers understand the limits of financial information from their models through clear disclaimers backed by operational safeguards.",
+        "Technology firms and social media platforms launching agentic products in the UK must consider whether they are carrying on FCA-regulated activities. The FCA says it will update the page regularly."
+      ],
+      "who": "FCA-authorised firms using agentic AI, including in payments; technology providers and platforms offering AI agents to UK consumers.",
+      "dates": "Published 24 November 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "FCA — AI and the FCA: our approach (links to the agentic AI page)",
+          "url": "https://www.fca.org.uk/firms/innovation/ai-approach",
+          "quality": "primary"
+        },
+        {
+          "label": "Norton Rose Fulbright (Regulation Tomorrow) — New FCA webpage: our approach to agentic AI",
+          "url": "https://www.regulationtomorrow.com/2026/11/new-fca-webpage-our-approach-to-agentic-ai/",
+          "quality": "secondary"
+        }
+      ],
+      "added": "2026-11-30"
     }
   ],
   "upcoming": [
@@ -3743,6 +3872,18 @@
       "region": "eu",
       "title": "ECB acceptance of DLT Pilot Regime assets as collateral planned to take effect (June 2027)",
       "tracker": null
+    },
+    {
+      "date": "2027-02-10",
+      "region": "eu",
+      "title": "AMLA public hearing on outsourcing, reliance and third-party arrangements guidelines",
+      "tracker": "aml-package"
+    },
+    {
+      "date": "2027-02-26",
+      "region": "eu",
+      "title": "AMLA consultation on outsourcing, reliance and third-party arrangements guidelines closes",
+      "tracker": "aml-package"
     }
   ]
 }
