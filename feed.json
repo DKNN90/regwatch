@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T06:55:08Z",
-  "next_update": "2026-12-03",
+  "generated_at": "2026-12-03T06:55:36Z",
+  "next_update": "2026-12-07",
   "coverage_note": "Covers publications up to 25 November 2026. Updates run every Monday and Thursday.",
   "regions": [
     {
@@ -91,7 +91,7 @@
       "name": "Payment Systems Regulator (PSR)",
       "region": "uk",
       "url": "https://www.psr.org.uk/news-and-updates/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "congress",
@@ -192,7 +192,7 @@
       "name": "PSD3 & the Payment Services Regulation",
       "short": "PSD3 / PSR",
       "stage": "agreed",
-      "stage_label": "Council adopted at first reading — awaiting Parliament second reading",
+      "stage_label": "Council adopted at first reading — ECON backs approval; plenary pending",
       "summary": "Replaces PSD2 and the Second E-Money Directive. PSD3 (a directive, transposed nationally) covers authorisation and supervision; the PSR (a regulation, directly applicable) covers conduct of business, fraud prevention and open banking.",
       "points": [
         "Merges the payment institution and e-money institution regimes into one authorisation framework; existing licence holders will need to re-authorise.",
@@ -233,6 +233,17 @@
           "done": true
         },
         {
+          "date": "2026-12-01",
+          "label": "ECON approves second-reading recommendations to accept Council positions without amendment",
+          "done": true
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Parliament plenary second-reading vote (indicative)",
+          "done": false,
+          "approx": true
+        },
+        {
           "date": "2026-12",
           "label": "Official Journal publication expected (H2 2026, no date confirmed)",
           "done": false,
@@ -245,7 +256,7 @@
           "approx": true
         }
       ],
-      "next": "Parliament plenary vote approving the Council's first-reading positions (second reading), then signature and Official Journal publication. No plenary date had been published and no OJ publication reported as of 9 November 2026.",
+      "next": "Parliament plenary vote approving the Council's first-reading positions (indicatively 14 December 2026), then signature and Official Journal publication.",
       "authorities": [
         "European Commission",
         "Council of the EU",
@@ -277,9 +288,14 @@
           "label": "Regulation Tomorrow — Council adopts PSD3 and PSR at first reading",
           "url": "https://www.regulationtomorrow.com/2026/11/psd3-and-psr-council-of-eu-adopts-texts-at-first-reading/",
           "quality": "secondary"
+        },
+        {
+          "label": "Agence Europe — MEPs recommend final adoption of payment services package",
+          "url": "https://agenceurope.eu/en/bulletin/article/13995/24/meps-recommend-final-adoption-of-payment-services-legislative-package",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-11-09"
+      "updated": "2026-12-03"
     },
     {
       "id": "aml-package",
@@ -293,7 +309,8 @@
         "AMLA became operational on 1 July 2025. It is now writing the level-2 technical standards that sit underneath the AMLR.",
         "AMLA will directly supervise around 40 financial-sector entities. Eligibility: operating in at least six Member States with a 'high' residual risk profile.",
         "On 1 October 2026 AMLA submitted three final draft RTS to the Commission: customer due diligence (Art. 28(1) AMLR); business relationships, occasional and linked transactions (Art. 19(9)); and group-wide requirements, including third-country branches and subsidiaries (Arts. 16(4) and 17(3)). A final RTS on home–host supervisory cooperation was published the same day.",
-        "On 7 October 2026 AMLA opened a consultation on draft RTS for a central EU AML/CFT database."
+        "On 7 October 2026 AMLA opened a consultation on draft RTS for a central EU AML/CFT database.",
+        "On 30 November 2026 AMLA sent the Commission final draft ITS on a common format for suspicion reports and transaction records (applying from 2031–32) and final draft RTS on FIU cross-border sharing criteria. On 2 December it published final guidelines on business-wide risk assessment and ongoing monitoring, applying from 1 January 2028."
       ],
       "timeline": [
         {
@@ -332,6 +349,16 @@
           "done": true
         },
         {
+          "date": "2026-11-30",
+          "label": "Final draft ITS on suspicion-report format and RTS on FIU cross-border sharing sent to Commission",
+          "done": true
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Final guidelines on business-wide risk assessment and ongoing monitoring published",
+          "done": true
+        },
+        {
           "date": "2027-07-01",
           "label": "AMLA begins first selection of directly supervised entities",
           "done": false
@@ -346,6 +373,11 @@
           "label": "AMLA direct supervision begins",
           "done": false,
           "approx": true
+        },
+        {
+          "date": "2028-01-01",
+          "label": "AMLA guidelines on business-wide risk assessment and ongoing monitoring apply",
+          "done": false
         }
       ],
       "next": "Commission adoption of the submitted RTS as delegated acts. AMLA consultations close on supervisory-colleges RTS (23 December 2026), fine base-amount guidelines (25 February 2027) and outsourcing/reliance guidelines (26 February 2027).",
@@ -374,9 +406,14 @@
           "label": "AMLA — consultation on outsourcing, reliance and third-party arrangements guidelines",
           "url": "https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en",
           "quality": "primary"
+        },
+        {
+          "label": "AMLA — guidelines on assessing and monitoring money laundering risks",
+          "url": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-03"
     },
     {
       "id": "mica",
@@ -417,6 +454,11 @@
           "date": "2026-11-25",
           "label": "EBA report on EMTs and stablecoins in DeFi",
           "done": true
+        },
+        {
+          "date": "2026-12-01",
+          "label": "EBA report on stablecoin market developments",
+          "done": true
         }
       ],
       "next": "Commission review of MiCA under Article 140, and the outcome of the MISP negotiations on ESMA supervision.",
@@ -440,9 +482,14 @@
           "label": "ESMA — opinion on unauthorised stablecoins (8 Oct 2026)",
           "url": "https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-supervisory-expectations-services-related-unauthorised",
           "quality": "primary"
+        },
+        {
+          "label": "EBA — report on stablecoin market developments",
+          "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-11-26"
+      "updated": "2026-12-03"
     },
     {
       "id": "misp",
@@ -513,7 +560,8 @@
         "The Parliament's ECON committee approved the draft regulation on 23 June 2026 (43–14, one abstention).",
         "On 9 July 2026 the Parliament plenary approved a mandate to negotiate with the Council (416–169, 22 abstentions).",
         "Under the Parliament text, PSPs including banks, e-money issuers and regulated crypto-asset providers could distribute the digital euro. The digital euro would not bear interest.",
-        "The institutions aim to finish the legislative process by the end of 2026. The ECB has referred to a pilot in 2027, with possible first issuance by 2029."
+        "The institutions aim to finish the legislative process by the end of 2026. The ECB has referred to a pilot in 2027, with possible first issuance by 2029.",
+        "The ECB's progress report of 2 December 2026 confirms a pilot with Eurosystem staff and about 36 PSPs and merchants from the second half of 2027, using a 'beta' digital euro without legal tender status."
       ],
       "timeline": [
         {
@@ -544,6 +592,11 @@
         {
           "date": "2026-11-19",
           "label": "Trilogue (18–19 Nov) ends without political agreement",
+          "done": true
+        },
+        {
+          "date": "2026-12-02",
+          "label": "ECB progress report: pilot planned for H2 2027",
           "done": true
         },
         {
@@ -591,9 +644,14 @@
           "label": "Agence Europe — negotiators to meet in December (19 Nov 2026)",
           "url": "https://agenceurope.eu/en/bulletin/article/13985/21/european-parliament-and-eu-council-negotiators-to-meet-in-december-to-finalise-digital-euro-arrangements",
           "quality": "secondary"
+        },
+        {
+          "label": "ECB — digital euro progress report press release (2 Dec 2026)",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-12-03"
     },
     {
       "id": "uk-crypto",
@@ -840,9 +898,14 @@
           "label": "Regulation Tomorrow — FSM Bill second reading in the Commons",
           "url": "https://www.regulationtomorrow.com/2026/11/financial-services-and-markets-bill-second-reading-in-commons/",
           "quality": "secondary"
+        },
+        {
+          "label": "FCA — payments authorities MoU review 2026",
+          "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-12-03"
     },
     {
       "id": "uk-mlrs",
@@ -1246,7 +1309,8 @@
         "October 2026 plenary (28–30 October, Paris; first under the UK presidency of Giles Thomson): Bulgaria, Côte d'Ivoire, the DRC and Monaco removed from the grey list, no additions, leaving 18 jurisdictions. The call-for-action list is unchanged: Iran and DPRK (countermeasures), Myanmar (EDD).",
         "October 2026 plenary also adopted the US and Mexico mutual evaluations (publication expected December 2026), approved a report on scam-compound financial flows (published 5 November 2026), and launched a targeted review of jurisdictions with material virtual-asset sectors (results June and October 2027).",
         "Vietnam was warned over slow progress and Myanmar could face countermeasures; both are to be revisited in February 2027.",
-        "June 2026 plenary: Iraq and Bosnia and Herzegovina were added to the grey list, and Algeria and Namibia were removed. June also saw an update to Recommendation 6 to protect humanitarian assistance, and a consultation on R.16 payment-transparency guidance."
+        "June 2026 plenary: Iraq and Bosnia and Herzegovina were added to the grey list, and Algeria and Namibia were removed. June also saw an update to Recommendation 6 to protect humanitarian assistance, and a consultation on R.16 payment-transparency guidance.",
+        "The US mutual evaluation report was published on 1 December 2026: low effectiveness on IO.4 and IO.5, non-compliant on R.22, 23 and 28, partially compliant on R.16 and R.24, and enhanced follow-up (see US region)."
       ],
       "timeline": [
         {
@@ -1270,8 +1334,13 @@
           "done": true
         },
         {
+          "date": "2026-12-01",
+          "label": "US mutual evaluation report published; US placed in enhanced follow-up",
+          "done": true
+        },
+        {
           "date": "2026-12",
-          "label": "US and Mexico mutual evaluation reports expected to be published",
+          "label": "US and Mexico mutual evaluation reports expected to be published (US published 1 Dec)",
           "done": false,
           "approx": true
         },
@@ -1281,7 +1350,7 @@
           "done": false
         }
       ],
-      "next": "Publication of the US and Mexico MERs (expected December 2026); the February 2027 plenary will revisit Vietnam and possible countermeasures on Myanmar.",
+      "next": "Publication of the Mexico MER (expected December 2026); the February 2027 plenary will revisit Vietnam and possible countermeasures on Myanmar.",
       "authorities": [
         "FATF"
       ],
@@ -1315,9 +1384,14 @@
           "label": "FATF — Combating illicit financial flows linked to scam compounds",
           "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/combating-illicit-financial-flows-linked-to-scam-compounds.html",
           "quality": "primary"
+        },
+        {
+          "label": "FATF — Mutual Evaluation Report of the United States 2026",
+          "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-12-03"
     },
     {
       "id": "fsb-stablecoins",
@@ -3635,6 +3709,443 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-eu-amla-its-str-format",
+      "region": "eu",
+      "date": "2026-11-30",
+      "added": "2026-12-03",
+      "authority": "AMLA",
+      "type": "Final draft ITS",
+      "title": "AMLA finalises ITS setting a common EU format for suspicion reports and transaction records",
+      "summary": "AMLA submitted to the Commission final draft implementing technical standards that set a single EU format for reporting suspicions to FIUs and for providing transaction records that FIUs request.",
+      "what_changed": [
+        "Creates one EU-wide format for suspicion reports, with separate datasets for the financial and non-financial sectors; the non-financial format is simpler.",
+        "Sets standard transaction-record datasets for banking, money remittance, crypto-asset services and correspondent services.",
+        "Required fields vary with the type of obliged entity, the nature of the suspicion and answers given in related fields.",
+        "AMLA describes the ITS as a first step towards further harmonisation of FIU reporting."
+      ],
+      "who": "FIUs and all obliged entities under the AMLR, including credit and financial institutions, CASPs and remittance providers.",
+      "dates": "Transaction-record format applies from 10 July 2031; suspicion-report format from 10 July 2032. Awaits Commission adoption.",
+      "tracker": "aml-package",
+      "links": [
+        {
+          "label": "AMLA — AMLA finalises standards on a common EU format for reporting suspicions",
+          "url": "https://www.amla.europa.eu/press-release-amla-finalises-standards-common-eu-format-reporting-suspicions_en",
+          "quality": "primary"
+        },
+        {
+          "label": "Norton Rose Fulbright (Regulation Tomorrow) — AMLA final report on draft ITS",
+          "url": "https://www.regulationtomorrow.com/2026/11/amla-final-report-on-draft-its-specifying-the-format-to-be-used-for-the-reporting-of-suspicions-and-for-the-provision-of-transaction-records/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-eu-amla-rts-fiu-sharing",
+      "region": "eu",
+      "date": "2026-11-30",
+      "added": "2026-12-03",
+      "authority": "AMLA",
+      "type": "Final draft RTS",
+      "title": "AMLA finalises RTS on criteria for FIUs to share suspicion reports across borders",
+      "summary": "AMLA submitted final draft RTS to the Commission setting harmonised criteria for when a suspicion report concerns another Member State and must be passed to that state's FIU.",
+      "what_changed": [
+        "Replaces the current absence of common rules, which AMLA says leads to both under- and over-sharing between FIUs.",
+        "Selection criteria are objective and largely automatable; exchanges run through FIU.net.",
+        "Where the reporting entity operates in the other Member State under the freedom to provide services, the selection criteria alone decide; otherwise relevance criteria also apply, assessed mainly by the receiving FIU.",
+        "AMLA states the RTS create no new obligations for obliged entities."
+      ],
+      "who": "EU FIUs.",
+      "dates": "No date given for Commission adoption.",
+      "tracker": "aml-package",
+      "links": [
+        {
+          "label": "AMLA — AMLA finalises common criteria for cross-border sharing of financial intelligence",
+          "url": "https://www.amla.europa.eu/press-release-amla-finalises-common-criteria-cross-border-sharing-financial-intelligence_en",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-eu-eba-stablecoin-market-report",
+      "region": "eu",
+      "date": "2026-12-01",
+      "added": "2026-12-03",
+      "authority": "EBA",
+      "type": "Report",
+      "title": "EBA reports on stablecoin market growth and concentration, and flags areas for closer scrutiny",
+      "summary": "The EBA's monitoring report on stablecoin market developments (September 2024 to September 2026) describes fast growth and high concentration in EMTs and sets out areas for enhanced supervisory scrutiny. It sets no new requirements.",
+      "what_changed": [
+        "Counts 45 EMTs issued in the EU; USDC accounts for over 95% of observable EMT market capitalisation and euro-denominated EMTs for about 1%.",
+        "Four credit institutions issue EMTs directly; banks also take part through dedicated issuing entities and joint projects.",
+        "Flags market-data quality, reserve-asset composition and management, concentration and operational risk at service providers and blockchains, and cross-border liquidity stress in multi-issuance arrangements.",
+        "The EBA will continue monitoring and promote information exchange between competent authorities."
+      ],
+      "who": "EMT and ART issuers, including credit institutions; national competent authorities.",
+      "dates": "Published 1 December 2026.",
+      "tracker": "mica",
+      "links": [
+        {
+          "label": "EBA — report highlights rapid stablecoin market growth, concentration and need for enhanced scrutiny",
+          "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-eu-econ-psd3-psr-second-reading",
+      "region": "eu",
+      "date": "2026-12-01",
+      "added": "2026-12-03",
+      "authority": "European Parliament (ECON)",
+      "type": "Committee vote",
+      "title": "ECON recommends Parliament approve the Council's first-reading positions on PSD3 and the PSR",
+      "summary": "Parliament's ECON committee approved second-reading recommendations to accept, without amendment, the Council's first-reading positions on the Payment Services Regulation and PSD3, leaving a plenary vote before adoption.",
+      "what_changed": [
+        "PSR recommendation (rapporteur Repasi) passed 45–2; PSD3 recommendation (rapporteur Løkkegaard) passed 43–2 with 2 abstentions, as reported by Agence Europe.",
+        "The recommendations propose approving the Council positions without amendment; once plenary approves, both acts are adopted and proceed to signature and Official Journal publication.",
+        "Agence Europe reports the plenary vote is expected in mid-December; Parliament's procedure file gives an indicative date of 14 December 2026."
+      ],
+      "who": "PSPs, e-money institutions, banks and merchants.",
+      "dates": "Plenary vote indicatively 14 December 2026 (not confirmed by a Parliament press release).",
+      "tracker": "psd3-psr",
+      "links": [
+        {
+          "label": "Agence Europe — MEPs recommend final adoption of payment services package",
+          "url": "https://agenceurope.eu/en/bulletin/article/13995/24/meps-recommend-final-adoption-of-payment-services-legislative-package",
+          "quality": "secondary"
+        },
+        {
+          "label": "European Parliament Legislative Observatory — procedure file 2023/0210(COD)",
+          "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?amp=&reference=2023%2F0210%28COD%29",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-eu-amla-guidelines-bwra-monitoring",
+      "region": "eu",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "authority": "AMLA",
+      "type": "Guidelines",
+      "title": "AMLA publishes final guidelines on business-wide risk assessment and ongoing monitoring",
+      "summary": "AMLA published final guidelines under Article 10(4) AMLR on business-wide ML/TF risk assessments and under Article 26(5) AMLR on ongoing monitoring of business relationships.",
+      "what_changed": [
+        "Risk-assessment guidelines set four minimum cross-sector requirements and list information sources; assessments must be proportionate to the entity's size, nature and complexity.",
+        "Ongoing-monitoring guidelines cover detecting unusual or suspicious transactions and keeping customer information and risk assessments up to date.",
+        "From their application date they replace the corresponding EBA guidelines; AMLA and the EBA will publish a joint list of superseded EBA guidelines before 10 July 2027."
+      ],
+      "who": "All obliged entities under the AMLR.",
+      "dates": "Guidelines apply from 1 January 2028; business-wide risk assessments under them are due by 31 December 2028.",
+      "tracker": "aml-package",
+      "links": [
+        {
+          "label": "AMLA — AMLA publishes guidelines on assessing and monitoring money laundering risks",
+          "url": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-eu-ecb-digital-euro-progress",
+      "region": "eu",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "authority": "ECB",
+      "type": "Progress report",
+      "title": "ECB publishes digital euro progress report and confirms a pilot from the second half of 2027",
+      "summary": "The ECB's first progress report for the current digital euro phase covers 1 November 2025 to 31 October 2026 and notes that the legislative process is still in trilogue.",
+      "what_changed": [
+        "A pilot starts in the second half of 2027: Eurosystem staff at the ECB and 19 national central banks will use a non-legal-tender 'beta' digital euro, with about 36 PSPs and merchants taking part.",
+        "An updated interim rulebook has been completed after the assessment of more than 4,000 comments.",
+        "The ECB has selected connectivity network service providers and signed agreements with standard setters to use open payment standards.",
+        "A new call for expressions of interest on use cases has opened."
+      ],
+      "who": "PSPs and merchants preparing for the digital euro.",
+      "dates": "Pilot from H2 2027.",
+      "tracker": "digital-euro",
+      "links": [
+        {
+          "label": "ECB — press release on digital euro progress report (2 December 2026)",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-uk-payments-mou-review",
+      "region": "uk",
+      "date": "2026-11-26",
+      "added": "2026-12-03",
+      "authority": "Bank of England / FCA / PRA / PSR",
+      "type": "Statement",
+      "title": "UK payments authorities complete 2026 review of their payments MoU, leaving the text unchanged",
+      "summary": "The annual review of the memorandum of understanding between the Bank of England, FCA, PRA and PSR on payments concluded that no changes to the MoU are needed; supporting guidance on each authority's remit has been updated.",
+      "what_changed": [
+        "The MoU text is unchanged; the guidance on each authority's remit, objectives and key workstreams is updated.",
+        "The review cites joint work on the future regime for stablecoin issuers regulated by more than one authority and on the Payments Vision Delivery Committee.",
+        "It notes the Government's decision to consolidate the PSR into the FCA."
+      ],
+      "who": "Payment system operators, PSPs and stablecoin issuers regulated by more than one UK authority.",
+      "dates": "Published 26 November 2026.",
+      "tracker": "uk-payments-reform",
+      "links": [
+        {
+          "label": "FCA — payments authorities MoU review 2026",
+          "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-uk-boe-fpc-operational-resilience",
+      "region": "uk",
+      "date": "2026-11-26",
+      "added": "2026-12-03",
+      "authority": "Bank of England (FPC)",
+      "type": "Policy record",
+      "title": "FPC sets out operational resilience priorities, including minimum payment services and agentic AI in payments",
+      "summary": "The Financial Policy Committee's November 2026 record (meeting of 19 November) calls for sustained investment in operational resilience and sets out work on critical payment services, a planned Systemic Resilience Council and agentic AI in payments.",
+      "what_changed": [
+        "The Bank is working with industry to define the minimum payments and market activities that must continue or be restored after severe disruption, starting with retail and wholesale payments and sterling rates markets.",
+        "All firms are expected to maintain credible back-up and substitution arrangements for vital services.",
+        "The Bank intends to establish a Systemic Resilience Council with senior industry members; no start date is given.",
+        "For consumer AI agents in payments, the FPC says delegated authority needs clear limits and that accountability, liability, redress and traceability need prompt attention.",
+        "It names an orderly move to quantum-resistant cryptography as an immediate priority, citing NCSC milestones of 2028, 2031 and 2035."
+      ],
+      "who": "Banks, FMIs, payment firms and critical third parties.",
+      "dates": "Published 26 November 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "Bank of England — Financial Policy Committee record, November 2026",
+          "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
+          "quality": "primary"
+        },
+        {
+          "label": "Slaughter and May — Financial regulation weekly bulletin, 26 November 2026",
+          "url": "https://www.slaughterandmay.com/insights/financial-regulation-weekly-bulletin/financial-regulation-weekly-bulletin-26-november-2026/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-uk-fca-personal-ai-agents",
+      "region": "uk",
+      "date": "2026-11-30",
+      "added": "2026-12-03",
+      "authority": "FCA",
+      "type": "Good and poor practice",
+      "title": "FCA publishes good and poor practice on personal AI agents, covering payment consent, open banking and liability",
+      "summary": "Following its agentic AI approach page of 24 November, the FCA published illustrative good and poor practice for firms and providers whose AI agents act for consumers. The FCA says it creates no new requirements.",
+      "what_changed": [
+        "Agent providers must assess whether their activity is regulated, for example payment initiation, account information or advice, and hold the relevant permissions.",
+        "Consumers should consent to each payment with the amount and payee confirmed; firms should not apply SCA in a way that disregards evidence the customer would not consent.",
+        "Data access should go through regulated open banking rather than agents using customers' login credentials.",
+        "Firms remain responsible under the Consumer Duty and should verify an agent's mandate, log agent activity, maintain fraud and AML controls, and document and disclose liability."
+      ],
+      "who": "FCA-regulated firms in payments, banking and investments, and technology firms offering consumer AI agents.",
+      "dates": "Published late November 2026; the FCA says it will add examples over time.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "FCA — good and poor practice: personal AI agents",
+          "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
+          "quality": "primary"
+        },
+        {
+          "label": "Norton Rose Fulbright (Regulation Tomorrow) — FCA good and poor practice guide on personal AI agents",
+          "url": "https://www.regulationtomorrow.com/2026/12/fca-good-and-poor-practice-guide-on-personal-ai-agents/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-uk-psr-card-scheme-financial-reporting",
+      "region": "uk",
+      "date": "2026-12-01",
+      "added": "2026-12-03",
+      "authority": "PSR",
+      "type": "Policy statement / specific direction",
+      "title": "PSR directs Mastercard and Visa to submit annual regulatory financial statements on UK card operations",
+      "summary": "As a remedy from its market review of card scheme and processing fees, the PSR issued PS26/3 and Specific Direction 24 requiring Mastercard and Visa to prepare annual Regulatory Financial Statements covering their UK card operations.",
+      "what_changed": [
+        "Both schemes must produce annual Regulatory Financial Statements on their UK card business, including UK profitability information.",
+        "The first submission covers 2024 to 2026; annual submissions follow.",
+        "The PSR says the aim is to close the data gaps that prevented firm conclusions on UK scheme margins in its market review."
+      ],
+      "who": "Mastercard and Visa.",
+      "dates": "First Regulatory Financial Statements due by 1 December 2027.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "PSR — PSR requires greater transparency from Mastercard and Visa",
+          "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/psr-requires-greater-transparency-from-mastercard-and-visa/",
+          "quality": "primary"
+        },
+        {
+          "label": "PSR — PS26/3 final decision: regulatory financial reporting remedy",
+          "url": "https://www.psr.org.uk/publications/policy-statements/ps263-market-review-of-card-scheme-and-processing-fees-final-decision-regulatory-financial-reporting-remedy/",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-uk-boe-rtgs-chaps-update",
+      "region": "uk",
+      "date": "2026-12-01",
+      "added": "2026-12-03",
+      "authority": "Bank of England",
+      "type": "Report",
+      "title": "Bank of England RTGS and CHAPS annual update sets timelines for settlement hours, access and synchronisation",
+      "summary": "The Bank's 2026 annual update on RTGS and CHAPS restates earlier decisions and gives timelines for extended settlement hours, non-bank access to safeguarding facilities and the synchronisation service.",
+      "what_changed": [
+        "The response to the May 2026 consultation on near-24x7 settlement is expected in early 2027; no decision has been taken.",
+        "CHAPS opening at 01:30 from September 2027 is reconfirmed; Purpose Codes become mandatory for all CHAPS payments from November 2027.",
+        "The Bank will decide on non-bank PSP access to overnight safeguarding facilities after the FCA's safeguarding regime is reviewed, around end-2027.",
+        "Further detail on the synchronisation framework is due in 2027, with a live service targeted for 2028."
+      ],
+      "who": "RTGS and CHAPS participants and non-bank PSPs.",
+      "dates": "Early 2027 (24x7 response); September 2027 (01:30 opening); November 2027 (mandatory Purpose Codes); 2028 (synchronisation).",
+      "tracker": null,
+      "links": [
+        {
+          "label": "Bank of England — RTGS and CHAPS annual update 2026",
+          "url": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-uk-russia-designations-a7",
+      "region": "uk",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "authority": "UK Government (FCDO) / OFSI",
+      "type": "Sanctions",
+      "title": "UK designates 17 Russia-related targets, with correspondent banking and payment-processing restrictions on an A7-linked entity",
+      "summary": "Sixteen entities and one individual were added under the Russia regime, covering the space, ICT and procurement sectors; one entity linked to A7 LLC also faces correspondent banking and payment-processing restrictions.",
+      "what_changed": [
+        "All 17 targets are subject to an asset freeze, trust services sanctions and director disqualification; the individual is also subject to a travel ban.",
+        "Maison du Commerce du Togo is designated for its association with A7 LLC and also faces internet services sanctions and restrictions on correspondent banking and payment processing, extending to entities it owns or controls.",
+        "No removals or amendments were made in the notice."
+      ],
+      "who": "All UK persons; banks and PSPs for screening, correspondent banking and payment processing.",
+      "dates": "Effective 2 December 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "UK Government — Sanctions notice, Russia, 2 December 2026",
+          "url": "https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-us-fatf-mer",
+      "region": "us",
+      "date": "2026-12-01",
+      "added": "2026-12-03",
+      "authority": "FATF / APG / CFATF",
+      "type": "Mutual evaluation report",
+      "title": "FATF publishes 2026 mutual evaluation of the US, placing it in enhanced follow-up",
+      "summary": "The fifth-round mutual evaluation of the US, adopted at the October 2026 plenary, rates the US high or substantial on nine of eleven effectiveness outcomes but low on preventive measures and beneficial ownership transparency.",
+      "what_changed": [
+        "Effectiveness: high on IO.2, 8, 9 and 11; substantial on IO.1, 3, 6, 7 and 10; low on IO.4 (preventive measures) and IO.5 (legal persons and arrangements).",
+        "Technical compliance: non-compliant on R.22, 23 and 28 (DNFBPs); partially compliant on R.16 (wire transfers) and R.24 (legal persons), among others; largely compliant on R.15 (new technologies/VASPs).",
+        "The report says CTA implementing rules exclude domestic companies and US persons from beneficial ownership reporting and that state registries generally do not collect it.",
+        "Lawyers, accountants, TCSPs and real estate agents remain outside comprehensive AML/CFT obligations, as does a subset of investment advisers.",
+        "The US is in enhanced follow-up, with Key Recommended Actions to complete within three years."
+      ],
+      "who": "US authorities; implications for DNFBPs, investment advisers and beneficial ownership policy.",
+      "dates": "Published 1 December 2026; on-site visit March 2026.",
+      "tracker": "fatf",
+      "links": [
+        {
+          "label": "FATF — Mutual Evaluation Report of the United States 2026",
+          "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html",
+          "quality": "primary"
+        },
+        {
+          "label": "PYMNTS — FATF presses US on corporate transparency gaps",
+          "url": "https://www.pymnts.com/cybersecurity/2026/global-watchdog-fatf-presses-united-states-corporate-transparency-gaps/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-us-fed-fednow-intermediaries",
+      "region": "us",
+      "date": "2026-12-01",
+      "added": "2026-12-03",
+      "authority": "Federal Reserve Board",
+      "type": "Final rule",
+      "title": "Fed finalises rule allowing banks and credit unions to use intermediaries for FedNow transfers, including cross-border",
+      "summary": "The Board finalised its April 2026 proposal so that FedNow participants can send transfers through intermediaries, including correspondents handling the international leg of a cross-border payment.",
+      "what_changed": [
+        "Previously a FedNow transfer could involve only the two US participating institutions; intermediaries are now permitted.",
+        "Allows FedNow participants to work with correspondent banks on the international part of cross-border payments.",
+        "Reported as consistent with the April 2026 proposal to amend Regulation J."
+      ],
+      "who": "US banks and credit unions participating in FedNow.",
+      "dates": "Effective 30 days after Federal Register publication (publication date not confirmed).",
+      "tracker": null,
+      "links": [
+        {
+          "label": "Federal Reserve — 2026 press releases (1 Dec: final rule on FedNow intermediaries)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
+          "quality": "primary"
+        },
+        {
+          "label": "Federal Register — April 2026 proposal (Regulation J)",
+          "url": "https://www.federalregister.gov/documents/2026/04/10/2026-06996/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the",
+          "quality": "primary"
+        },
+        {
+          "label": "PYMNTS — Federal Reserve unlocks FedNow for instant cross-border payments",
+          "url": "https://www.pymnts.com/news/cross-border-payments/2026/federal-reserve-unlocks-fednow-for-instant-cross-border-payments/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-us-fincen-311-ubl-uae",
+      "region": "us",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "authority": "FinCEN / OFAC",
+      "type": "Proposed rule (section 311)",
+      "title": "FinCEN proposes section 311 fifth special measure against United Bank Limited's UAE branches over Iranian shadow banking",
+      "summary": "FinCEN found United Bank Limited UAE to be a foreign financial institution of primary money laundering concern for facilitating Iranian shadow banking and proposed barring it from US correspondent banking; OFAC designated a UBL UAE employee the same day.",
+      "what_changed": [
+        "Proposed 31 CFR 1010.669 would prohibit covered financial institutions from opening or maintaining correspondent or payable-through accounts for or on behalf of UBL UAE.",
+        "Covered institutions would need reasonable due diligence to prevent indirect access via foreign banks' correspondent accounts, including notifying foreign correspondents using FinCEN model text.",
+        "Scope is limited to UBL's seven UAE branches (Dubai, Abu Dhabi, Sharjah); UBL in Pakistan and elsewhere is excluded.",
+        "FinCEN cites 18 possible Iranian front companies moving over USD 775m through UBL UAE accounts since January 2024.",
+        "OFAC designated Omer Farooq Butt under the Iran programme (EO 13902)."
+      ],
+      "who": "US banks and other covered financial institutions with correspondent relationships.",
+      "dates": "Comments due 30 days after Federal Register publication (docket FINCEN-2026-0331); not yet published when checked.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "FinCEN — Operation Economic Outcast targets UAE branches of Pakistan-based bank",
+          "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank",
+          "quality": "primary"
+        },
+        {
+          "label": "FinCEN — NPRM: United Bank Limited",
+          "url": "https://www.fincen.gov/sites/default/files/100/United-Bank-Ltd-NPRM.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "OFAC — recent actions, 2 December 2026",
+          "url": "https://ofac.treasury.gov/recent-actions/20261202",
+          "quality": "primary"
+        }
+      ]
     }
   ],
   "upcoming": [
@@ -3671,10 +4182,97 @@
       "tracker": "uk-crypto"
     },
     {
+      "date": "2026-11-18",
+      "approx": true,
+      "region": "eu",
+      "title": "Digital euro: Irish Presidency target for political agreement (not reached)",
+      "tracker": "digital-euro"
+    },
+    {
+      "date": "2026-11-18",
+      "region": "global",
+      "title": "Basel Committee meeting (update on cryptoasset standard review expected by year-end)",
+      "tracker": "bcbs-crypto"
+    },
+    {
+      "date": "2026-11-27",
+      "region": "eu",
+      "title": "Nominations close for the European Tokenisation Standards Group",
+      "tracker": null
+    },
+    {
+      "date": "2026-12-01",
+      "region": "us",
+      "title": "FATF mutual evaluation report of the US published",
+      "tracker": "fatf"
+    },
+    {
+      "date": "2026-12-03",
+      "approx": true,
+      "region": "eu",
+      "title": "Digital euro: further trilogue suggested (also 16 Dec)",
+      "tracker": "digital-euro"
+    },
+    {
+      "date": "2026-12-07",
+      "region": "eu",
+      "title": "ECON vote on MISP compromise amendments (reported by Agence Europe)",
+      "tracker": "misp"
+    },
+    {
+      "date": "2026-12-10",
+      "region": "us",
+      "title": "FinCEN section 9714 special measure on MEXC Global takes effect",
+      "tracker": null
+    },
+    {
+      "date": "2026-12-10",
+      "region": "uk",
+      "title": "SI 2026/1219: stablecoin backing-asset provisions commence (not e-money/CIS/AIF)",
+      "tracker": "uk-crypto"
+    },
+    {
+      "date": "2026-12-14",
+      "region": "eu",
+      "title": "AMLA public hearings on supervisory-colleges RTS",
+      "tracker": "aml-package"
+    },
+    {
+      "date": "2026-12-14",
+      "approx": true,
+      "region": "eu",
+      "title": "Parliament plenary second-reading vote on PSD3 and PSR (indicative)",
+      "tracker": "psd3-psr"
+    },
+    {
+      "date": "2026-12-14",
+      "region": "us",
+      "title": "Comments close on CFTC Regulation CTX and CAM proposals",
+      "tracker": "cftc-crypto"
+    },
+    {
+      "date": "2026-12-16",
+      "region": "us",
+      "title": "Comments due on proposed interagency third-party risk management guidance",
+      "tracker": null
+    },
+    {
+      "date": "2026-12-23",
+      "region": "eu",
+      "title": "AMLA supervisory-colleges RTS consultations close",
+      "tracker": "aml-package"
+    },
+    {
       "date": "2026-12-24",
       "region": "uk",
       "title": "FCA Financial Crime Guide consultation closes",
       "tracker": "uk-crypto"
+    },
+    {
+      "date": "2026-12-30",
+      "region": "us",
+      "title": "Extended deadline for SDTM BSA filings and BOI reports (FinCEN Order FIN-2026-R002)",
+      "tracker": null
     },
     {
       "date": "2026-12-31",
@@ -3700,15 +4298,28 @@
     {
       "date": "2026-12-31",
       "approx": true,
-      "region": "us",
-      "title": "FATF mutual evaluation report of the US expected to be published (December 2026)",
-      "tracker": "fatf"
+      "region": "global",
+      "title": "Basel Committee consultation on revised liquidity risk principles (December 2026)",
+      "tracker": "bcbs-crypto"
+    },
+    {
+      "date": "2027-01-12",
+      "region": "eu",
+      "title": "AMLA public hearing on fine base-amount guidelines",
+      "tracker": "aml-package"
     },
     {
       "date": "2027-01-18",
       "region": "us",
       "title": "GENIUS Act and OCC final rule take effect",
       "tracker": "genius"
+    },
+    {
+      "date": "2027-01-19",
+      "approx": true,
+      "region": "us",
+      "title": "Comments due on FinCEN CDD Rule proposal (60 days after 19 Nov FR publication)",
+      "tracker": "bsa-reform"
     },
     {
       "date": "2027-01-31",
@@ -3718,10 +4329,40 @@
       "tracker": "uk-crypto"
     },
     {
+      "date": "2027-02-10",
+      "region": "eu",
+      "title": "AMLA public hearing on outsourcing, reliance and third-party arrangements guidelines",
+      "tracker": "aml-package"
+    },
+    {
       "date": "2027-02-12",
       "region": "uk",
       "title": "Bank of England consultation on tokenised collateral at CCPs closes",
       "tracker": null
+    },
+    {
+      "date": "2027-02-22",
+      "region": "global",
+      "title": "FATF February 2027 plenary (22–26 Feb): Vietnam and Myanmar to be revisited",
+      "tracker": "fatf"
+    },
+    {
+      "date": "2027-02-25",
+      "region": "eu",
+      "title": "AMLA consultation on fine base-amount guidelines closes",
+      "tracker": "aml-package"
+    },
+    {
+      "date": "2027-02-26",
+      "region": "uk",
+      "title": "FCA/PRA/BoE cyber resilience guidance consultation (GC26/9) closes",
+      "tracker": null
+    },
+    {
+      "date": "2027-02-26",
+      "region": "eu",
+      "title": "AMLA consultation on outsourcing, reliance and third-party arrangements guidelines closes",
+      "tracker": "aml-package"
     },
     {
       "date": "2027-02-28",
@@ -3730,10 +4371,24 @@
       "tracker": "uk-crypto"
     },
     {
-      "date": "2027-02-22",
+      "date": "2027-04-30",
+      "approx": true,
+      "region": "uk",
+      "title": "RPIB Blueprint for future retail payments infrastructure handed to the Delivery Company (spring 2027)",
+      "tracker": "uk-payments-reform"
+    },
+    {
+      "date": "2027-06-21",
       "region": "global",
-      "title": "FATF February 2027 plenary (22–26 Feb): Vietnam and Myanmar to be revisited",
+      "title": "FATF June 2027 plenary (21–25 Jun)",
       "tracker": "fatf"
+    },
+    {
+      "date": "2027-06-30",
+      "approx": true,
+      "region": "eu",
+      "title": "ECB acceptance of DLT Pilot Regime assets as collateral planned to take effect (June 2027)",
+      "tracker": null
     },
     {
       "date": "2027-07-01",
@@ -3754,135 +4409,21 @@
       "tracker": "uk-crypto"
     },
     {
+      "date": "2027-12-01",
+      "region": "uk",
+      "title": "First Mastercard/Visa Regulatory Financial Statements due to the PSR (2024–2026)",
+      "tracker": null
+    },
+    {
       "date": "2028-01-01",
       "region": "us",
       "title": "FinCEN investment adviser AML rule effective (delayed)",
       "tracker": "bsa-reform"
     },
     {
-      "date": "2027-04-30",
-      "approx": true,
-      "region": "uk",
-      "title": "RPIB Blueprint for future retail payments infrastructure handed to the Delivery Company (spring 2027)",
-      "tracker": "uk-payments-reform"
-    },
-    {
-      "date": "2026-11-18",
-      "approx": true,
+      "date": "2028-01-01",
       "region": "eu",
-      "title": "Digital euro: Irish Presidency target for political agreement (not reached)",
-      "tracker": "digital-euro"
-    },
-    {
-      "date": "2026-11-18",
-      "region": "global",
-      "title": "Basel Committee meeting (update on cryptoasset standard review expected by year-end)",
-      "tracker": "bcbs-crypto"
-    },
-    {
-      "date": "2026-11-27",
-      "region": "eu",
-      "title": "Nominations close for the European Tokenisation Standards Group",
-      "tracker": null
-    },
-    {
-      "date": "2026-12-10",
-      "region": "us",
-      "title": "FinCEN section 9714 special measure on MEXC Global takes effect",
-      "tracker": null
-    },
-    {
-      "date": "2026-12-16",
-      "region": "us",
-      "title": "Comments due on proposed interagency third-party risk management guidance",
-      "tracker": null
-    },
-    {
-      "date": "2027-06-21",
-      "region": "global",
-      "title": "FATF June 2027 plenary (21–25 Jun)",
-      "tracker": "fatf"
-    },
-    {
-      "date": "2026-12-03",
-      "approx": true,
-      "region": "eu",
-      "title": "Digital euro: further trilogue suggested (also 16 Dec)",
-      "tracker": "digital-euro"
-    },
-    {
-      "date": "2026-12-31",
-      "approx": true,
-      "region": "global",
-      "title": "Basel Committee consultation on revised liquidity risk principles (December 2026)",
-      "tracker": "bcbs-crypto"
-    },
-    {
-      "date": "2027-01-19",
-      "approx": true,
-      "region": "us",
-      "title": "Comments due on FinCEN CDD Rule proposal (60 days after 19 Nov FR publication)",
-      "tracker": "bsa-reform"
-    },
-    {
-      "date": "2027-02-26",
-      "region": "uk",
-      "title": "FCA/PRA/BoE cyber resilience guidance consultation (GC26/9) closes",
-      "tracker": null
-    },
-    {
-      "date": "2026-12-10",
-      "region": "uk",
-      "title": "SI 2026/1219: stablecoin backing-asset provisions commence (not e-money/CIS/AIF)",
-      "tracker": "uk-crypto"
-    },
-    {
-      "date": "2026-12-14",
-      "region": "eu",
-      "title": "AMLA public hearings on supervisory-colleges RTS",
-      "tracker": "aml-package"
-    },
-    {
-      "date": "2026-12-23",
-      "region": "eu",
-      "title": "AMLA supervisory-colleges RTS consultations close",
-      "tracker": "aml-package"
-    },
-    {
-      "date": "2026-12-30",
-      "region": "us",
-      "title": "Extended deadline for SDTM BSA filings and BOI reports (FinCEN Order FIN-2026-R002)",
-      "tracker": null
-    },
-    {
-      "date": "2027-01-12",
-      "region": "eu",
-      "title": "AMLA public hearing on fine base-amount guidelines",
-      "tracker": "aml-package"
-    },
-    {
-      "date": "2027-02-25",
-      "region": "eu",
-      "title": "AMLA consultation on fine base-amount guidelines closes",
-      "tracker": "aml-package"
-    },
-    {
-      "date": "2027-06-30",
-      "approx": true,
-      "region": "eu",
-      "title": "ECB acceptance of DLT Pilot Regime assets as collateral planned to take effect (June 2027)",
-      "tracker": null
-    },
-    {
-      "date": "2027-02-10",
-      "region": "eu",
-      "title": "AMLA public hearing on outsourcing, reliance and third-party arrangements guidelines",
-      "tracker": "aml-package"
-    },
-    {
-      "date": "2027-02-26",
-      "region": "eu",
-      "title": "AMLA consultation on outsourcing, reliance and third-party arrangements guidelines closes",
+      "title": "AMLA guidelines on business-wide risk assessment and ongoing monitoring apply",
       "tracker": "aml-package"
     }
   ]
