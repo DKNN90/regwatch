@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T06:55:36Z",
-  "next_update": "2026-12-07",
-  "coverage_note": "Covers publications up to 25 November 2026. Updates run every Monday and Thursday.",
+  "generated_at": "2026-12-07T06:50:55Z",
+  "next_update": "2026-12-10",
+  "coverage_note": "Covers publications up to 6 December 2026. Updates run every Monday and Thursday.",
   "regions": [
     {
       "id": "eu",
@@ -133,7 +133,7 @@
       "name": "FDIC",
       "region": "us",
       "url": "https://www.fdic.gov/news/press-releases",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "sec",
@@ -147,14 +147,14 @@
       "name": "CFTC",
       "region": "us",
       "url": "https://www.cftc.gov/PressRoom/PressReleases",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "fatf",
       "name": "Financial Action Task Force (FATF)",
       "region": "global",
       "url": "https://www.fatf-gafi.org/en/publications.html",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "fsb",
@@ -378,6 +378,12 @@
           "date": "2028-01-01",
           "label": "AMLA guidelines on business-wide risk assessment and ongoing monitoring apply",
           "done": false
+        },
+        {
+          "date": "2028",
+          "label": "AMLA final draft RTS on central contact points due to the Commission",
+          "done": false,
+          "approx": true
         }
       ],
       "next": "Commission adoption of the submitted RTS as delegated acts. AMLA consultations close on supervisory-colleges RTS (23 December 2026), fine base-amount guidelines (25 February 2027) and outsourcing/reliance guidelines (26 February 2027).",
@@ -413,7 +419,7 @@
           "quality": "primary"
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-07"
     },
     {
       "id": "mica",
@@ -621,6 +627,11 @@
       ],
       "links": [
         {
+          "label": "ECB — MoU with the EPC on digital euro standards, 3 Dec 2026",
+          "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261203.en.html",
+          "quality": "primary"
+        },
+        {
           "label": "Banca d'Italia — Parliament opens negotiations (9 Jul 2026)",
           "url": "https://www.bancaditalia.it/media/notizia/the-european-parliament-decided-to-open-negotiations-on-the-digital-euro-regulation/",
           "quality": "primary"
@@ -651,7 +662,7 @@
           "quality": "primary"
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-07"
     },
     {
       "id": "uk-crypto",
@@ -1465,7 +1476,7 @@
       "summary": "The Basel Committee's global standard for banks' capital, liquidity and disclosure treatment of cryptoasset exposures, including tokenised assets and stablecoins. It is not self-executing: each jurisdiction implements it.",
       "points": [
         "The implementation date was 1 January 2026, alongside a Pillar 3 disclosure framework.",
-        "In November 2025 the Committee agreed to expedite a targeted review of elements of the standard. In February and May 2026 it noted progress; after its 18 November 2026 meeting it said it continues to review targeted elements, without giving a date.",
+        "In November 2025 the Committee agreed to expedite a targeted review of elements of the standard. It noted progress in February and May 2026; on 3 December 2026 it said the review continues and that it expects to give an update in Q1 2027 (previously end-2026).",
         "In the UK, the PRA is expected to consult on implementation in Q4 2026."
       ],
       "timeline": [
@@ -1490,18 +1501,28 @@
           "done": true
         },
         {
-          "date": "2026-12",
-          "label": "Update on targeted review expected",
+          "date": "2026-12-03",
+          "label": "Committee says review continues; update now expected in Q1 2027",
+          "done": true
+        },
+        {
+          "date": "2027-03",
+          "label": "Update on targeted review expected (Q1 2027)",
           "done": false,
           "approx": true
         }
       ],
-      "next": "Outcome of the targeted review (no date given after the 18 November 2026 meeting). A consultation on revised liquidity risk principles is planned for December 2026.",
+      "next": "Update on the targeted review, expected in Q1 2027. A consultation on revised liquidity risk principles was planned for December 2026 and had not been published by 7 December.",
       "authorities": [
         "Basel Committee (BIS)",
         "National prudential regulators"
       ],
       "links": [
+        {
+          "label": "BIS — Basel Committee review of cryptoasset standard, 3 Dec 2026",
+          "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+          "quality": "primary"
+        },
         {
           "label": "BIS — Basel Committee meeting, 18 Nov 2026",
           "url": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system",
@@ -1518,7 +1539,7 @@
           "quality": "primary"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-12-07"
     },
     {
       "id": "wolfsberg",
@@ -1624,6 +1645,171 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-03-bcbs-crypto-review-q1",
+      "region": "global",
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "authority": "Basel Committee (BIS)",
+      "type": "Statement",
+      "title": "Basel Committee pushes update on its cryptoasset standard review to Q1 2027",
+      "summary": "The Committee says it is still reviewing targeted elements of the prudential standard for banks' cryptoasset exposures (SCO60) and now expects to give an update in the first quarter of 2027.",
+      "what_changed": [
+        "No decision was taken and no amended text was published; the standard as implemented from 1 January 2026 is unchanged.",
+        "The Committee had said in October 2026 that it expected to provide an update by the end of 2026.",
+        "The release does not identify which elements are under review or give any revised implementation timetable."
+      ],
+      "who": "Internationally active banks and prudential authorities in Basel Committee member jurisdictions.",
+      "dates": "Update expected in Q1 2027.",
+      "tracker": "bcbs-crypto",
+      "links": [
+        {
+          "label": "BIS — Basel Committee review of cryptoasset standard, 3 Dec 2026",
+          "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+          "quality": "primary"
+        },
+        {
+          "label": "BIS — Basel Committee meeting, 1 Oct 2026",
+          "url": "https://www.bis.org/media-releases/20261001-basel-committee-meets-advance-supervisory-and-regulatory-initiatives-and-discuss-risks-and",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-bis-bulletin-141-stablecoins",
+      "region": "global",
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "authority": "BIS",
+      "type": "Report",
+      "title": "BIS Bulletin examines foreign demand for dollar stablecoins and effects on US markets",
+      "summary": "BIS Bulletin No 141 estimates that most dollar stablecoin holdings sit outside the US and analyses how stablecoin growth affects US Treasury bill yields and the dollar.",
+      "what_changed": [
+        "Cites estimates that roughly two thirds to three quarters of dollar stablecoin holdings are held outside the US, mainly in emerging market and developing economies.",
+        "Finds that stablecoin growth lowers US T-bill yields and tends to strengthen the dollar, with effects fading within a few weeks, similar to foreign capital inflows.",
+        "Notes that for emerging market and developing economies these holdings can represent a shift out of local currency. The bulletin is analysis and makes no formal policy recommendation."
+      ],
+      "who": "Policymakers and supervisors monitoring stablecoins and cross-border capital flows.",
+      "dates": "Published 3 December 2026.",
+      "tracker": "fsb-stablecoins",
+      "links": [
+        {
+          "label": "BIS Bulletin No 141 — Foreign demand for stablecoins and the US dollar",
+          "url": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-amla-ccp-findings",
+      "region": "eu",
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "authority": "AMLA",
+      "type": "Report",
+      "title": "AMLA publishes findings on how the Central Contact Point framework works in practice",
+      "summary": "AMLA reviewed the use of central contact points by EMIs, PSPs and CASPs operating cross-border through agents or distributors in host Member States, as groundwork for future RTS under AMLD6.",
+      "what_changed": [
+        "AMLA finds the framework generally effective but implemented unevenly, with differing national interpretations and a need for greater legal clarity.",
+        "The evidence comes from two 2026 surveys, one of national supervisors and one of obliged entities.",
+        "The findings will inform RTS on central contact points under Article 41(2) of Directive (EU) 2024/1640; AMLA expects to submit final draft RTS to the Commission in 2028."
+      ],
+      "who": "E-money institutions, payment service providers and CASPs with establishments in host Member States, and national AML/CFT supervisors.",
+      "dates": "Final draft RTS expected in 2028; no consultation opened yet.",
+      "tracker": "aml-package",
+      "links": [
+        {
+          "label": "AMLA — findings on the Central Contact Point framework",
+          "url": "https://www.amla.europa.eu/amla-publishes-findings-central-contact-point-framework_en",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-ecb-epc-mou-digital-euro",
+      "region": "eu",
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "authority": "ECB",
+      "type": "Statement",
+      "title": "ECB and European Payments Council agree to reuse EPC standards for digital euro payments",
+      "summary": "The ECB and the EPC signed a memorandum of understanding under which selected EPC standards would be reused for digital euro payments, if a digital euro is issued.",
+      "what_changed": [
+        "The standards covered are the EPC QR-code payment standard (in-store, online and mobile) and Verification of Payee.",
+        "The ECB is still assessing whether the SEPA Request-to-Pay scheme could also be reused; no timetable is given.",
+        "The ECB links the arrangement to the proposed digital euro Regulation's aim of relying on existing standards to limit costs for PSPs and merchants."
+      ],
+      "who": "PSPs and merchants in the euro area, contingent on adoption of the digital euro legislation and issuance.",
+      "dates": "No implementation dates given.",
+      "tracker": "digital-euro",
+      "links": [
+        {
+          "label": "ECB — MoU with the European Payments Council on digital euro standards",
+          "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261203.en.html",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-fca-cp26-42",
+      "region": "uk",
+      "date": "2026-12-04",
+      "added": "2026-12-07",
+      "authority": "FCA",
+      "type": "Consultation",
+      "title": "FCA quarterly consultation CP26/42 updates complaints-data template for payment and e-money firms",
+      "summary": "Quarterly Consultation Paper No 54 includes a chapter amending the DISP 1 Annex 1B complaints-data publication template, following the earlier decision to bring payment services and e-money firms within complaints publication requirements.",
+      "what_changed": [
+        "Chapter 5 proposes changes to the DISP 1 Annex 1B template used for firm-level complaints data publication, following CP25/13 and PS25/19.",
+        "The change reflects the extension of complaints publication to payment institutions and e-money institutions.",
+        "Other chapters cover CCP rulebook consequentials, perimeter guidance in PERG and short selling, outside RegWatch's scope."
+      ],
+      "who": "Payment institutions, e-money institutions and other firms that report and publish complaints data.",
+      "dates": "Comments on chapters 2–5 due 11 January 2027.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "FCA — CP26/42 Quarterly Consultation Paper No 54",
+          "url": "https://www.fca.org.uk/publications/consultation-papers/cp26-42-quarterly-consultation-paper-no-54",
+          "quality": "primary"
+        },
+        {
+          "label": "Regulation Tomorrow — FCA Quarterly Consultation No 54",
+          "url": "https://www.regulationtomorrow.com/2026/12/fca-quarterly-consultation-no-54/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-fincen-mexc-extension",
+      "region": "us",
+      "date": "2026-12-04",
+      "added": "2026-12-07",
+      "authority": "FinCEN",
+      "type": "Special measure (order)",
+      "title": "FinCEN delays effective date of section 9714 order on MEXC Global to 9 January 2027",
+      "summary": "FinCEN amended its 6 November 2026 order prohibiting covered financial institutions from certain transmittals of funds involving the MEXC Global crypto exchange, moving the effective date by 30 days.",
+      "what_changed": [
+        "The effective date moves from 10 December 2026 to 9 January 2027; the substance of the prohibition is unchanged.",
+        "The original order (91 FR 72420) named MEXC Global a primary money laundering concern in connection with Russian illicit finance under section 9714 of the Combating Russian Money Laundering Act.",
+        "The amended order gives no reason for the delay; it notes that MEXC or others may submit relevant information to FinCEN. Federal Register publication is pending."
+      ],
+      "who": "Covered US financial institutions handling transmittals of funds involving MEXC Global.",
+      "dates": "New effective date 9 January 2027.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "FinCEN — extends effective date of MEXC Global order",
+          "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/",
+          "quality": "primary"
+        },
+        {
+          "label": "FinCEN — amended order (PDF)",
+          "url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
+          "quality": "primary"
+        }
+      ]
+    },
     {
       "id": "2026-10-23-fca-fincrime-guide",
       "region": "uk",
@@ -4191,7 +4377,7 @@
     {
       "date": "2026-11-18",
       "region": "global",
-      "title": "Basel Committee meeting (update on cryptoasset standard review expected by year-end)",
+      "title": "Basel Committee meeting (cryptoasset standard review update later moved to Q1 2027)",
       "tracker": "bcbs-crypto"
     },
     {
@@ -4218,12 +4404,6 @@
       "region": "eu",
       "title": "ECON vote on MISP compromise amendments (reported by Agence Europe)",
       "tracker": "misp"
-    },
-    {
-      "date": "2026-12-10",
-      "region": "us",
-      "title": "FinCEN section 9714 special measure on MEXC Global takes effect",
-      "tracker": null
     },
     {
       "date": "2026-12-10",
@@ -4303,6 +4483,18 @@
       "tracker": "bcbs-crypto"
     },
     {
+      "date": "2027-01-09",
+      "region": "us",
+      "title": "FinCEN section 9714 special measure on MEXC Global takes effect (delayed from 10 Dec)",
+      "tracker": null
+    },
+    {
+      "date": "2027-01-11",
+      "region": "uk",
+      "title": "FCA CP26/42 (Quarterly Consultation No 54) closes for chapters 2–5",
+      "tracker": null
+    },
+    {
       "date": "2027-01-12",
       "region": "eu",
       "title": "AMLA public hearing on fine base-amount guidelines",
@@ -4369,6 +4561,13 @@
       "region": "uk",
       "title": "FCA crypto gateway window for existing firms closes",
       "tracker": "uk-crypto"
+    },
+    {
+      "date": "2027-03-31",
+      "approx": true,
+      "region": "global",
+      "title": "Basel Committee update on cryptoasset standard targeted review (Q1 2027)",
+      "tracker": "bcbs-crypto"
     },
     {
       "date": "2027-04-30",
