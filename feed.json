@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T06:50:55Z",
-  "next_update": "2026-12-10",
+  "generated_at": "2026-12-10T06:54:27Z",
+  "next_update": "2026-12-14",
   "coverage_note": "Covers publications up to 6 December 2026. Updates run every Monday and Thursday.",
   "regions": [
     {
@@ -133,7 +133,7 @@
       "name": "FDIC",
       "region": "us",
       "url": "https://www.fdic.gov/news/press-releases",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "sec",
@@ -147,14 +147,14 @@
       "name": "CFTC",
       "region": "us",
       "url": "https://www.cftc.gov/PressRoom/PressReleases",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fatf",
       "name": "Financial Action Task Force (FATF)",
       "region": "global",
       "url": "https://www.fatf-gafi.org/en/publications.html",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fsb",
@@ -359,6 +359,11 @@
           "done": true
         },
         {
+          "date": "2026-12-07",
+          "label": "Commission updates EU high-risk third countries list (C(2026) 8860) under AMLD4",
+          "done": true
+        },
+        {
           "date": "2027-07-01",
           "label": "AMLA begins first selection of directly supervised entities",
           "done": false
@@ -375,15 +380,15 @@
           "approx": true
         },
         {
-          "date": "2028-01-01",
-          "label": "AMLA guidelines on business-wide risk assessment and ongoing monitoring apply",
-          "done": false
-        },
-        {
           "date": "2028",
           "label": "AMLA final draft RTS on central contact points due to the Commission",
           "done": false,
           "approx": true
+        },
+        {
+          "date": "2028-01-01",
+          "label": "AMLA guidelines on business-wide risk assessment and ongoing monitoring apply",
+          "done": false
         }
       ],
       "next": "Commission adoption of the submitted RTS as delegated acts. AMLA consultations close on supervisory-colleges RTS (23 December 2026), fine base-amount guidelines (25 February 2027) and outsourcing/reliance guidelines (26 February 2027).",
@@ -419,7 +424,7 @@
           "quality": "primary"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-10"
     },
     {
       "id": "mica",
@@ -503,12 +508,13 @@
       "name": "Market Integration & Supervision Package (ESMA supervision)",
       "short": "MISP",
       "stage": "proposal",
-      "stage_label": "Proposal — co-legislators setting positions",
+      "stage_label": "ECON position adopted — plenary mandate and trilogues next",
       "summary": "A Commission legislative package (4 December 2025) to deepen capital-markets integration. It would give ESMA direct supervision of certain market infrastructure and crypto firms.",
       "points": [
         "The Commission proposed that ESMA directly supervise all MiCA-authorised CASPs, as well as significant CCPs, CSDs and trading venues.",
         "The Council's position, agreed at ECOFIN on 9 October 2026, limits ESMA's CASP supervision to the most significant CASPs and supports a two-year transition for ESMA to take on new tasks.",
-        "A draft compromise in the European Parliament takes a similar 'significant CASPs only' approach. It adds an option for other CASPs to choose direct ESMA supervision."
+        "A draft compromise in the European Parliament takes a similar 'significant CASPs only' approach. It adds an option for other CASPs to choose direct ESMA supervision.",
+        "ECON position (7 Dec 2026): ESMA direct supervision of significant CASPs and other key market infrastructures; EMT multi-issuance allowed subject to reserves in each jurisdiction and equal redemption rights; DLT Pilot Regime threshold raised to EUR 300bn."
       ],
       "timeline": [
         {
@@ -527,13 +533,18 @@
           "done": true
         },
         {
+          "date": "2026-12-07",
+          "label": "ECON adopts reports on the master regulation, master directive and SFR",
+          "done": true
+        },
+        {
           "date": "2027",
           "label": "Trilogue negotiations expected",
           "done": false,
           "approx": true
         }
       ],
-      "next": "The Parliament adopts its position; trilogues follow.",
+      "next": "Announcement of Parliament's negotiating mandate in plenary (December session), then trilogues with the Council.",
       "authorities": [
         "European Commission",
         "Council of the EU",
@@ -541,6 +552,11 @@
         "ESMA"
       ],
       "links": [
+        {
+          "label": "European Parliament — Economics committee backs EU-level supervision, 7 Dec 2026",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration",
+          "quality": "primary"
+        },
         {
           "label": "Norton Rose Fulbright — Council position on MISP (9 Oct 2026)",
           "url": "https://www.regulationtomorrow.com/2026/10/council-adopts-key-elements-of-negotiating-position-on-misp/",
@@ -552,22 +568,23 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-12-10"
     },
     {
       "id": "digital-euro",
       "region": "eu",
       "name": "Digital euro regulation",
       "short": "Digital euro",
-      "stage": "consultation",
-      "stage_label": "In trilogue",
+      "stage": "agreed",
+      "stage_label": "Provisional agreement reached 10 Dec 2026 — formal adoption pending",
       "summary": "The legal framework for a retail central bank digital currency issued by the ECB, usable online and offline and distributed by PSPs. It is part of the 'single currency package' alongside a regulation on the legal tender of cash.",
       "points": [
         "The Parliament's ECON committee approved the draft regulation on 23 June 2026 (43–14, one abstention).",
         "On 9 July 2026 the Parliament plenary approved a mandate to negotiate with the Council (416–169, 22 abstentions).",
         "Under the Parliament text, PSPs including banks, e-money issuers and regulated crypto-asset providers could distribute the digital euro. The digital euro would not bear interest.",
         "The institutions aim to finish the legislative process by the end of 2026. The ECB has referred to a pilot in 2027, with possible first issuance by 2029.",
-        "The ECB's progress report of 2 December 2026 confirms a pilot with Eurosystem staff and about 36 PSPs and merchants from the second half of 2027, using a 'beta' digital euro without legal tender status."
+        "The ECB's progress report of 2 December 2026 confirms a pilot with Eurosystem staff and about 36 PSPs and merchants from the second half of 2027, using a 'beta' digital euro without legal tender status.",
+        "Provisional agreement (10 Dec 2026): ECB sets holding limits within a Council-fixed ceiling; basic services free for consumers; capped merchant and inter-PSP fees; offline payments; merchants have 18 months from first issuance to accept at physical points of sale."
       ],
       "timeline": [
         {
@@ -607,18 +624,29 @@
         },
         {
           "date": "2026-12-03",
-          "label": "Further trilogue suggested (also 16 Dec)",
+          "label": "Further trilogue suggested (not confirmed whether held)",
           "done": false,
           "approx": true
         },
         {
+          "date": "2026-12-10",
+          "label": "Provisional political agreement on the single currency package after trilogue of 9–10 Dec",
+          "done": true
+        },
+        {
           "date": "2026-12",
-          "label": "Target to conclude legislative process",
+          "label": "Target to conclude legislative process (political agreement reached 10 Dec)",
+          "done": true,
+          "approx": true
+        },
+        {
+          "date": "2027",
+          "label": "Formal adoption by Council and Parliament; ECB pilot expected",
           "done": false,
           "approx": true
         }
       ],
-      "next": "Further trilogues suggested for 3 and 16 December 2026; open issues include merchant acceptance exceptions, PSP remuneration, staged rollout and the holding-limit procedure. The Council seeks agreement before year-end.",
+      "next": "Technical finalisation of the agreed texts, then endorsement and formal adoption by the Council and Parliament (no dates given). The ECB then decides on first issuance; a pilot is expected in 2027.",
       "authorities": [
         "European Parliament",
         "Council of the EU",
@@ -626,6 +654,11 @@
         "ECB"
       ],
       "links": [
+        {
+          "label": "Council — agreement on digital euro and cash safeguards, 10 Dec 2026",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "quality": "primary"
+        },
         {
           "label": "ECB — MoU with the EPC on digital euro standards, 3 Dec 2026",
           "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261203.en.html",
@@ -662,7 +695,7 @@
           "quality": "primary"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-10"
     },
     {
       "id": "uk-crypto",
@@ -712,8 +745,8 @@
         },
         {
           "date": "2026-12-10",
-          "label": "SI 2026/1219 stablecoin backing-asset provisions commence",
-          "done": false
+          "label": "Stablecoin backing-arrangement exclusions (regs 43, 46, 47 of SI 2026/102) commence, as brought forward by SI 2026/1219",
+          "done": true
         },
         {
           "date": "2027-01",
@@ -732,7 +765,7 @@
           "done": false
         }
       ],
-      "next": "Stablecoin backing-asset provisions of SI 2026/1219 commence on 10 December 2026; final DeFi and perimeter guidance follows in January 2027, and the FCA processes applications.",
+      "next": "Final DeFi and perimeter guidance in January 2027; FCA Financial Crime Guide consultation closes 24 December 2026; the gateway window for existing firms closes 28 February 2027.",
       "authorities": [
         "HM Treasury",
         "FCA"
@@ -762,9 +795,14 @@
           "label": "legislation.gov.uk — Explanatory Memorandum to SI 2026/1219",
           "url": "https://www.legislation.gov.uk/uksi/2026/1219/pdfs/uksiem_20261219_en_001.pdf",
           "quality": "primary"
+        },
+        {
+          "label": "legislation.gov.uk — The Cryptoassets Regulations 2026 (SI 2026/102)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/102/data.htm",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-11-26"
+      "updated": "2026-12-10"
     },
     {
       "id": "uk-systemic-stablecoins",
@@ -836,7 +874,7 @@
       "name": "PSR consolidation into the FCA & payments reform",
       "short": "PSR → FCA",
       "stage": "consultation",
-      "stage_label": "Bill before Parliament",
+      "stage_label": "Bill in Commons Committee stage",
       "summary": "The government is abolishing the Payment Systems Regulator and moving its functions into the FCA. In parallel, it is consulting on bringing the Payment Services Regulations 2017 and E-Money Regulations 2011 into the FSMA framework.",
       "points": [
         "On 21 April 2026 HM Treasury confirmed that the PSR's objectives and powers, including the designation regime and powers under the Interchange Fee Regulation, will transfer to the FCA in substance.",
@@ -877,13 +915,18 @@
           "done": true
         },
         {
+          "date": "2026-11-24",
+          "label": "Commons Public Bill Committee stage begins (sittings 24 Nov, 26 Nov, 3–4 Dec)",
+          "done": true
+        },
+        {
           "date": "2027-04",
           "label": "RPIB Blueprint handed to the Delivery Company (spring 2027)",
           "done": false,
           "approx": true
         }
       ],
-      "next": "Commons Committee stage of the Bill (no date announced), and HM Treasury's response to the modernisation consultation.",
+      "next": "Completion of Commons Committee stage of the Financial Services and Markets Bill (no end date confirmed), then report stage; HM Treasury's response to the Modernising Payment Services consultation.",
       "authorities": [
         "HM Treasury",
         "FCA",
@@ -914,9 +957,14 @@
           "label": "FCA — payments authorities MoU review 2026",
           "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
           "quality": "primary"
+        },
+        {
+          "label": "UK Parliament — Financial Services and Markets Bill [HL]: Commons Committee stage",
+          "url": "https://bills.parliament.uk/bills/4129/stages/21315",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-10"
     },
     {
       "id": "uk-mlrs",
@@ -1163,13 +1211,23 @@
           "date": "2026-10-20",
           "label": "Comment period closes",
           "done": true
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Broker-dealer net capital and custody proposal for crypto assets (Release 34-107081)",
+          "done": true
         }
       ],
-      "next": "The SEC reviews comments ahead of a final rule, and proposes the trading, custody and broker-dealer rules.",
+      "next": "The SEC reviews comments on Regulation Crypto Assets ahead of a final rule; comments on the broker-dealer crypto proposal are due 60 days after Federal Register publication; trading proposals to follow.",
       "authorities": [
         "SEC"
       ],
       "links": [
+        {
+          "label": "SEC — Press release 2026-126, 8 Dec 2026",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+          "quality": "primary"
+        },
         {
           "label": "SEC — Commissioner Uyeda statement on Regulation Crypto Assets",
           "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-regulation-crypto-assets-081826",
@@ -1186,7 +1244,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-12-10"
     },
     {
       "id": "cftc-crypto",
@@ -1350,6 +1408,11 @@
           "done": true
         },
         {
+          "date": "2026-12-07",
+          "label": "Key Principles on the risk-based approach published after first Strategic Dialogue",
+          "done": true
+        },
+        {
           "date": "2026-12",
           "label": "US and Mexico mutual evaluation reports expected to be published (US published 1 Dec)",
           "done": false,
@@ -1361,7 +1424,7 @@
           "done": false
         }
       ],
-      "next": "Publication of the Mexico MER (expected December 2026); the February 2027 plenary will revisit Vietnam and possible countermeasures on Myanmar.",
+      "next": "Publication of the Mexico MER (expected December 2026; Mexican press reports 17 December, not confirmed by the FATF); the February 2027 plenary will revisit Vietnam and possible countermeasures on Myanmar.",
       "authorities": [
         "FATF"
       ],
@@ -1400,9 +1463,14 @@
           "label": "FATF — Mutual Evaluation Report of the United States 2026",
           "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html",
           "quality": "primary"
+        },
+        {
+          "label": "FATF — Key Principles on the risk-based approach, 7 Dec 2026",
+          "url": "https://www.fatf-gafi.org/en/news/strategic-dialogue-2026.html",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-10"
     },
     {
       "id": "fsb-stablecoins",
@@ -1506,18 +1574,28 @@
           "done": true
         },
         {
+          "date": "2026-12-08",
+          "label": "Consultation on targeted review of liquidity risk principles published (closes 8 Mar 2027)",
+          "done": true
+        },
+        {
           "date": "2027-03",
           "label": "Update on targeted review expected (Q1 2027)",
           "done": false,
           "approx": true
         }
       ],
-      "next": "Update on the targeted review, expected in Q1 2027. A consultation on revised liquidity risk principles was planned for December 2026 and had not been published by 7 December.",
+      "next": "Update on the cryptoasset standard's targeted review, expected in Q1 2027. Comments on the separate liquidity risk principles consultation close on 8 March 2027.",
       "authorities": [
         "Basel Committee (BIS)",
         "National prudential regulators"
       ],
       "links": [
+        {
+          "label": "Basel Committee — Consultation on liquidity risk principles (PDF), 8 Dec 2026",
+          "url": "https://www.bis.org/publications/202611-consultation-liquidity-targeted-review-principles-sound-liquidity-risk-management-and-supervision.pdf",
+          "quality": "primary"
+        },
         {
           "label": "BIS — Basel Committee review of cryptoasset standard, 3 Dec 2026",
           "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
@@ -1539,7 +1617,7 @@
           "quality": "primary"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-10"
     },
     {
       "id": "wolfsberg",
@@ -1806,6 +1884,11 @@
         {
           "label": "FinCEN — amended order (PDF)",
           "url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "Federal Register — MEXC Global special measure: extension of effective date (8 Dec 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global",
           "quality": "primary"
         }
       ]
@@ -4313,7 +4396,7 @@
         "OFAC designated Omer Farooq Butt under the Iran programme (EO 13902)."
       ],
       "who": "US banks and other covered financial institutions with correspondent relationships.",
-      "dates": "Comments due 30 days after Federal Register publication (docket FINCEN-2026-0331); not yet published when checked.",
+      "dates": "Published in the Federal Register on 4 December 2026 (91 FR 79594, docket FINCEN-2026-0331); comments due 4 January 2027.",
       "tracker": null,
       "links": [
         {
@@ -4330,8 +4413,338 @@
           "label": "OFAC — recent actions, 2 December 2026",
           "url": "https://ofac.treasury.gov/recent-actions/20261202",
           "quality": "primary"
+        },
+        {
+          "label": "Federal Register — Proposal of special measure regarding United Bank Limited UAE",
+          "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
+          "quality": "primary"
         }
       ]
+    },
+    {
+      "id": "2026-12-10-eu-digital-euro-agreement",
+      "region": "eu",
+      "date": "2026-12-10",
+      "authority": "Council of the EU / European Parliament",
+      "type": "Provisional agreement",
+      "title": "Council and Parliament reach political agreement on the digital euro and euro cash safeguards",
+      "summary": "Co-legislators reached a provisional agreement overnight into 10 December on the single currency package: the digital euro regulation, digital euro services by PSPs in non-euro-area member states, and the legal tender of euro cash.",
+      "what_changed": [
+        "Holding limits: the ECB sets individual limits within an overall ceiling fixed by Council implementing decision on an ECB recommendation, reviewable every two years.",
+        "Basic services (holding, sending, receiving) are free for consumers; merchant service and inter-PSP fees are capped, first by reference to comparable digital payment methods during a transitional period, then by reference to actual digital euro costs.",
+        "Offline payments are provided for; wallets can be funded from existing payment accounts; merchants have 18 months from first issuance to accept the digital euro at physical points of sale.",
+        "Cash: a general acceptance obligation with limited exceptions, a ban on unilateral 'no cash' signs, and member-state duties on access to cash and cash-resilience plans.",
+        "According to the Parliament rapporteur (reported by EUalive), business holding limits may be zero with automatic defunding, and the ECB would not have access to user identities."
+      ],
+      "who": "Account-servicing and distributing PSPs, merchants, member states and the ECB.",
+      "dates": "Texts require technical finalisation and formal adoption by Council and Parliament (no dates given). The ECB decides on first issuance; the Council refers to a pilot in 2027.",
+      "tracker": "digital-euro",
+      "links": [
+        {
+          "label": "Council — single currency package: agreement on digital euro and cash safeguards (10 Dec 2026)",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "quality": "primary"
+        },
+        {
+          "label": "EUalive — Parliament and Council agree on digital euro rules",
+          "url": "https://eualive.net/parliament-and-council-agree-on-digital-euro-rules-to-boost-sovereignty-privacy-and-stability/",
+          "quality": "secondary"
+        },
+        {
+          "label": "Agence Europe — access and fees at heart of latest negotiations",
+          "url": "https://agenceurope.eu/en/bulletin/article/13999/17/universal-access-to-digital-euro-and-payment-fees-at-heart-of-latest-negotiations-between-european-parliament-and-eu-council",
+          "quality": "secondary"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-07-eu-econ-misp-position",
+      "region": "eu",
+      "date": "2026-12-07",
+      "authority": "European Parliament (ECON)",
+      "type": "Committee vote",
+      "title": "ECON adopts its MISP position, including ESMA direct supervision of significant CASPs",
+      "summary": "ECON approved its reports on the Market Integration and Supervision Package: the master regulation and master directive (each 38–8) and the Settlement Finality Regulation (40–3, 2 abstentions).",
+      "what_changed": [
+        "ESMA direct supervision would extend to significant CASPs, CCPs, CSDs, pan-European market operators, significant trading venues and DLT trading and settlement systems, with NCAs keeping some compliance monitoring during a transition.",
+        "Multi-issuance of EMTs by EU and non-EU issuers would be allowed, subject to sufficient reserves in each jurisdiction, sound governance and equal redemption rights for all holders.",
+        "The DLT Pilot Regime threshold would rise to EUR 300bn, with simpler authorisation.",
+        "Settlement finality rules become a regulation, with single EU registration for third-country settlement systems."
+      ],
+      "who": "Significant CASPs, EMT issuers, market infrastructures, DLT market infrastructures, NCAs and ESMA.",
+      "dates": "The negotiating mandate is due to be announced in plenary (December session); trilogues with the Council follow. Criteria for a 'significant' CASP and the length of the transition were not stated.",
+      "tracker": "misp",
+      "links": [
+        {
+          "label": "European Parliament — Economics committee backs EU-level supervision and integration",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration",
+          "quality": "primary"
+        },
+        {
+          "label": "Agence Europe — MEPs confirm support in committee for more integrated supervision",
+          "url": "https://agenceurope.eu/en/bulletin/article/13998/3/misp-meps-confirm-support-in-committee-for-more-integrated-supervision-of-eu-financial-markets",
+          "quality": "secondary"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-07-eu-commission-high-risk-third-countries",
+      "region": "eu",
+      "date": "2026-12-07",
+      "authority": "European Commission",
+      "type": "Delegated regulation",
+      "title": "Commission adds Iraq, Kuwait and Papua New Guinea to the EU high-risk third countries list and removes five",
+      "summary": "Delegated Regulation C(2026) 8860 amends Delegated Regulation (EU) 2016/1675 to align the EU list with the FATF's increased-monitoring list, triggering EDD for business relationships and transactions involving listed countries.",
+      "what_changed": [
+        "Added: Iraq, Kuwait and Papua New Guinea.",
+        "Removed: Algeria, Côte d'Ivoire, Democratic Republic of the Congo, Monaco and Namibia, following FATF delisting in June and October 2026.",
+        "Bosnia and Herzegovina is not added despite its June 2026 FATF listing; the Commission relies on commitments made in accession negotiations.",
+        "Adopted under Article 9 of Directive (EU) 2015/849; obliged entities apply EDD to listed countries once the act enters into force."
+      ],
+      "who": "All EU obliged entities.",
+      "dates": "Enters into force 20 days after Official Journal publication, following Parliament and Council scrutiny.",
+      "tracker": "aml-package",
+      "links": [
+        {
+          "label": "European Commission — Commission updates list of high-risk third countries (7 Dec 2026)",
+          "url": "https://finance.ec.europa.eu/news/commission-updates-list-high-risk-third-countries-support-international-fight-against-financial-2026-12-07_en",
+          "quality": "primary"
+        },
+        {
+          "label": "Council — cover note ST 16928/26 transmitting C(2026) 8860",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16928-2026-INIT/en/pdf",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-07-uk-tokenisation-roadmap",
+      "region": "uk",
+      "date": "2026-12-07",
+      "authority": "FCA / Bank of England / HM Treasury",
+      "type": "Roadmap",
+      "title": "UK authorities publish tokenisation roadmap and allow stablecoin settlement in the Digital Securities Sandbox from 2027",
+      "summary": "The FCA, the Bank and the PRA published a joint Tokenisation Roadmap with 18 commitments for wholesale markets, and the Bank set out a pathway to a permanent settlement regime for tokenised securities. HM Treasury announced a DSS extension and stablecoin settlement in the sandbox.",
+      "what_changed": [
+        "Target of a permanent regime for issuing and settling tokenised securities by mid-2028, with full integration with central bank money via the Bank's Synchronisation Service in 2028.",
+        "The Bank and FCA will decide whether and on what conditions central bank money, commercial bank money, tokenised deposits, regulated stablecoins and tokenised central bank money can settle the cash leg.",
+        "Stablecoins are added to the settlement assets accepted in the DSS (from 2027, per HM Treasury); the DSS is extended from January 2029 to January 2032.",
+        "Roadmap commitments cover safeguarding, operational resilience, collateral and prudential treatment of tokenised assets, with milestones through 2027.",
+        "Timeline: call for input spring 2027; HM Treasury policy intentions and Bank/FCA rule consultations by end-2027; final framework mid-2028, subject to Parliamentary time."
+      ],
+      "who": "Wholesale market firms, FMIs, DSS participants, issuers of tokenised securities, stablecoins and tokenised deposits.",
+      "dates": "Call for input spring 2027; consultations end-2027; permanent regime mid-2028; DSS runs to January 2032.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "Bank of England — FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+          "quality": "primary"
+        },
+        {
+          "label": "Bank of England — A pathway to the UK's future settlement regime",
+          "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime",
+          "quality": "primary"
+        },
+        {
+          "label": "FCA — Tokenisation Roadmap: our plan for wholesale markets (PDF)",
+          "url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "GOV.UK — Britain steps up push to lead next generation of global financial markets",
+          "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+          "quality": "primary"
+        },
+        {
+          "label": "Paul Hastings — Daily Financial Regulation Update, 8 Dec 2026",
+          "url": "https://www.paulhastings.com/thought-leadership/daily-financial-regulation-update-tuesday-december-8-2026",
+          "quality": "secondary"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-08-uk-ofsi-russell-school-penalty",
+      "region": "uk",
+      "date": "2026-12-08",
+      "authority": "OFSI (HM Treasury)",
+      "type": "Enforcement (monetary penalty)",
+      "title": "OFSI fines Russell School Trust £140,000 for accepting fees that discharged a designated person's liabilities",
+      "summary": "OFSI published a £140,000 penalty (notice dated 17 November 2026) on the trust running Royal Russell School for 10 payments totalling £192,039.87 between June 2020 and April 2024 that discharged a designated person's liabilities under the Russia and earlier Ukraine (EU) regimes.",
+      "what_changed": [
+        "OFSI treated fee payments made by family members as breaches because the designated person was jointly and severally liable for the fees.",
+        "Assessed as Level 3 seriousness: the school knew of the designation from April 2020, signed new contracts in April 2022 and had no written due diligence policy until 2024.",
+        "The voluntary disclosure discount was limited to 10% because the bank identified the breaches first and the disclosure was materially deficient; a 20% settlement discount also applied.",
+        "OFSI states that organisations with high-net-worth international clients need proportionate screening and should check whether third-party payments discharge a designated person's liabilities."
+      ],
+      "who": "Schools, charities and any firm receiving third-party payments connected to designated persons.",
+      "dates": "Published 8 December 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "OFSI — Russell School Trust penalty notice (PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/6b17c1604a06f5749bebde6a/Royal_Russell_School_Penalty.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "GOV.UK — Enforcement of financial sanctions (collection)",
+          "url": "https://www.gov.uk/government/collections/enforcement-of-financial-sanctions",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-03-uk-psr-keb-hana-cop-penalty",
+      "region": "uk",
+      "date": "2026-12-03",
+      "authority": "PSR",
+      "type": "Enforcement (decision notice)",
+      "title": "PSR fines KEB Hana Bank London Branch for implementing Confirmation of Payee more than eight months late",
+      "summary": "The PSR fined KEB Hana Bank, London Branch, £193,700 after a 30% settlement discount for breaching Specific Direction 17, which required CoP to be in place by 31 October 2024; the branch went live on 10 July 2025.",
+      "what_changed": [
+        "Breach of Specific Direction 17 (CoP implementation deadline 31 October 2024) and of General Direction 1 for failing to tell the PSR about the delay.",
+        "Penalty of £276,700 before the settlement discount, as reported in trade press.",
+        "The decision confirms that the PSR enforces the SD17 CoP deadline against the smaller PSPs brought into scope by the direction."
+      ],
+      "who": "PSPs within scope of Specific Direction 17 on Confirmation of Payee.",
+      "dates": "Decision notice published 3 December 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "PSR — Decision notice: KEB Hana Bank London Branch, failure to comply with Confirmation of Payee",
+          "url": "https://www.psr.org.uk/publications/legal-directions-and-decisions/decision-notice-psr-investigation-into-keb-hana-bank-london-branch-failure-to-comply-with-confirmation-of-payee/",
+          "quality": "primary"
+        },
+        {
+          "label": "The Paypers — PSR fines KEB Hana Bank London Branch over CoP delay",
+          "url": "https://thepaypers.com/fraud-and-fincrime/news/psr-fines-keb-hana-bank-london-branch-over-confirmation-of-payee-delay",
+          "quality": "lower"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-uk-stablecoin-backing-commencement",
+      "region": "uk",
+      "date": "2026-12-10",
+      "authority": "HM Treasury (legislation)",
+      "type": "Commencement",
+      "title": "Stablecoin backing-arrangement exclusions from e-money, CIS and AIF rules take effect",
+      "summary": "Regulations 43, 46 and 47 of the Cryptoassets Regulations (SI 2026/102) came into force on 10 December 2026, brought forward by SI 2026/1219.",
+      "what_changed": [
+        "Regulation 46 inserts regulation 3ZA into the Electronic Money Regulations 2011, so qualifying stablecoins and their backing assets are not e-money.",
+        "Regulation 43 excludes stablecoin backing arrangements from being a collective investment scheme; regulation 47 excludes them from being AIFs.",
+        "Commencement follows regulation 1(2A) of SI 2026/102, inserted by SI 2026/1219: 21 days after that instrument took effect on 19 November 2026."
+      ],
+      "who": "Stablecoin issuers and firms holding backing assets, including EMIs issuing or planning sterling stablecoins.",
+      "dates": "In force 10 December 2026; the wider cryptoasset regime starts 25 October 2027.",
+      "tracker": "uk-crypto",
+      "links": [
+        {
+          "label": "legislation.gov.uk — The Cryptoassets Regulations 2026 (SI 2026/102)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/102/data.htm",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-08-us-sec-broker-dealer-crypto",
+      "region": "us",
+      "date": "2026-12-08",
+      "authority": "SEC",
+      "type": "Proposed rule",
+      "title": "SEC proposes broker-dealer net capital, custody and reporting rules for crypto assets and tokenised securities",
+      "summary": "Release No. 34-107081 proposes amendments to the broker-dealer financial responsibility rules covering non-security crypto assets, payment stablecoins and tokenised securities, plus a new customer protection rule for non-security crypto assets.",
+      "what_changed": [
+        "New Rules 15c3-6 and 15c3-6a would govern custody of customers' non-security crypto assets and related cash, modelled on Rule 15c3-3 possession, control and reserve requirements.",
+        "Net Capital Rule: fixed-dollar minimums for non-security crypto activity, standardised haircuts for payment stablecoins, a 'readily marketable' test for spot crypto assets, and concentration charges.",
+        "Rule 15c3-3 would be clarified for tokenised securities, including possession through self-custody and specified control locations.",
+        "Books-and-records, reporting and notification rules (17a-3, 17a-5, 17a-11, 17a-13) would extend to non-security crypto assets and tokenised securities."
+      ],
+      "who": "SEC-registered broker-dealers.",
+      "dates": "Comments due 60 days after Federal Register publication (not yet published when checked).",
+      "tracker": "sec-crypto",
+      "links": [
+        {
+          "label": "SEC — Press release 2026-126: broker-dealer financial responsibility requirements for crypto assets",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+          "quality": "primary"
+        },
+        {
+          "label": "SEC — Fact sheet, Release 34-107081 (PDF)",
+          "url": "https://www.sec.gov/files/34-107081-fact-sheet.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "SEC — Proposing release 34-107081 (PDF)",
+          "url": "https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-08-global-bcbs-liquidity-principles-consultation",
+      "region": "global",
+      "date": "2026-12-08",
+      "authority": "Basel Committee (BIS)",
+      "type": "Consultation",
+      "title": "Basel Committee consults on targeted changes to its Principles for Sound Liquidity Risk Management and Supervision",
+      "summary": "The Committee proposes targeted amendments to the 2008 liquidity principles (Basel Framework LQY10) covering acute short-term liquidity shocks, use of central bank facilities and banks' operational readiness to monetise assets.",
+      "what_changed": [
+        "Adds explicit treatment of sudden acute liquidity shocks, including those linked to digitalisation of finance, interlinkages with non-banks and concentrated deposit bases.",
+        "Central bank facilities are recognised as a channel for meeting outflows, but reliance on them must not weaken liquidity risk management; banks must be operationally ready to use them (eligible collateral, current legal agreements).",
+        "Contingency funding plans would include an acute short-term stress scenario and asset-monetisation options, with realistic monetisation timelines.",
+        "Concentration analysis extends to depositor concentration across segments, sectors and products; supervisory principles are unchanged. The document does not address cryptoassets or stablecoins."
+      ],
+      "who": "Internationally active banks and prudential supervisors in Basel Committee jurisdictions.",
+      "dates": "Comments due 8 March 2027.",
+      "tracker": "bcbs-crypto",
+      "links": [
+        {
+          "label": "Basel Committee — Consultative document: targeted review of the Principles for Sound Liquidity Risk Management and Supervision (PDF)",
+          "url": "https://www.bis.org/publications/202611-consultation-liquidity-targeted-review-principles-sound-liquidity-risk-management-and-supervision.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "Regulation Tomorrow — Basel Committee targeted review of liquidity principles",
+          "url": "https://www.regulationtomorrow.com/2026/12/basel-committee-targeted-review-of-the-principles-for-sound-liquidity-risk-management-and-supervision/",
+          "quality": "secondary"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-07-global-fatf-rba-key-principles",
+      "region": "global",
+      "date": "2026-12-07",
+      "authority": "FATF",
+      "type": "Guidance (key principles)",
+      "title": "FATF issues Key Principles and a policy statement on effective implementation of the risk-based approach",
+      "summary": "Following its first Strategic Dialogue (Dallas, 1–2 December 2026), the FATF published Key Principles and a policy statement intended to shift AML/CFT/CPF implementation from tick-box compliance towards the highest risks.",
+      "what_changed": [
+        "Authorities are expected to communicate supervisory expectations clearly, including which areas they treat as higher or lower risk.",
+        "Calls for early, ongoing public–private dialogue on risk assessment and dynamic sector-level risk assessments that adapt to emerging risks.",
+        "Senior management of financial institutions is expected to foster a results-oriented, risk-based culture; supervisors are encouraged to use tools beyond inspections and to accept that a risk-based approach does not mean zero failures.",
+        "The next Strategic Dialogue is to cover suspicious transaction reporting, financial intelligence and risk-based supervision tools."
+      ],
+      "who": "AML/CFT supervisors, FIUs and policymakers across the FATF Global Network, and obliged entities.",
+      "dates": "No implementation dates set.",
+      "tracker": "fatf",
+      "links": [
+        {
+          "label": "FATF — FATF launches new principles to strengthen effective implementation of the risk-based approach",
+          "url": "https://www.fatf-gafi.org/en/news/strategic-dialogue-2026.html",
+          "quality": "primary"
+        }
+      ],
+      "added": "2026-12-10"
     }
   ],
   "upcoming": [
@@ -4431,10 +4844,31 @@
       "tracker": "cftc-crypto"
     },
     {
+      "date": "2026-12-14",
+      "approx": true,
+      "region": "eu",
+      "title": "Parliament plenary: announcement of MISP negotiating mandate (December session)",
+      "tracker": "misp"
+    },
+    {
+      "date": "2026-12-14",
+      "approx": true,
+      "region": "eu",
+      "title": "Possible Council adoption of 22nd Russia sanctions package (Foreign Affairs Council, reported)",
+      "tracker": null
+    },
+    {
       "date": "2026-12-16",
       "region": "us",
       "title": "Comments due on proposed interagency third-party risk management guidance",
       "tracker": null
+    },
+    {
+      "date": "2026-12-17",
+      "approx": true,
+      "region": "global",
+      "title": "Mexico FATF mutual evaluation report publication (reported by Mexican press)",
+      "tracker": "fatf"
     },
     {
       "date": "2026-12-23",
@@ -4472,7 +4906,7 @@
       "date": "2026-12-31",
       "approx": true,
       "region": "eu",
-      "title": "Target to conclude digital euro legislation (end-2026)",
+      "title": "Digital euro: political agreement reached 10 Dec; formal adoption to follow (no date)",
       "tracker": "digital-euro"
     },
     {
@@ -4481,6 +4915,12 @@
       "region": "global",
       "title": "Basel Committee consultation on revised liquidity risk principles (December 2026)",
       "tracker": "bcbs-crypto"
+    },
+    {
+      "date": "2027-01-04",
+      "region": "us",
+      "title": "Comments close on FinCEN section 311 proposal on United Bank Limited UAE",
+      "tracker": null
     },
     {
       "date": "2027-01-09",
@@ -4561,6 +5001,12 @@
       "region": "uk",
       "title": "FCA crypto gateway window for existing firms closes",
       "tracker": "uk-crypto"
+    },
+    {
+      "date": "2027-03-08",
+      "region": "global",
+      "title": "Basel Committee liquidity risk principles consultation closes",
+      "tracker": "bcbs-crypto"
     },
     {
       "date": "2027-03-31",
