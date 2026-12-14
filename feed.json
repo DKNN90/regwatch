@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T06:54:27Z",
-  "next_update": "2026-12-14",
-  "coverage_note": "Covers publications up to 6 December 2026. Updates run every Monday and Thursday.",
+  "generated_at": "2026-12-14T06:52:46Z",
+  "next_update": "2026-12-17",
+  "coverage_note": "Covers publications up to 13 December 2026. Updates run every Monday and Thursday.",
   "regions": [
     {
       "id": "eu",
@@ -239,7 +239,7 @@
         },
         {
           "date": "2026-12-14",
-          "label": "Parliament plenary second-reading vote (indicative)",
+          "label": "Parliament plenary second-reading vote (December session, 14–17 Dec)",
           "done": false,
           "approx": true
         },
@@ -256,7 +256,7 @@
           "approx": true
         }
       ],
-      "next": "Parliament plenary vote approving the Council's first-reading positions (indicatively 14 December 2026), then signature and Official Journal publication.",
+      "next": "Parliament plenary vote approving the Council's first-reading positions in the 14–17 December 2026 session (the Parliament's session newsletter lists the item without a day), then signature and Official Journal publication.",
       "authorities": [
         "European Commission",
         "Council of the EU",
@@ -295,7 +295,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-14"
     },
     {
       "id": "aml-package",
@@ -1035,14 +1035,15 @@
       "name": "GENIUS Act implementation (payment stablecoins)",
       "short": "GENIUS Act",
       "stage": "rulemaking",
-      "stage_label": "Rules partly final — Act effective 18 Jan 2027",
+      "stage_label": "OCC and FDIC rules final — Act effective 18 Jan 2027",
       "summary": "The GENIUS Act (enacted 18 July 2025) creates a federal framework for payment stablecoins. In general, only permitted payment stablecoin issuers (PPSIs) may issue in the US, and digital asset service providers may only offer stablecoins from permitted or qualifying foreign issuers.",
       "points": [
         "The Act takes effect on the earlier of 18 January 2027 or 120 days after final implementing regulations. Regulators missed the statutory 18 July 2026 deadline for final rules.",
         "On 21 October 2026 the OCC issued the first federal banking-agency final rule (new 12 CFR Part 15), effective 18 January 2027. It covers activities, reserves, redemption, risk management, custody, licensing and capital. Its BSA/AML and sanctions provisions are left to a separate rulemaking with Treasury.",
+        "On 10 December 2026 the FDIC approved its final rule for stablecoin-issuing subsidiaries of state non-member banks, effective 18 January 2027. It is broadly aligned with the OCC rule and confirms no pass-through deposit insurance for stablecoin holders.",
         "On 8 April 2026 FinCEN and OFAC jointly proposed AML/CFT and sanctions programme rules for PPSIs. These include technical capability to block, freeze and reject transactions, and make stablecoin transfers subject to the Travel Rule. A separate customer identification programme (CIP) proposal followed in June 2026.",
         "On 17 August 2026 Treasury proposed rules on issuance, offer and sale under Section 3, including a pathway for foreign issuers. Earlier, on 3 April 2026, it proposed principles for when a state regime is 'substantially similar'.",
-        "The Federal Reserve proposed its rules on 24 September 2026, and the FDIC published proposals in spring 2026."
+        "The Federal Reserve proposed its rules on 24 September 2026, and the FDIC published proposals in spring 2026 (finalised 10 December 2026)."
       ],
       "timeline": [
         {
@@ -1076,12 +1077,17 @@
           "done": true
         },
         {
+          "date": "2026-12-10",
+          "label": "FDIC final rule approved",
+          "done": true
+        },
+        {
           "date": "2027-01-18",
           "label": "Act and OCC rule take effect",
           "done": false
         }
       ],
-      "next": "Final rules from FinCEN/OFAC, Treasury, the FDIC and the Fed. Treasury's AML proposal envisages final rules taking effect 12 months after issuance.",
+      "next": "Final rules from FinCEN/OFAC, Treasury and the Fed. Treasury's AML proposal envisages final rules taking effect 12 months after issuance.",
       "authorities": [
         "Treasury",
         "OCC",
@@ -1117,9 +1123,14 @@
           "label": "Sheppard Mullin — OCC final rule highlights",
           "url": "https://www.sheppard.com/insights/blogs/occ-finalizes-genius-act-rules-for-payment-stablecoin-issuers",
           "quality": "secondary"
+        },
+        {
+          "label": "FDIC — Board approves final rule implementing the GENIUS Act (10 Dec 2026)",
+          "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-12-14"
     },
     {
       "id": "clarity",
@@ -4745,6 +4756,116 @@
         }
       ],
       "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-us-fincen-marijuana-bsa-guidance",
+      "region": "us",
+      "date": "2026-12-10",
+      "authority": "FinCEN",
+      "type": "Guidance",
+      "title": "FinCEN replaces its 2014 marijuana guidance and sets an enforcement policy for banks serving DEA-registered medical businesses",
+      "summary": "FinCEN issued guidance FIN-2026-G001 on BSA obligations for customers linked to marijuana activity, superseding FIN-2014-G001, together with a statement of enforcement policy for institutions serving Schedule III marijuana-related businesses.",
+      "what_changed": [
+        "No SAR is required solely because a customer engages in marijuana-related activity; the usual SAR thresholds (illegal funds, evasion, no apparent lawful purpose) still apply.",
+        "Activity authorised under the April 2026 DEA Schedule III order (FDA-approved products or state-licensed medical use) needs no SAR where CDD reasonably shows it is authorised; activity outside the DEA registration or state licence still does.",
+        "Adult-use activity that is state-legal but federally prohibited: a SAR filed on that basis alone should identify the subject, state the federal/state position and that no other suspicious activity was found.",
+        "CDD should be risk-based and consider the scope and status of state licences or DEA registrations; businesses that merely serve marijuana-related businesses are not automatically treated as such.",
+        "Enforcement policy (as reported by Forbes): for three years, no FinCEN supervisory or civil enforcement action solely for serving DEA-registered medical businesses; institutions with a final BSA enforcement action in the prior 24 months are excluded."
+      ],
+      "who": "Banks, credit unions and other BSA-covered financial institutions with marijuana-related or adjacent customers.",
+      "dates": "Issued 10 December 2026; the guidance states no separate effective date. The DEA's proposal to move all marijuana to Schedule III is still pending.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "FinCEN — Guidance and statement of enforcement policy on marijuana-related businesses (10 Dec 2026)",
+          "url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses",
+          "quality": "primary"
+        },
+        {
+          "label": "FinCEN — Guidance FIN-2026-G001 (PDF)",
+          "url": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "Forbes — Cannabis banking gets a reset (12 Dec 2026)",
+          "url": "https://www.forbes.com/sites/petersu/2026/12/12/cannabis-banking-gets-a-reset-but-the-haze-hasnt-fully-lifted/",
+          "quality": "secondary"
+        }
+      ],
+      "added": "2026-12-14"
+    },
+    {
+      "id": "2026-12-10-us-fdic-genius-final-rule",
+      "region": "us",
+      "date": "2026-12-10",
+      "authority": "FDIC",
+      "type": "Final rule",
+      "title": "FDIC Board approves final GENIUS Act rule for stablecoin-issuing subsidiaries of state non-member banks",
+      "summary": "The FDIC finalised its GENIUS Act framework for insured state non-member banks and state savings associations issuing payment stablecoins through a subsidiary PPSI, covering approval, reserves, redemption, capital, custody and deposit-insurance treatment. It is broadly aligned with the OCC's October 2026 final rule.",
+      "what_changed": [
+        "Approval: 30 days to deem an application substantially complete and 120 days to decide; missed deadlines mean deemed completeness or approval.",
+        "Reserves at least equal to outstanding par value at fair value, a 40% single-counterparty cap (US government exposures and centrally cleared repo excluded), and monthly published, examined reserve reports with CEO/CFO certification.",
+        "Redemption within two business days, starting once the holder is onboarded and AML/sanctions checks are cleared; requests above 10% of issuance in 24 hours must be notified to the FDIC.",
+        "Capital: the greater of USD 5 million or a risk-based amount, plus a 12-month operating-expense backstop; the parent bank deconsolidates the PPSI for its own capital.",
+        "Reserve deposits are insured as the issuer's corporate deposits with no pass-through to holders; tokenised deposits keep ordinary deposit-insurance treatment. BSA/AML rules remain with the separate FinCEN/OFAC rulemaking."
+      ],
+      "who": "FDIC-supervised insured depository institutions and their PPSI subsidiaries.",
+      "dates": "Approved 10 December 2026; effective 18 January 2027, when the GENIUS Act takes effect.",
+      "tracker": "genius",
+      "links": [
+        {
+          "label": "FDIC — Board approves final rule implementing the GENIUS Act (10 Dec 2026)",
+          "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+          "quality": "primary"
+        },
+        {
+          "label": "FDIC — FIL: final rulemaking on GENIUS Act requirements for FDIC-supervised PPSIs",
+          "url": "https://www.fdic.gov/news/financial-institution-letters/2026/final-rulemaking-establish-genius-act-requirements-and",
+          "quality": "primary"
+        },
+        {
+          "label": "Duane Morris (via Legal 500) — FDIC finalises GENIUS Act rule for bank-subsidiary stablecoin issuers",
+          "url": "https://www.legal500.com/intelligence/united-states/finance-and-banking/fdic-finalizes-genius-act-rule-for-bank-subsidiary-stablecoin-issuers",
+          "quality": "secondary"
+        },
+        {
+          "label": "The Block — FDIC board approves final rule implementing GENIUS Act",
+          "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+          "quality": "lower"
+        }
+      ],
+      "added": "2026-12-14"
+    },
+    {
+      "id": "2026-12-11-eu-coreper-22nd-russia-sanctions-package",
+      "region": "eu",
+      "date": "2026-12-11",
+      "authority": "Council of the EU (Coreper)",
+      "type": "Political agreement",
+      "title": "EU ambassadors agree the 22nd Russia sanctions package, including bank transaction bans and crypto and payment firms",
+      "summary": "Member states' ambassadors reached political agreement on the 22nd sanctions package after Bulgaria lifted its objection. Formal adoption by foreign ministers was expected on 14 December; final listings must be checked against the adopted legal acts.",
+      "what_changed": [
+        "According to Reuters, transaction bans extend to about 60 further Russian banks and financial institutions, plus crypto platforms and payment and credit firms found to frustrate the sanctions.",
+        "Reuters reports the economic sanctions are extended by 36 months rather than six; one diplomat referred to a 12-month review clause.",
+        "Other elements reported include an entry ban on former Russian combatants and further energy and shadow-fleet measures.",
+        "No Council press release or Official Journal text was available at the time of this update."
+      ],
+      "who": "EU banks, PSPs, CASPs and other operators screening against Regulation 833/2014 and Regulation 269/2014.",
+      "dates": "Coreper agreement 11 December 2026; Foreign Affairs Council adoption expected 14 December 2026, applying from Official Journal publication.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "Reuters (via Global Banking & Finance Review) — EU envoys agree new Russia sanctions (11 Dec 2026)",
+          "url": "https://www.globalbankingandfinance.com/eu-envoys-agree-new-russia-sanctions-banning-russian/",
+          "quality": "secondary"
+        },
+        {
+          "label": "Kyiv Post — EU agrees 22nd sanctions package, extends restrictions for three years",
+          "url": "https://www.kyivpost.com/post/92747",
+          "quality": "secondary"
+        }
+      ],
+      "added": "2026-12-14"
     }
   ],
   "upcoming": [
@@ -4834,7 +4955,7 @@
       "date": "2026-12-14",
       "approx": true,
       "region": "eu",
-      "title": "Parliament plenary second-reading vote on PSD3 and PSR (indicative)",
+      "title": "Parliament plenary second-reading vote on PSD3 and PSR (14–17 Dec session; day not confirmed)",
       "tracker": "psd3-psr"
     },
     {
@@ -4854,7 +4975,7 @@
       "date": "2026-12-14",
       "approx": true,
       "region": "eu",
-      "title": "Possible Council adoption of 22nd Russia sanctions package (Foreign Affairs Council, reported)",
+      "title": "Foreign Affairs Council expected to adopt 22nd Russia sanctions package (Coreper agreed 11 Dec)",
       "tracker": null
     },
     {
