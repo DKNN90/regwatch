@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T06:52:46Z",
-  "next_update": "2026-12-17",
-  "coverage_note": "Covers publications up to 13 December 2026. Updates run every Monday and Thursday.",
+  "generated_at": "2026-12-17T06:51:41Z",
+  "next_update": "2026-12-21",
+  "coverage_note": "Covers publications up to 16 December 2026. Updates run every Monday and Thursday.",
   "regions": [
     {
       "id": "eu",
@@ -63,14 +63,14 @@
       "name": "European Central Bank (ECB)",
       "region": "eu",
       "url": "https://www.ecb.europa.eu/press/pr/html/index.en.html",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "hmt",
       "name": "HM Treasury",
       "region": "uk",
       "url": "https://www.gov.uk/government/organisations/hm-treasury",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "fca",
@@ -91,7 +91,7 @@
       "name": "Payment Systems Regulator (PSR)",
       "region": "uk",
       "url": "https://www.psr.org.uk/news-and-updates/",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "congress",
@@ -154,7 +154,7 @@
       "name": "Financial Action Task Force (FATF)",
       "region": "global",
       "url": "https://www.fatf-gafi.org/en/publications.html",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "fsb",
@@ -182,7 +182,7 @@
       "name": "Wolfsberg Group",
       "region": "global",
       "url": "https://wolfsberg-group.org/news",
-      "status": "checked"
+      "status": "unreachable"
     }
   ],
   "trackers": [
@@ -191,11 +191,11 @@
       "region": "eu",
       "name": "PSD3 & the Payment Services Regulation",
       "short": "PSD3 / PSR",
-      "stage": "agreed",
-      "stage_label": "Council adopted at first reading — ECON backs approval; plenary pending",
+      "stage": "adopted",
+      "stage_label": "Adopted by Parliament and Council — signature and OJ publication pending",
       "summary": "Replaces PSD2 and the Second E-Money Directive. PSD3 (a directive, transposed nationally) covers authorisation and supervision; the PSR (a regulation, directly applicable) covers conduct of business, fraud prevention and open banking.",
       "points": [
-        "Merges the payment institution and e-money institution regimes into one authorisation framework; existing licence holders will need to re-authorise.",
+        "Merges the payment institution and e-money institution regimes into one authorisation framework; existing licence holders have up to 27 months after entry into force to show they meet the new requirements.",
         "Makes payee verification (matching the IBAN to the payee name) mandatory for credit transfers.",
         "Extends PSP liability in certain impersonation-fraud cases and strengthens fraud-data sharing between PSPs.",
         "Tightens rules on open-banking data access, including a list of prohibited obstacles that account providers may not put in front of AIS/PIS providers.",
@@ -238,14 +238,13 @@
           "done": true
         },
         {
-          "date": "2026-12-14",
-          "label": "Parliament plenary second-reading vote (December session, 14–17 Dec)",
-          "done": false,
-          "approx": true
+          "date": "2026-12-15",
+          "label": "Parliament plenary approves PSD3 and the PSR",
+          "done": true
         },
         {
           "date": "2026-12",
-          "label": "Official Journal publication expected (H2 2026, no date confirmed)",
+          "label": "Official Journal publication, after signature (no date confirmed)",
           "done": false,
           "approx": true
         },
@@ -256,7 +255,7 @@
           "approx": true
         }
       ],
-      "next": "Parliament plenary vote approving the Council's first-reading positions in the 14–17 December 2026 session (the Parliament's session newsletter lists the item without a day), then signature and Official Journal publication.",
+      "next": "Signature and Official Journal publication (no date confirmed). Both texts enter into force 20 days later; the PSR applies and PSD3 must be transposed 21 months after that, with payee verification for all credit transfers at 27 months.",
       "authorities": [
         "European Commission",
         "Council of the EU",
@@ -264,6 +263,16 @@
         "EBA (level-2 standards)"
       ],
       "links": [
+        {
+          "label": "European Parliament — New EU payment rules for better protection against fraud and hidden fees (15 Dec 2026)",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49330",
+          "quality": "primary"
+        },
+        {
+          "label": "Stibbe — What changes now that the European Parliament has adopted PSD3 and the PSR?",
+          "url": "https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the",
+          "quality": "secondary"
+        },
         {
           "label": "Hogan Lovells — provisional agreement explained",
           "url": "https://www.hoganlovells.com/en/publications/final-texts-for-psd3-and-psr-awaited-as-european-parliament-and-council-of-eu-announce-provisional",
@@ -295,7 +304,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-17"
     },
     {
       "id": "aml-package",
@@ -364,6 +373,11 @@
           "done": true
         },
         {
+          "date": "2026-12-15",
+          "label": "AMLA report on ML/TF risks in the EU crypto-asset sector",
+          "done": true
+        },
+        {
           "date": "2027-07-01",
           "label": "AMLA begins first selection of directly supervised entities",
           "done": false
@@ -422,9 +436,14 @@
           "label": "AMLA — guidelines on assessing and monitoring money laundering risks",
           "url": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
           "quality": "primary"
+        },
+        {
+          "label": "AMLA — Crypto report: assessing ML/TF risks in the EU crypto-assets sector (15 Dec 2026)",
+          "url": "https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     {
       "id": "mica",
@@ -470,6 +489,11 @@
           "date": "2026-12-01",
           "label": "EBA report on stablecoin market developments",
           "done": true
+        },
+        {
+          "date": "2026-12-15",
+          "label": "ESMA statement on unauthorised crypto providers",
+          "done": true
         }
       ],
       "next": "Commission review of MiCA under Article 140, and the outcome of the MISP negotiations on ESMA supervision.",
@@ -498,9 +522,14 @@
           "label": "EBA — report on stablecoin market developments",
           "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
           "quality": "primary"
+        },
+        {
+          "label": "ESMA — Statement warning consumers of risks of using unauthorised crypto providers (ESMA74-1505669079-10896)",
+          "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-17"
     },
     {
       "id": "misp",
@@ -809,15 +838,16 @@
       "region": "uk",
       "name": "Systemic sterling stablecoins (Bank of England)",
       "short": "Systemic stablecoins",
-      "stage": "consultation",
-      "stage_label": "Policy set — Code of Practice due end-2026",
+      "stage": "adopted",
+      "stage_label": "Final policy and Code published — Code to be made once trust legislation is in force",
       "summary": "A Bank of England regime for sterling stablecoins that HM Treasury recognises as systemic. These issuers would be regulated jointly by the Bank and the FCA. The regime binds no issuer until a recognition is made.",
       "points": [
         "On 22 June 2026 the Bank published its policy statement and a draft Code of Practice, responding to its November 2025 consultation.",
         "The proposed per-holder limits (£20,000 for individuals, £10m for businesses) were dropped. In their place is a temporary issuance guardrail of £40bn per systemic stablecoin.",
         "Backing assets: up to 70% in short-term UK government debt and at least 30% in unremunerated Bank of England deposits. The November 2025 consultation had proposed 60/40.",
         "Paying interest to coinholders is prohibited. The Bank intends to offer a liquidity facility for systemic issuers, lending against gilt collateral in exceptional scenarios.",
-        "Comments on the draft Code closed on 22 September 2026. Comments on the joint Bank/FCA approach document closed on 30 September 2026."
+        "Comments on the draft Code closed on 22 September 2026. Comments on the joint Bank/FCA approach document closed on 30 September 2026.",
+        "On 15 December 2026 the Bank published its final policy statement and Code of Practice, keeping the June framework with targeted revisions. The Code will be formally made once legislation gives the Bank powers over statutory trusts."
       ],
       "timeline": [
         {
@@ -836,25 +866,40 @@
           "done": true
         },
         {
-          "date": "2026-12",
-          "label": "Final Code of Practice expected",
+          "date": "2026-12-15",
+          "label": "Final policy statement and Code of Practice published",
+          "done": true
+        },
+        {
+          "date": "2027",
+          "label": "Supervisory statement, reporting and failure-arrangement consultations, liquidity-facility documentation and joint Bank–FCA document",
           "done": false,
           "approx": true
         },
         {
-          "date": "2027",
-          "label": "Supporting materials, supervisory policy and liquidity-facility design consulted on",
+          "date": "2028",
+          "label": "Joint Bank–FCA policy on DLT governance, settlement finality and operational resilience",
           "done": false,
           "approx": true
         }
       ],
-      "next": "The Bank finalises the Code of Practice by the end of 2026.",
+      "next": "Government legislation on statutory trusts, after which the Bank formally makes the Code. Supporting materials and a joint Bank–FCA document are due in 2027.",
       "authorities": [
         "Bank of England",
         "FCA",
         "HM Treasury"
       ],
       "links": [
+        {
+          "label": "Bank of England — Final sterling-denominated systemic stablecoins policy statement and Code of Practice (15 Dec 2026)",
+          "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+          "quality": "primary"
+        },
+        {
+          "label": "Regulation Tomorrow — Bank of England publishes final policy statement and Code of Practice",
+          "url": "https://www.regulationtomorrow.com/2026/12/uk-stablecoin-regime-bank-of-england-publishes-final-policy-statement-and-code-of-practice/",
+          "quality": "secondary"
+        },
         {
           "label": "Bank of England & FCA — joint approach to systemic stablecoin issuers",
           "url": "https://www.bankofengland.co.uk/paper/2026/boe-and-fcas-approach-to-joint-regulation-of-systemic-stablecoin-issuers",
@@ -866,7 +911,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-12-17"
     },
     {
       "id": "uk-payments-reform",
@@ -874,11 +919,11 @@
       "name": "PSR consolidation into the FCA & payments reform",
       "short": "PSR → FCA",
       "stage": "consultation",
-      "stage_label": "Bill in Commons Committee stage",
+      "stage_label": "Bill through Commons Committee stage — report stage next",
       "summary": "The government is abolishing the Payment Systems Regulator and moving its functions into the FCA. In parallel, it is consulting on bringing the Payment Services Regulations 2017 and E-Money Regulations 2011 into the FSMA framework.",
       "points": [
         "On 21 April 2026 HM Treasury confirmed that the PSR's objectives and powers, including the designation regime and powers under the Interchange Fee Regulation, will transfer to the FCA in substance.",
-        "The transfer needs primary legislation. It is in the Financial Services and Markets Bill [HL], which passed its Commons second reading on 10 November 2026 and moves to Committee stage.",
+        "The transfer needs primary legislation. It is in the Financial Services and Markets Bill [HL], which passed its Commons second reading on 10 November 2026 and completed its Committee stage on 3 December 2026.",
         "A separate HM Treasury consultation, 'Modernising Payment Services Regulation', closed on 6 October 2026. It proposes moving detailed rules out of the PSRs/EMRs into FCA rule-making and asks how tokenised and agentic payments should be treated.",
         "Separately, on 4 November 2026 the Bank of England published its response to the RPIB consultation on the future retail payments infrastructure; a Blueprint passes to the industry-led Delivery Company in spring 2027."
       ],
@@ -916,7 +961,12 @@
         },
         {
           "date": "2026-11-24",
-          "label": "Commons Public Bill Committee stage begins (sittings 24 Nov, 26 Nov, 3–4 Dec)",
+          "label": "Commons Public Bill Committee stage begins",
+          "done": true
+        },
+        {
+          "date": "2026-12-03",
+          "label": "Commons Committee stage concludes after six sittings",
           "done": true
         },
         {
@@ -926,7 +976,7 @@
           "approx": true
         }
       ],
-      "next": "Completion of Commons Committee stage of the Financial Services and Markets Bill (no end date confirmed), then report stage; HM Treasury's response to the Modernising Payment Services consultation.",
+      "next": "Commons report stage and third reading of the Financial Services and Markets Bill (no date confirmed); HM Treasury's response to the Modernising Payment Services consultation.",
       "authorities": [
         "HM Treasury",
         "FCA",
@@ -962,9 +1012,14 @@
           "label": "UK Parliament — Financial Services and Markets Bill [HL]: Commons Committee stage",
           "url": "https://bills.parliament.uk/bills/4129/stages/21315",
           "quality": "primary"
+        },
+        {
+          "label": "Chartered Institute of Taxation — Financial Services and Markets Bill: Commons committee stage",
+          "url": "https://www.tax.org.uk/financial-services-and-markets-bill-commons-committee",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     {
       "id": "uk-mlrs",
@@ -979,7 +1034,8 @@
         "EDD for complex transactions now applies only to 'unusually complex or unusually large' transactions.",
         "There are new requirements for pooled client accounts, and monetary thresholds are converted from euros to sterling.",
         "Trust Registration Service changes: non-UK trusts holding UK land acquired before 6 October 2020 come into scope, and a de minimis exemption is added. Selling 'off-the-shelf' companies becomes a TCSP activity.",
-        "Some cryptoasset-related provisions start later, in 2027."
+        "Some cryptoasset-related provisions start later, in 2027.",
+        "Clause 13 of the Financial Services and Markets Bill, which moves AML/CTF supervision of legal, accountancy and trust and company service providers to the FCA, was agreed without amendment in Commons Committee. The minister indicated phased transfers, starting before the end of 2028 and completing by mid-2030."
       ],
       "timeline": [
         {
@@ -1025,9 +1081,14 @@
           "label": "TLT — AML and crypto changes in the 2026 Regulations",
           "url": "https://www.tlt.com/insights-and-events/insight/uk-government-strengthens-aml-and-crypto-controls-through-the-money-laundering-and-terrorist-financing-amendment-regulations-2026",
           "quality": "secondary"
+        },
+        {
+          "label": "Chartered Institute of Taxation — Financial Services and Markets Bill: Commons committee stage",
+          "url": "https://www.tax.org.uk/financial-services-and-markets-bill-commons-committee",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-12-17"
     },
     {
       "id": "genius",
@@ -1035,7 +1096,7 @@
       "name": "GENIUS Act implementation (payment stablecoins)",
       "short": "GENIUS Act",
       "stage": "rulemaking",
-      "stage_label": "OCC and FDIC rules final — Act effective 18 Jan 2027",
+      "stage_label": "OCC and FDIC rules final; OCC applications open — Act effective 18 Jan 2027",
       "summary": "The GENIUS Act (enacted 18 July 2025) creates a federal framework for payment stablecoins. In general, only permitted payment stablecoin issuers (PPSIs) may issue in the US, and digital asset service providers may only offer stablecoins from permitted or qualifying foreign issuers.",
       "points": [
         "The Act takes effect on the earlier of 18 January 2027 or 120 days after final implementing regulations. Regulators missed the statutory 18 July 2026 deadline for final rules.",
@@ -1043,7 +1104,8 @@
         "On 10 December 2026 the FDIC approved its final rule for stablecoin-issuing subsidiaries of state non-member banks, effective 18 January 2027. It is broadly aligned with the OCC rule and confirms no pass-through deposit insurance for stablecoin holders.",
         "On 8 April 2026 FinCEN and OFAC jointly proposed AML/CFT and sanctions programme rules for PPSIs. These include technical capability to block, freeze and reject transactions, and make stablecoin transfers subject to the Travel Rule. A separate customer identification programme (CIP) proposal followed in June 2026.",
         "On 17 August 2026 Treasury proposed rules on issuance, offer and sale under Section 3, including a pathway for foreign issuers. Earlier, on 3 April 2026, it proposed principles for when a state regime is 'substantially similar'.",
-        "The Federal Reserve proposed its rules on 24 September 2026, and the FDIC published proposals in spring 2026 (finalised 10 December 2026)."
+        "The Federal Reserve proposed its rules on 24 September 2026, and the FDIC published proposals in spring 2026 (finalised 10 December 2026).",
+        "On 14 December 2026 the OCC opened applications and waiver requests. It generally expects to waive the prior-approval requirement for existing, fully operational US issuers with a substantially complete application pending on 18 January 2027."
       ],
       "timeline": [
         {
@@ -1082,12 +1144,17 @@
           "done": true
         },
         {
+          "date": "2026-12-14",
+          "label": "OCC opens applications and waiver requests; FDIC final rule published in the Federal Register (91 FR 82356)",
+          "done": true
+        },
+        {
           "date": "2027-01-18",
-          "label": "Act and OCC rule take effect",
+          "label": "Act and OCC and FDIC rules take effect",
           "done": false
         }
       ],
-      "next": "Final rules from FinCEN/OFAC, Treasury and the Fed. Treasury's AML proposal envisages final rules taking effect 12 months after issuance.",
+      "next": "Final rules from FinCEN/OFAC, Treasury, the Fed and the NCUA (whose final rule was reported sent for White House review on 4 December 2026). Treasury's AML proposal envisages final rules taking effect 12 months after issuance.",
       "authorities": [
         "Treasury",
         "OCC",
@@ -1128,9 +1195,24 @@
           "label": "FDIC — Board approves final rule implementing the GENIUS Act (10 Dec 2026)",
           "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
           "quality": "primary"
+        },
+        {
+          "label": "OCC Bulletin 2026-65 — GENIUS Act applications and waiver requests (14 Dec 2026)",
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html",
+          "quality": "primary"
+        },
+        {
+          "label": "Justia Regulation Tracker — FDIC GENIUS Act final rule, 91 FR 82356",
+          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/14/2026-25361.html",
+          "quality": "secondary"
+        },
+        {
+          "label": "Yahoo Finance — NCUA sends final GENIUS Act rule to White House",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/ncua-sends-final-genius-act-221922132.html",
+          "quality": "lower"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-17"
     },
     {
       "id": "clarity",
@@ -1227,6 +1309,11 @@
           "date": "2026-12-08",
           "label": "Broker-dealer net capital and custody proposal for crypto assets (Release 34-107081)",
           "done": true
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Staff no-action response on tokenised ETF shares (WisdomTree), as reported",
+          "done": true
         }
       ],
       "next": "The SEC reviews comments on Regulation Crypto Assets ahead of a final rule; comments on the broker-dealer crypto proposal are due 60 days after Federal Register publication; trading proposals to follow.",
@@ -1255,7 +1342,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     {
       "id": "cftc-crypto",
@@ -1263,7 +1350,7 @@
       "name": "CFTC crypto markets (Regulation CTX & CAM)",
       "short": "CFTC CTX / CAM",
       "stage": "consultation",
-      "stage_label": "Advance notice (ANPRM)",
+      "stage_label": "Advance notice (ANPRM) — comments closed 14 Dec 2026",
       "summary": "The CFTC's first round of crypto market rules. It sets out an optional federal pathway for venues offering leveraged, margined or financed retail crypto transactions (CTXs).",
       "points": [
         "Regulation CTX would define which retail crypto transactions fall under the CFTC's existing authority. Regulation CAM would create a 'crypto asset market', a new subcategory of designated contract market for venues offering only CTXs.",
@@ -1280,9 +1367,14 @@
           "date": "2026-10-05",
           "label": "ANPRM announced",
           "done": true
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Comment period closes",
+          "done": true
         }
       ],
-      "next": "Comment period, followed by a proposed rule.",
+      "next": "The CFTC reviews comments ahead of any proposed rule (no date given).",
       "authorities": [
         "CFTC"
       ],
@@ -1298,7 +1390,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-12-17"
     },
     {
       "id": "bsa-reform",
@@ -1734,6 +1826,366 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-15-eu-parliament-approves-psd3-psr",
+      "region": "eu",
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "authority": "European Parliament",
+      "type": "Legislative vote",
+      "title": "European Parliament approves PSD3 and the Payment Services Regulation",
+      "summary": "Parliament's plenary approved both texts on 15 December 2026, following the Council's first-reading adoption in October. Signature and Official Journal publication remain.",
+      "what_changed": [
+        "PSPs without adequate fraud-prevention mechanisms are liable for customer losses; transactions initiated or altered by a fraudster are treated as unauthorised, with the PSP liable for the full amount.",
+        "PSP-impersonation fraud: full refund where the customer reports to the police and notifies the PSP. Online platforms that fail to remove fraudulent content after notice can be liable to PSPs that reimbursed customers.",
+        "All charges, including currency conversion and fixed ATM fees, must be disclosed before the payment starts.",
+        "According to Stibbe, existing payment and e-money institutions have up to 27 months after entry into force to show they meet the new PSD3 requirements.",
+        "According to Stibbe, EBA technical standards, including on strong customer authentication, are due within 12 months of entry into force."
+      ],
+      "who": "Credit institutions, payment institutions, e-money institutions, AIS/PIS providers, card schemes, online platforms and device manufacturers.",
+      "dates": "Both texts enter into force 20 days after Official Journal publication (no date given). Stibbe puts application at 21 months after entry into force, and payee verification for all credit transfers at 27 months.",
+      "tracker": "psd3-psr",
+      "links": [
+        {
+          "label": "European Parliament — New EU payment rules for better protection against fraud and hidden fees (15 Dec 2026)",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49330",
+          "quality": "primary"
+        },
+        {
+          "label": "Stibbe — What changes now that the European Parliament has adopted PSD3 and the PSR?",
+          "url": "https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-eu-fac-22nd-russia-sanctions-political-approval",
+      "region": "eu",
+      "date": "2026-12-14",
+      "added": "2026-12-17",
+      "authority": "Council of the EU (Foreign Affairs Council)",
+      "type": "Political agreement",
+      "title": "EU foreign ministers give political approval to the 22nd Russia sanctions package; Official Journal publication awaited",
+      "summary": "Foreign ministers approved the package politically on 14 December 2026. Agence Europe reported that publication in the Official Journal was expected on 17 December because of an internal procedure.",
+      "what_changed": [
+        "Agence Europe reports 60 further banks excluded from SWIFT and a prohibition on crypto transactions with Kyrgyz platforms.",
+        "Sectoral sanctions are reported to be extended for 36 months instead of six.",
+        "Targeted measures are reported against 160 individuals and entities, and 74 further shadow-fleet vessels.",
+        "European Council President Costa said after the 16 December summit that the EU was adopting the package 'this week'. No published legal act had been confirmed when this update was prepared."
+      ],
+      "who": "EU banks, PSPs, CASPs and other operators screening against Regulation 833/2014 and Regulation 269/2014.",
+      "dates": "Political approval 14 December 2026; Official Journal publication reported as expected on 17 December 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "European Council — Remarks by President Costa after the 16 December 2026 meeting",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/",
+          "quality": "primary"
+        },
+        {
+          "label": "Agence Europe — European foreign ministers approve 22nd sanctions package (14 Dec 2026)",
+          "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-eu-amla-crypto-risk-report",
+      "region": "eu",
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "authority": "AMLA",
+      "type": "Report",
+      "title": "AMLA publishes EU-wide assessment of ML/TF threats and vulnerabilities in the crypto-asset sector",
+      "summary": "The thematic report covers the MiCA-regulated market, AML/CFT supervision of it, and emerging risks including DeFi, stablecoins and activity outside the AML/CFT perimeter. It identifies fraud as the most prevalent ML/TF threat.",
+      "what_changed": [
+        "Finds that supervisory practices differ across Member States and that FIUs have difficulty turning crypto-related reports into actionable intelligence.",
+        "Cites cross-border structures, fragmented information, uneven national capabilities and technological dependencies as factors exploited by illicit actors.",
+        "Sets five priority areas: risk-based supervision (governance, CDD, monitoring, STRs); cross-border and nested relationships; blockchain-analytics capability; quality of financial intelligence; and monitoring of DeFi, stablecoins and out-of-perimeter activity.",
+        "The report draws on questionnaires to FIUs and supervisors, supervisory evidence and blockchain analytics."
+      ],
+      "who": "CASPs, AML/CFT supervisors, FIUs and firms with crypto-sector customers.",
+      "dates": "Published 15 December 2026. AMLA industry webinar on blockchain analytics on 13 January 2027; registration closes 6 January 2027.",
+      "tracker": "aml-package",
+      "links": [
+        {
+          "label": "AMLA — Crypto report: assessing ML/TF risks in the EU crypto-assets sector (15 Dec 2026)",
+          "url": "https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en",
+          "quality": "primary"
+        },
+        {
+          "label": "Regulation Tomorrow — AMLA thematic risk report on the EU crypto-asset sector",
+          "url": "https://www.regulationtomorrow.com/2026/12/amla-thematic-risk-report-ml-tf-threats-and-vulnerabilities-in-the-eu-crypto-asset-sector/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-eu-esma-unauthorised-casp-warning",
+      "region": "eu",
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "authority": "ESMA",
+      "type": "Statement",
+      "title": "ESMA warns clients of crypto providers without MiCA authorisation to check status and move assets",
+      "summary": "ESMA restates that, since 1 July 2026, only MiCA-authorised providers may offer crypto-asset services to EU clients, and sets out steps for clients of unauthorised or winding-down providers.",
+      "what_changed": [
+        "Clients are told to check the exact legal entity and its country of establishment against the ESMA register, since one brand can cover both authorised and unauthorised companies.",
+        "Options listed for clients of unauthorised providers are transfer to an authorised provider, transfer to a self-hosted wallet, or closing positions. Successor providers may require identity checks before restoring access.",
+        "ESMA says it is working with national authorities on providers operating without authorisation, with EBA and AMLA support where relevant.",
+        "The statement is a consumer warning and does not change the MiCA rules."
+      ],
+      "who": "Clients of crypto providers in the EU; CASPs receiving clients and assets from exiting providers.",
+      "dates": "Published 15 December 2026.",
+      "tracker": "mica",
+      "links": [
+        {
+          "label": "ESMA — Statement warning consumers of risks of using unauthorised crypto providers (ESMA74-1505669079-10896)",
+          "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-eu-esas-dora-ctpp-2026-designation",
+      "region": "eu",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "authority": "EBA / EIOPA / ESMA",
+      "type": "Supervisory decision",
+      "title": "ESAs publish 2026 list of 19 critical ICT third-party providers under DORA",
+      "summary": "The second annual designation keeps the number of critical ICT third-party providers (CTPPs) at 19. Changes from the 2025 list are limited to two substitutions of entities within the same groups.",
+      "what_changed": [
+        "Oracle EMEA Holdings Limited replaces Oracle Nederland BV, and Digital Realty Trust L.P. replaces InterXion HeadQuarters B.V., with both designated from 2027.",
+        "Others on the list include AWS EMEA, Google Cloud EMEA, Microsoft Ireland, IBM, SAP, Bloomberg, FIS, Equinix, Kyndryl, Accenture and Tata Consultancy Services.",
+        "Designation follows the DORA methodology, using financial entities' registers of information and assessment with EU competent authorities.",
+        "Oversight engagement continues through 2027 and will assess the providers' risk management and governance."
+      ],
+      "who": "Designated ICT providers, and EU financial entities that rely on them, including payment and e-money institutions and CASPs.",
+      "dates": "Published 16 December 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "ESMA — ESAs designate 19 ICT third-party providers as critical (16 Dec 2026)",
+          "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-uk-boe-systemic-stablecoin-final-code",
+      "region": "uk",
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "authority": "Bank of England",
+      "type": "Policy statement",
+      "title": "Bank of England publishes final policy and Code of Practice for systemic sterling stablecoins",
+      "summary": "The Bank keeps its June 2026 framework with targeted revisions. The Code text is final in substance, but will only be formally made once legislation gives the Bank powers over statutory trusts.",
+      "what_changed": [
+        "The temporary £40bn issuance guardrail per systemic stablecoin is retained, and Bank of England deposits held as backing remain unremunerated.",
+        "Redemption: the first-in-first-out requirement is removed. The 24-hour clock runs from receipt of a full redemption request to the making of the payment order or crediting of the holder's account.",
+        "Backing assets: CCPs are added as repo counterparties, and the interest-rate-risk part of the financial risk reserve may cover unrealised mark-to-market losses, subject to conditions.",
+        "Safeguarding: issuers must define daily reconciliation times for each product. Income on backing and reserve assets can be paid directly to the issuer's own account.",
+        "Capital and reserves: clarifications cover general business risk, stress testing, group resources and an indicative 0.5% haircut for the central bank liquidity facility."
+      ],
+      "who": "Issuers of sterling stablecoins that HM Treasury recognises as systemic, and their custody, banking and repo counterparties.",
+      "dates": "Published 15 December 2026. A supervisory statement, reporting requirements, failure arrangements and a joint Bank–FCA document follow in 2027; joint policy on DLT governance, finality and resilience in 2028.",
+      "tracker": "uk-systemic-stablecoins",
+      "links": [
+        {
+          "label": "Bank of England — Final sterling-denominated systemic stablecoins policy statement and Code of Practice (15 Dec 2026)",
+          "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+          "quality": "primary"
+        },
+        {
+          "label": "Regulation Tomorrow — Bank of England publishes final policy statement and Code of Practice",
+          "url": "https://www.regulationtomorrow.com/2026/12/uk-stablecoin-regime-bank-of-england-publishes-final-policy-statement-and-code-of-practice/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-uk-hmt-aml-supervision-report-2025-26",
+      "region": "uk",
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "authority": "HM Treasury",
+      "type": "Report",
+      "title": "HM Treasury publishes its 2025–26 report on AML/CTF supervision",
+      "summary": "The 14th annual report, required by regulation 51 of the Money Laundering Regulations 2017, covers supervisory and enforcement activity from 6 April 2025 to 5 April 2026.",
+      "what_changed": [
+        "Draws on data from the public-sector and professional body AML supervisors.",
+        "Covers registration and risk assessment of supervised populations, desk-based reviews and onsite visits, enforcement, and guidance and collaboration.",
+        "It reports on supervision under existing rules and does not change firms' obligations."
+      ],
+      "who": "AML/CTF supervisors and firms supervised under the Money Laundering Regulations 2017.",
+      "dates": "Published 15 December 2026.",
+      "tracker": "uk-mlrs",
+      "links": [
+        {
+          "label": "Regulation Tomorrow — AML/CFT reports (16 Dec 2026)",
+          "url": "https://www.regulationtomorrow.com/2026/12/aml-cft-reports/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-uk-home-office-fisher-review-interim-response",
+      "region": "uk",
+      "date": "2026-12-11",
+      "added": "2026-12-17",
+      "authority": "Home Office",
+      "type": "Consultation response",
+      "title": "Home Office interim response to the Fisher Review commits to a review of money laundering prosecutions",
+      "summary": "The government's interim response to Part Two of the Independent Review of Disclosure and Fraud Offences addresses money laundering offences, information sharing and whistleblower incentives. It announces further reviews and no immediate change in law.",
+      "what_changed": [
+        "The proposed summary-only money laundering offence is not adopted; it will be considered in a review of money laundering prosecutions to be completed within the 2027/28 financial year.",
+        "That review also covers where cases drop out before charge, standalone money laundering charges and prosecution of companies.",
+        "Further information-sharing measures will be considered after the March–May 2026 call for evidence. The response also refers to a planned Economic Crime Data Centre.",
+        "The government will consider legislation to strengthen the SFO's information-sharing powers, and supports an SFO whistleblower incentive scheme."
+      ],
+      "who": "Law enforcement, prosecutors and regulated-sector firms involved in economic crime information sharing.",
+      "dates": "Published 11 December 2026. The SFO whistleblower scheme consultation runs to 8 January 2027.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "GOV.UK — Tackling Fraud in the Digital Age: interim response (11 Dec 2026)",
+          "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-us-occ-genius-applications-waivers",
+      "region": "us",
+      "date": "2026-12-14",
+      "added": "2026-12-17",
+      "authority": "OCC",
+      "type": "Guidance",
+      "title": "OCC opens GENIUS Act applications and sets out its approach to waivers for existing stablecoin issuers",
+      "summary": "The OCC is accepting payment stablecoin issuer applications and waiver requests, and has published a licensing manual booklet on its process. From 18 January 2027, issuing payment stablecoins in the US generally requires prior approval.",
+      "what_changed": [
+        "Under section 5(f) of the Act, requirements can be waived for up to 12 months from 18 January 2027 for applicants with a substantially complete application pending on that date.",
+        "Eligible applicants are subsidiaries of insured depository institutions (not the institution itself) and applicants for federal qualified issuer status.",
+        "The OCC generally expects to waive the prior-approval requirement for existing issuers with a fully operational US issuance business, approved governance, compliance and risk policies, and clear compliance plans.",
+        "It has not identified generally applicable reasons to waive other provisions. Requests must be in writing and state the duration sought.",
+        "A waiver generally expires when the application is approved, or 90 days after it is denied or returned without a decision."
+      ],
+      "who": "National banks, federal savings associations and federal branches and their subsidiaries, nonbank applicants for federal qualified issuer status, and foreign payment stablecoin issuers.",
+      "dates": "Window open from 14 December 2026; the OCC aims to act on waiver requests generally by 18 January 2027.",
+      "tracker": "genius",
+      "links": [
+        {
+          "label": "OCC Bulletin 2026-65 — GENIUS Act applications and waiver requests (14 Dec 2026)",
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html",
+          "quality": "primary"
+        },
+        {
+          "label": "OCC News Release 2026-115 — Accepting applications and waiver requests",
+          "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-us-ofac-russia-gl-55g-115e",
+      "region": "us",
+      "date": "2026-12-14",
+      "added": "2026-12-17",
+      "authority": "US Treasury / OFAC",
+      "type": "Sanctions",
+      "title": "OFAC renews Sakhalin-2 and civil nuclear general licences to 18 June 2027 and updates eight Russia FAQs",
+      "summary": "General Licenses 55G and 115E replace the June 2026 versions. OFAC also amended Russia-related FAQs, including those on correspondent accounts, indirect funds transfers and foreign financial institutions, and published a joint blog post with OFSI.",
+      "what_changed": [
+        "GL 55G covers specified Sakhalin-2 services and related transactions involving Gazprombank; GL 115E covers civil nuclear transactions with named Russian banks and the Central Bank of Russia for projects begun before 21 November 2024.",
+        "FAQ 978: licences including GL 115E do not allow US institutions to hold correspondent or payable-through accounts for Directive 2 entities, so authorised transfers must be routed through a non-sanctioned, non-US institution.",
+        "FAQ 1182: foreign financial institutions may continue to facilitate transactions that are authorised or exempt under the Russia programme.",
+        "The other amended FAQs are 967, 999, 1011, 1117, 1203 and 1216.",
+        "The OFAC/OFSI post is reported to cover a September 2026 meeting on enforcement, licensing, digital assets and AI."
+      ],
+      "who": "US and foreign financial institutions processing Russia-related energy payments.",
+      "dates": "Issued 14 December 2026; both licences expire at 12:01 a.m. EDT on 18 June 2027.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "OFAC — Recent action, 14 Dec 2026",
+          "url": "https://ofac.treasury.gov/recent-actions/20261214",
+          "quality": "primary"
+        },
+        {
+          "label": "OFAC — FAQs updated 14 Dec 2026",
+          "url": "https://ofac.treasury.gov/faqs/updated/2026-12-14",
+          "quality": "primary"
+        },
+        {
+          "label": "Outbound Investment — GL 55G and GL 115E extended to June 2027",
+          "url": "https://outboundinvestment.com/us-ofac-russia-general-license-55g-115e-june-2027/",
+          "quality": "lower"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-us-ofac-scam-compound-enablers",
+      "region": "us",
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "authority": "US Treasury / OFAC",
+      "type": "Sanctions designations",
+      "title": "OFAC designates a Laos internet provider and five Cambodian security firms supporting scam compounds",
+      "summary": "OFAC designated six entities and two individuals under its cyber sanctions authority (E.O. 13694, as amended) for providing connectivity or security services to scam compounds in Burma and Cambodia.",
+      "what_changed": [
+        "Laos Mobile Communications Sole Co Ltd was designated for internet services to compounds in Burma, including Tai Chang 1.0, and for use of proxy services that made operators appear to be in the US.",
+        "The security firms are Leap Somnang, Security Response Cambodia, ZD Security (formerly BIC Security), Dara Security Service and Best Cambodia Security Service.",
+        "The individuals are Leap Somnang's owner Phat Kimleap and Ban Sophat, a Royal Cambodian Armed Forces colonel.",
+        "The designations target service providers to the compounds. The bases cited are material assistance, and leadership of a designated entity."
+      ],
+      "who": "US persons, and non-US institutions with exposure to Cambodian, Lao or Burmese counterparties and scam-related payment flows.",
+      "dates": "Designated 15 December 2026, with immediate effect.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "OFAC — Recent actions (Cyber-related Designations, 15 Dec 2026)",
+          "url": "https://ofac.treasury.gov/recent-actions",
+          "quality": "primary"
+        },
+        {
+          "label": "Compliance Alliance — Treasury targets enablers of human trafficking and scam compounds (text of release)",
+          "url": "https://compliancealliance.com/news-events/entry/treasury-targets-enablers-of-human-trafficking-and-scam-compounds/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-us-sec-wisdomtree-tokenised-etf-no-action",
+      "region": "us",
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "authority": "SEC (Division of Investment Management)",
+      "type": "Staff no-action letter",
+      "title": "SEC staff issue no-action response on tokenised ETF shares proposed by WisdomTree",
+      "summary": "Staff are reported to have said they would not recommend enforcement over a proposed ETF issuing tokenised shares alongside conventional ones, on the facts described in the request. The SEC letter itself could not be opened on this run.",
+      "what_changed": [
+        "The relief is reported to cover specified parts of Rule 6c-11, sections 18(f)(1) and 18(i), and section 17(d) and Rule 17d-1 under the Investment Company Act.",
+        "Conventional and tokenised shares would form one legal class with the same rights, convertible one-for-one through the transfer agent; only approved, verified wallets could hold or transfer tokens.",
+        "If secondary-market liquidity remained unavailable after remedial steps, the adviser would recommend stopping new tokenised issuance.",
+        "The response is a staff position with no legal force and does not amount to Commission approval. The fund's registration amendment is reported to take effect on 10 January 2027."
+      ],
+      "who": "ETF sponsors, transfer agents, broker-dealers and custodians working on tokenised fund shares.",
+      "dates": "Staff response dated 15 December 2026, as reported.",
+      "tracker": "sec-crypto",
+      "links": [
+        {
+          "label": "Securities.io — SEC staff no-action response for WisdomTree tokenised ETF plan",
+          "url": "https://www.securities.io/sec-staff-issues-no-action-response-for-wisdomtree-tokenized-etf-plan/",
+          "quality": "lower"
+        },
+        {
+          "label": "CCN (via Yahoo Finance) — SEC no-action letter for WisdomTree's tokenised ETF shares",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/sec-issues-landmark-no-action-114716875.html",
+          "quality": "lower"
+        }
+      ]
+    },
     {
       "id": "2026-12-03-bcbs-crypto-review-q1",
       "region": "global",
@@ -4953,13 +5405,6 @@
     },
     {
       "date": "2026-12-14",
-      "approx": true,
-      "region": "eu",
-      "title": "Parliament plenary second-reading vote on PSD3 and PSR (14–17 Dec session; day not confirmed)",
-      "tracker": "psd3-psr"
-    },
-    {
-      "date": "2026-12-14",
       "region": "us",
       "title": "Comments close on CFTC Regulation CTX and CAM proposals",
       "tracker": "cftc-crypto"
@@ -4972,16 +5417,28 @@
       "tracker": "misp"
     },
     {
-      "date": "2026-12-14",
-      "approx": true,
+      "date": "2026-12-15",
       "region": "eu",
-      "title": "Foreign Affairs Council expected to adopt 22nd Russia sanctions package (Coreper agreed 11 Dec)",
-      "tracker": null
+      "title": "Parliament plenary approved PSD3 and the PSR",
+      "tracker": "psd3-psr"
+    },
+    {
+      "date": "2026-12-15",
+      "region": "uk",
+      "title": "Bank of England final systemic stablecoin policy and Code of Practice published",
+      "tracker": "uk-systemic-stablecoins"
     },
     {
       "date": "2026-12-16",
       "region": "us",
       "title": "Comments due on proposed interagency third-party risk management guidance",
+      "tracker": null
+    },
+    {
+      "date": "2026-12-17",
+      "approx": true,
+      "region": "eu",
+      "title": "22nd Russia sanctions package: Official Journal publication expected (reported by Agence Europe)",
       "tracker": null
     },
     {
@@ -5012,15 +5469,8 @@
     {
       "date": "2026-12-31",
       "approx": true,
-      "region": "uk",
-      "title": "Bank of England final Code of Practice for systemic stablecoins (by end-2026)",
-      "tracker": "uk-systemic-stablecoins"
-    },
-    {
-      "date": "2026-12-31",
-      "approx": true,
       "region": "eu",
-      "title": "PSD3/PSR Official Journal publication expected (H2 2026)",
+      "title": "PSD3/PSR signature and Official Journal publication (approved 15 Dec; no date confirmed)",
       "tracker": "psd3-psr"
     },
     {
@@ -5044,6 +5494,18 @@
       "tracker": null
     },
     {
+      "date": "2027-01-06",
+      "region": "eu",
+      "title": "Registration closes for AMLA blockchain-analytics webinar",
+      "tracker": "aml-package"
+    },
+    {
+      "date": "2027-01-08",
+      "region": "uk",
+      "title": "SFO whistleblower incentive scheme consultation closes",
+      "tracker": null
+    },
+    {
       "date": "2027-01-09",
       "region": "us",
       "title": "FinCEN section 9714 special measure on MEXC Global takes effect (delayed from 10 Dec)",
@@ -5062,9 +5524,15 @@
       "tracker": "aml-package"
     },
     {
+      "date": "2027-01-13",
+      "region": "eu",
+      "title": "AMLA industry webinar on blockchain analytics",
+      "tracker": "aml-package"
+    },
+    {
       "date": "2027-01-18",
       "region": "us",
-      "title": "GENIUS Act and OCC final rule take effect",
+      "title": "GENIUS Act and OCC and FDIC final rules take effect; prior approval required to issue",
       "tracker": "genius"
     },
     {
@@ -5142,6 +5610,12 @@
       "region": "uk",
       "title": "RPIB Blueprint for future retail payments infrastructure handed to the Delivery Company (spring 2027)",
       "tracker": "uk-payments-reform"
+    },
+    {
+      "date": "2027-06-18",
+      "region": "us",
+      "title": "OFAC General Licenses 55G (Sakhalin-2) and 115E (civil nuclear) expire",
+      "tracker": null
     },
     {
       "date": "2027-06-21",
