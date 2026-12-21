@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T06:51:41Z",
-  "next_update": "2026-12-21",
+  "generated_at": "2026-12-21T06:51:40Z",
+  "next_update": "2026-12-24",
   "coverage_note": "Covers publications up to 16 December 2026. Updates run every Monday and Thursday.",
   "regions": [
     {
@@ -63,14 +63,14 @@
       "name": "European Central Bank (ECB)",
       "region": "eu",
       "url": "https://www.ecb.europa.eu/press/pr/html/index.en.html",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "hmt",
       "name": "HM Treasury",
       "region": "uk",
       "url": "https://www.gov.uk/government/organisations/hm-treasury",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fca",
@@ -91,7 +91,7 @@
       "name": "Payment Systems Regulator (PSR)",
       "region": "uk",
       "url": "https://www.psr.org.uk/news-and-updates/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "congress",
@@ -154,7 +154,7 @@
       "name": "Financial Action Task Force (FATF)",
       "region": "global",
       "url": "https://www.fatf-gafi.org/en/publications.html",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "fsb",
@@ -182,7 +182,7 @@
       "name": "Wolfsberg Group",
       "region": "global",
       "url": "https://wolfsberg-group.org/news",
-      "status": "unreachable"
+      "status": "checked"
     }
   ],
   "trackers": [
@@ -405,7 +405,7 @@
           "done": false
         }
       ],
-      "next": "Commission adoption of the submitted RTS as delegated acts. AMLA consultations close on supervisory-colleges RTS (23 December 2026), fine base-amount guidelines (25 February 2027) and outsourcing/reliance guidelines (26 February 2027).",
+      "next": "Commission adoption of the submitted RTS as delegated acts. AMLA consultations close on supervisory-colleges RTS (23 December 2026), fine base-amount guidelines (25 February 2027) and outsourcing/reliance guidelines (26 February 2027); public hearing on the risk-factor and suspicious-indicator guidelines on 5 February 2027.",
       "authorities": [
         "AMLA",
         "European Commission",
@@ -441,9 +441,14 @@
           "label": "AMLA — Crypto report: assessing ML/TF risks in the EU crypto-assets sector (15 Dec 2026)",
           "url": "https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en",
           "quality": "primary"
+        },
+        {
+          "label": "AMLA — consultation on EU-wide risk factor guidelines (18 Dec 2026)",
+          "url": "https://www.amla.europa.eu/press-release-amla-consults-new-eu-wide-risk-factor-guidelines_en",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     {
       "id": "mica",
@@ -537,7 +542,7 @@
       "name": "Market Integration & Supervision Package (ESMA supervision)",
       "short": "MISP",
       "stage": "proposal",
-      "stage_label": "ECON position adopted — plenary mandate and trilogues next",
+      "stage_label": "Trilogues under way — first held 17 December 2026",
       "summary": "A Commission legislative package (4 December 2025) to deepen capital-markets integration. It would give ESMA direct supervision of certain market infrastructure and crypto firms.",
       "points": [
         "The Commission proposed that ESMA directly supervise all MiCA-authorised CASPs, as well as significant CCPs, CSDs and trading venues.",
@@ -567,13 +572,17 @@
           "done": true
         },
         {
-          "date": "2027",
-          "label": "Trilogue negotiations expected",
-          "done": false,
-          "approx": true
+          "date": "2026-12-17",
+          "label": "First trilogue (reported by Agence Europe)",
+          "done": true
+        },
+        {
+          "date": "2027-01-27",
+          "label": "Second trilogue",
+          "done": false
         }
       ],
-      "next": "Announcement of Parliament's negotiating mandate in plenary (December session), then trilogues with the Council.",
+      "next": "Second trilogue on 27 January 2027 under the Lithuanian Presidency; ESMA supervision of significant CASPs remains the main open issue.",
       "authorities": [
         "European Commission",
         "Council of the EU",
@@ -595,9 +604,14 @@
           "label": "Norton Rose Fulbright — Parliament progresses MISP",
           "url": "https://www.regulationtomorrow.com/2026/10/european-parliament-progresses-negotiations-on-misp-package/",
           "quality": "secondary"
+        },
+        {
+          "label": "Agence Europe — Interinstitutional negotiations on MISP begin",
+          "url": "https://agenceurope.eu/en/bulletin/article/14007/29/interinstitutional-negotiations-between-eu-co-legislators-on-misp-legislative-package-begin",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-12-10"
+      "updated": "2026-12-21"
     },
     {
       "id": "digital-euro",
@@ -1314,9 +1328,20 @@
           "date": "2026-12-15",
           "label": "Staff no-action response on tokenised ETF shares (WisdomTree), as reported",
           "done": true
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Broker-dealer crypto proposal published in the Federal Register (91 FR 83412); 60-day comment period starts",
+          "done": true
+        },
+        {
+          "date": "2027-02-16",
+          "label": "Comments due on broker-dealer crypto proposal",
+          "done": false,
+          "approx": true
         }
       ],
-      "next": "The SEC reviews comments on Regulation Crypto Assets ahead of a final rule; comments on the broker-dealer crypto proposal are due 60 days after Federal Register publication; trading proposals to follow.",
+      "next": "The SEC reviews comments on Regulation Crypto Assets ahead of a final rule; comments on the broker-dealer crypto proposal are due 60 days after its 17 December Federal Register publication (mid-February 2027); trading proposals to follow.",
       "authorities": [
         "SEC"
       ],
@@ -1340,9 +1365,14 @@
           "label": "White & Case — proposal explained",
           "url": "https://www.whitecase.com/insight-alert/sec-proposes-regulation-crypto-assets-rulemaking",
           "quality": "secondary"
+        },
+        {
+          "label": "Federal Register — Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets (FR Doc 2026-25711)",
+          "url": "https://public-inspection.federalregister.gov/2026-25711.pdf",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     {
       "id": "cftc-crypto",
@@ -1516,10 +1546,9 @@
           "done": true
         },
         {
-          "date": "2026-12",
-          "label": "US and Mexico mutual evaluation reports expected to be published (US published 1 Dec)",
-          "done": false,
-          "approx": true
+          "date": "2026-12-17",
+          "label": "Mexico mutual evaluation report published; Mexico placed in enhanced follow-up",
+          "done": true
         },
         {
           "date": "2027-02-22",
@@ -1527,7 +1556,7 @@
           "done": false
         }
       ],
-      "next": "Publication of the Mexico MER (expected December 2026; Mexican press reports 17 December, not confirmed by the FATF); the February 2027 plenary will revisit Vietnam and possible countermeasures on Myanmar.",
+      "next": "The February 2027 plenary (22–26 February) will revisit Vietnam and possible countermeasures on Myanmar.",
       "authorities": [
         "FATF"
       ],
@@ -1571,9 +1600,14 @@
           "label": "FATF — Key Principles on the risk-based approach, 7 Dec 2026",
           "url": "https://www.fatf-gafi.org/en/news/strategic-dialogue-2026.html",
           "quality": "primary"
+        },
+        {
+          "label": "FATF — Mutual Evaluation Report of Mexico 2026",
+          "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/mexico-mer-2026.html",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-12-10"
+      "updated": "2026-12-21"
     },
     {
       "id": "fsb-stablecoins",
@@ -5318,6 +5352,186 @@
         }
       ],
       "added": "2026-12-14"
+    },
+    {
+      "id": "2026-12-17-eu-council-22nd-russia-package-adopted",
+      "region": "eu",
+      "date": "2026-12-17",
+      "added": "2026-12-21",
+      "authority": "Council of the EU",
+      "type": "Sanctions legislation",
+      "title": "Council formally adopts the 22nd Russia sanctions package and extends economic sanctions to the end of 2029",
+      "summary": "The Council adopted the 22nd package on 17 December 2026 and published the legal acts in the Official Journal. The package adds 163 listings and extends the sectoral economic sanctions by 36 months, to 31 December 2029.",
+      "what_changed": [
+        "Asset freezes on six further Russian banks, and a transaction ban (including use of financial-messaging services) on 64 more Russian banks and financial institutions, per the Council; Malta's Sanctions Monitoring Board counts 63 additions to Annex XIV.",
+        "Transaction bans on four third-country entities that help circumvent sanctions or connect to Russia's SPFS, including institutions in Kyrgyzstan, Serbia and Vietnam; listings of several other third-country banks are lifted.",
+        "First use of the crypto anti-circumvention tool: a transaction ban on all CASPs and crypto exchange/transfer platforms established in Kyrgyzstan, plus a ban covering 19 crypto and payment platforms in Russia and third countries, mostly linked to A7.",
+        "New listing criterion for persons supporting Russia's crypto-asset infrastructure; seven Russian crypto-mining firms listed. The Commission will publish crypto wallet addresses linked to designated persons.",
+        "Main amending act is Council Regulation (EU) 2026/2846 amending Regulation 833/2014, alongside acts under Regulation 269/2014 and parallel Belarus measures."
+      ],
+      "who": "All EU operators, in particular banks, payment and e-money institutions and CASPs.",
+      "dates": "Adopted and published 17 December 2026. Economic sanctions now run to 31 December 2029. Phased application dates for some measures are set in the acts (not confirmed here).",
+      "tracker": null,
+      "links": [
+        {
+          "label": "Council — 22nd package adopted; sanctions extended for three more years (17 Dec 2026)",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+          "quality": "primary"
+        },
+        {
+          "label": "European Commission (DG FISMA) — EU adopts 22nd package (17 Dec 2026)",
+          "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+          "quality": "primary"
+        },
+        {
+          "label": "EUR-Lex — Council Regulation (EU) 2026/2846",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+          "quality": "primary"
+        },
+        {
+          "label": "Malta Sanctions Monitoring Board — summary of Regulation 2026/2846",
+          "url": "https://smb.gov.mt/sanctions-under-ukraine-territorial-integrity-regime/council-regulation-eu-2026-2846-of-17-december-2026-amending-regulation-eu-no-833-2014/",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-eu-amla-risk-factor-guidelines-consultation",
+      "region": "eu",
+      "date": "2026-12-18",
+      "added": "2026-12-21",
+      "authority": "AMLA",
+      "type": "Consultation",
+      "title": "AMLA consults on EU-wide guidelines on ML/TF risk factors and suspicious-activity indicators",
+      "summary": "AMLA has opened a consultation on draft guidelines that bring seven AMLR mandates into a single framework of ML/TF risk factors and indicators of suspicious activity for all obliged entities.",
+      "what_changed": [
+        "Sets common EU risk factors and suspicious-activity indicators, organised by sector so most firms need only the general part and their own sector chapter.",
+        "Covers PEPs, assessment of a customer's net worth for personalised services, and risks linked to geographic areas outside the EU.",
+        "Includes dedicated CASP guidance on self-hosted wallets and crypto correspondent services.",
+        "Introduces the first EU-level risk factors for some non-financial sectors."
+      ],
+      "who": "All obliged entities under the AMLR, notably CASPs and non-financial obliged entities.",
+      "dates": "Published 18 December 2026. Public hearing 5 February 2027. The guidelines apply once finalised.",
+      "tracker": "aml-package",
+      "links": [
+        {
+          "label": "AMLA — AMLA consults on new EU-wide risk factor guidelines (18 Dec 2026)",
+          "url": "https://www.amla.europa.eu/press-release-amla-consults-new-eu-wide-risk-factor-guidelines_en",
+          "quality": "primary"
+        },
+        {
+          "label": "Regulation Tomorrow — AMLA consults on draft guidelines on risk factors",
+          "url": "https://www.regulationtomorrow.com/2026/12/amla-consults-on-draft-guidelines-on-risk-factors/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-eu-misp-first-trilogue",
+      "region": "eu",
+      "date": "2026-12-17",
+      "added": "2026-12-21",
+      "authority": "European Parliament / Council of the EU",
+      "type": "Legislative negotiation",
+      "title": "Parliament and Council hold first trilogue on the Market Integration and Supervision Package",
+      "summary": "Negotiators for the Parliament and the Council held the first MISP trilogue on 17 December 2026, at which each side presented its position, according to Agence Europe.",
+      "what_changed": [
+        "Agence Europe reports early convergence on the DLT pilot regime, post-trade infrastructure interconnection and some asset-management aspects.",
+        "ESMA governance and direct supervision, including of significant CASPs as proposed in the ECON position, remains the main open issue.",
+        "The next trilogue is scheduled for 27 January 2027, under the Lithuanian Council Presidency."
+      ],
+      "who": "CASPs, market infrastructures, asset managers and ESMA.",
+      "dates": "First trilogue 17 December 2026; next trilogue 27 January 2027.",
+      "tracker": "misp",
+      "links": [
+        {
+          "label": "Agence Europe — Interinstitutional negotiations on MISP begin",
+          "url": "https://agenceurope.eu/en/bulletin/article/14007/29/interinstitutional-negotiations-between-eu-co-legislators-on-misp-legislative-package-begin",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-global-fatf-mexico-mer",
+      "region": "global",
+      "date": "2026-12-17",
+      "added": "2026-12-21",
+      "authority": "FATF / GAFILAT",
+      "type": "Mutual evaluation",
+      "title": "FATF and GAFILAT publish the 2026 mutual evaluation of Mexico and place it in enhanced follow-up",
+      "summary": "The joint FATF–GAFILAT mutual evaluation of Mexico, based on a March 2026 on-site visit, places Mexico in enhanced follow-up. Mexico is not grey-listed.",
+      "what_changed": [
+        "Effectiveness: substantial for IO2, IO6 and IO9; moderate for IO1, IO3, IO10 and IO11; low for IO4 (preventive measures), IO5 (beneficial ownership), IO7 (ML investigation and prosecution) and IO8 (confiscation). No high ratings.",
+        "Technical compliance: 7 compliant, 20 largely compliant, 13 partially compliant, none non-compliant. Partially compliant ratings include R.1, R.15 (new technologies/VASPs), R.22–25 and R.28.",
+        "Key recommended actions, to be completed within three years, cover a risk-based approach for non-financial sectors, beneficial ownership transparency, prioritising ML prosecutions and confiscation."
+      ],
+      "who": "Firms with Mexican customer or correspondent exposure, for country-risk assessment.",
+      "dates": "Published 17 December 2026. Mexico reports progress under enhanced follow-up.",
+      "tracker": "fatf",
+      "links": [
+        {
+          "label": "FATF — Mutual Evaluation Report of Mexico 2026",
+          "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/mexico-mer-2026.html",
+          "quality": "primary"
+        },
+        {
+          "label": "FATF — Mexico country page",
+          "url": "https://www.fatf-gafi.org/en/countries/detail/Mexico.html",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-us-ofac-iran-cuba-mmc-gl131m",
+      "region": "us",
+      "date": "2026-12-18",
+      "added": "2026-12-21",
+      "authority": "US Treasury / OFAC",
+      "type": "Sanctions designations and licences",
+      "title": "OFAC designates Iranian petroleum-trade networks and Cuban financial facilitators, and amends the Lukoil general licence",
+      "summary": "OFAC added 33 SDN entries under Iran, Cuba and counter-terrorism authorities, removed 15 Iran-related entries, issued a new Iran wind-down licence and amended Russia General Licence 131.",
+      "what_changed": [
+        "Iran (E.O. 13846): entities and individuals in India, Turkey, Oman, the UAE, Pakistan and China linked to Iranian petroleum and petrochemical trade, including U M Khona and Co (India); an LPG tanker identified as blocked property.",
+        "Cuba (E.O. 14404): five individuals and ten entities described as financial facilitators of the Cuban government; the already-listed London-based Havin Bank Limited gains an E.O. 14404 tag.",
+        "Maniac Murder Cult added to the SDN List as a Specially Designated Global Terrorist, with a secondary-sanctions risk note.",
+        "New Iran General Licence II authorises wind-down with U M Khona and Co; Russia GL 131M amends the Lukoil International GmbH authorisation; Russia FAQs 1224 and 1225 updated.",
+        "15 Iran-related removals under E.O. 13902, including Babylon Navigation DMCC (UAE) and nine tankers."
+      ],
+      "who": "US persons and financial institutions screening against the SDN List; non-US financial institutions with secondary-sanctions exposure.",
+      "dates": "Effective 18 December 2026. Licence expiry dates are set in GL II and GL 131M.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "OFAC — Recent actions, 18 December 2026",
+          "url": "https://ofac.treasury.gov/recent-actions/20261218",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-us-fincen-identity-fta",
+      "region": "us",
+      "date": "2026-12-18",
+      "added": "2026-12-21",
+      "authority": "FinCEN",
+      "type": "Financial Trend Analysis",
+      "title": "FinCEN analysis links $319 billion of 2025 suspicious activity to identity-related schemes",
+      "summary": "FinCEN published a Financial Trend Analysis of identity-related suspicious activity in BSA reports filed between 2019 and 2025, finding that fraud dominates. It sets no new requirements.",
+      "what_changed": [
+        "About $319 billion of suspicious activity reported in 2025 was linked to identity-related activity.",
+        "The analysis looks at how criminals exploit or bypass identity validation, verification and authentication processes.",
+        "Published as data analysis for BSA-covered institutions; it is not guidance or a rule."
+      ],
+      "who": "BSA-covered financial institutions (information only).",
+      "dates": "Published 18 December 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "FinCEN — FinCEN analysis reveals $319 billion linked to identity-related suspicious activity (18 Dec 2026)",
+          "url": "https://www.fincen.gov/news/news-releases/treasury-press-release-fincen-analysis-reveals-319-billion-linked-identity-related-suspicious-activity",
+          "quality": "primary"
+        }
+      ]
     }
   ],
   "upcoming": [
@@ -5436,16 +5650,14 @@
     },
     {
       "date": "2026-12-17",
-      "approx": true,
       "region": "eu",
-      "title": "22nd Russia sanctions package: Official Journal publication expected (reported by Agence Europe)",
+      "title": "22nd Russia sanctions package adopted and published in the Official Journal",
       "tracker": null
     },
     {
       "date": "2026-12-17",
-      "approx": true,
       "region": "global",
-      "title": "Mexico FATF mutual evaluation report publication (reported by Mexican press)",
+      "title": "Mexico FATF mutual evaluation report published",
       "tracker": "fatf"
     },
     {
@@ -5665,6 +5877,37 @@
       "region": "eu",
       "title": "AMLA guidelines on business-wide risk assessment and ongoing monitoring apply",
       "tracker": "aml-package"
+    },
+    {
+      "date": "2026-12-17",
+      "region": "eu",
+      "title": "First MISP trilogue held (reported by Agence Europe)",
+      "tracker": "misp"
+    },
+    {
+      "date": "2027-01-27",
+      "region": "eu",
+      "title": "Second MISP trilogue",
+      "tracker": "misp"
+    },
+    {
+      "date": "2027-02-01",
+      "region": "uk",
+      "title": "MLR 2026 amendments: cryptoasset correspondent relationship provisions commence",
+      "tracker": "uk-mlrs"
+    },
+    {
+      "date": "2027-02-05",
+      "region": "eu",
+      "title": "AMLA public hearing on draft risk-factor and suspicious-indicator guidelines",
+      "tracker": "aml-package"
+    },
+    {
+      "date": "2027-02-16",
+      "approx": true,
+      "region": "us",
+      "title": "Comments due on SEC broker-dealer crypto financial responsibility proposal",
+      "tracker": "sec-crypto"
     }
   ]
 }
