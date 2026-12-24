@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T06:51:40Z",
-  "next_update": "2026-12-24",
-  "coverage_note": "Covers publications up to 16 December 2026. Updates run every Monday and Thursday.",
+  "generated_at": "2026-12-24T07:18:05Z",
+  "next_update": "2026-12-28",
+  "coverage_note": "Covers publications up to 23 December 2026. Updates run every Monday and Thursday.",
   "regions": [
     {
       "id": "eu",
@@ -133,7 +133,7 @@
       "name": "FDIC",
       "region": "us",
       "url": "https://www.fdic.gov/news/press-releases",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "sec",
@@ -405,7 +405,7 @@
           "done": false
         }
       ],
-      "next": "Commission adoption of the submitted RTS as delegated acts. AMLA consultations close on supervisory-colleges RTS (23 December 2026), fine base-amount guidelines (25 February 2027) and outsourcing/reliance guidelines (26 February 2027); public hearing on the risk-factor and suspicious-indicator guidelines on 5 February 2027.",
+      "next": "Commission adoption of the submitted RTS as delegated acts. The supervisory-colleges RTS consultation closed on 23 December 2026. Still open: fine base-amount guidelines (to 25 February 2027) and outsourcing/reliance guidelines (to 26 February 2027); public hearing on the risk-factor and suspicious-indicator guidelines on 5 February 2027.",
       "authorities": [
         "AMLA",
         "European Commission",
@@ -448,7 +448,7 @@
           "quality": "primary"
         }
       ],
-      "updated": "2026-12-21"
+      "updated": "2026-12-24"
     },
     {
       "id": "mica",
@@ -808,7 +808,7 @@
           "done": false
         }
       ],
-      "next": "Final DeFi and perimeter guidance in January 2027; FCA Financial Crime Guide consultation closes 24 December 2026; the gateway window for existing firms closes 28 February 2027.",
+      "next": "Final DeFi and perimeter guidance in January 2027. The FCA Financial Crime Guide consultation closed on 24 December 2026; the gateway window for existing firms closes 28 February 2027.",
       "authorities": [
         "HM Treasury",
         "FCA"
@@ -845,7 +845,7 @@
           "quality": "primary"
         }
       ],
-      "updated": "2026-12-10"
+      "updated": "2026-12-24"
     },
     {
       "id": "uk-systemic-stablecoins",
@@ -1119,7 +1119,8 @@
         "On 8 April 2026 FinCEN and OFAC jointly proposed AML/CFT and sanctions programme rules for PPSIs. These include technical capability to block, freeze and reject transactions, and make stablecoin transfers subject to the Travel Rule. A separate customer identification programme (CIP) proposal followed in June 2026.",
         "On 17 August 2026 Treasury proposed rules on issuance, offer and sale under Section 3, including a pathway for foreign issuers. Earlier, on 3 April 2026, it proposed principles for when a state regime is 'substantially similar'.",
         "The Federal Reserve proposed its rules on 24 September 2026, and the FDIC published proposals in spring 2026 (finalised 10 December 2026).",
-        "On 14 December 2026 the OCC opened applications and waiver requests. It generally expects to waive the prior-approval requirement for existing, fully operational US issuers with a substantially complete application pending on 18 January 2027."
+        "On 14 December 2026 the OCC opened applications and waiver requests. It generally expects to waive the prior-approval requirement for existing, fully operational US issuers with a substantially complete application pending on 18 January 2027.",
+        "On 23 December 2026 Treasury finalised the principles for judging whether a state regime is 'substantially similar', with a transitional safe harbour of up to 12 months for existing state-licensed issuers while their state's certification proceeds. Treasury will announce when the Certification Review Committee starts accepting certifications."
       ],
       "timeline": [
         {
@@ -1163,12 +1164,17 @@
           "done": true
         },
         {
+          "date": "2026-12-23",
+          "label": "Treasury final rule on state-regime similarity principles and 12-month safe harbour",
+          "done": true
+        },
+        {
           "date": "2027-01-18",
           "label": "Act and OCC and FDIC rules take effect",
           "done": false
         }
       ],
-      "next": "Final rules from FinCEN/OFAC, Treasury, the Fed and the NCUA (whose final rule was reported sent for White House review on 4 December 2026). Treasury's AML proposal envisages final rules taking effect 12 months after issuance.",
+      "next": "Act and OCC and FDIC rules take effect on 18 January 2027. Still to come: final rules from FinCEN/OFAC, the Fed and the NCUA (whose final rule was reported sent for White House review on 4 December 2026), and Treasury's Section 3 rule; Treasury will announce when state certifications can be submitted. Treasury's AML proposal envisages final rules taking effect 12 months after issuance.",
       "authorities": [
         "Treasury",
         "OCC",
@@ -1224,9 +1230,14 @@
           "label": "Yahoo Finance — NCUA sends final GENIUS Act rule to White House",
           "url": "https://finance.yahoo.com/markets/crypto/articles/ncua-sends-final-genius-act-221922132.html",
           "quality": "lower"
+        },
+        {
+          "label": "US Treasury — final rule on state-level regimes and transitional safe harbour (23 Dec 2026)",
+          "url": "https://home.treasury.gov/news/press-releases/sb0721",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-24"
     },
     {
       "id": "clarity",
@@ -1240,7 +1251,8 @@
         "The House passed the bill on 17 July 2025 (294–134). Senate Banking advanced its version on 14 May 2026 (15–9).",
         "On 15 September 2026 a Senate cloture vote on the motion to proceed failed 49–50, short of the 60 needed. The vote was procedural, not on the bill's substance.",
         "Reported sticking points were ethics rules on officials' digital asset holdings and whether stablecoin rewards or yield should be allowed.",
-        "A motion to reconsider was entered, so the bill is not formally dead. Without a statute, the SEC and CFTC are proceeding with rulemaking under their existing authority."
+        "A motion to reconsider was entered, so the bill is not formally dead. Without a statute, the SEC and CFTC are proceeding with rulemaking under their existing authority.",
+        "The Senate adjourned for the year with only pro forma sessions (no business) scheduled until it adjourns sine die on 3 January 2027, when the 119th Congress ends. No further Senate action on the bill is scheduled."
       ],
       "timeline": [
         {
@@ -1257,9 +1269,14 @@
           "date": "2026-09-15",
           "label": "Senate cloture vote fails 49–50",
           "done": true
+        },
+        {
+          "date": "2027-01-03",
+          "label": "119th Congress ends; pending bills lapse",
+          "done": false
         }
       ],
-      "next": "Any further Senate action would have to happen before the 119th Congress ends in January 2027. Otherwise, legislation would need to be reintroduced.",
+      "next": "With no Senate business before the 119th Congress ends on 3 January 2027, market structure legislation would need to be reintroduced in the 120th Congress.",
       "authorities": [
         "US Congress",
         "SEC",
@@ -1280,9 +1297,14 @@
           "label": "Orrick — what's next for digital asset regulation",
           "url": "https://www.orrick.com/en/Insights/2026/10/The-CLARITY-Act-Stalls-in-the-Senate-Whats-Next-for-Digital-Asset-Regulation",
           "quality": "secondary"
+        },
+        {
+          "label": "Senate Democrats — schedule for pro forma sessions and 3 January 2027",
+          "url": "https://www.democrats.senate.gov/2026/12/20/schedule-for-pro-forma-sessions-and-sunday-january-3-2027",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-12-24"
     },
     {
       "id": "sec-crypto",
@@ -1816,7 +1838,8 @@
         "Annual Economic Report, 23 June 2026 (Chapter III): the BIS says current stablecoin designs fall short on key properties of money, particularly singleness. It calls for tokenisation to be brought into the two-tier monetary system anchored in central bank money.",
         "A 28 August 2026 speech set out the BIS view that tokenised deposits should carry most day-to-day and wholesale payments, with stablecoins in a complementary role.",
         "An October 2026 BIS working paper by Harvard Business School authors finds that centralised crypto exchanges play a role similar to correspondent banks in stablecoin cross-border payments.",
-        "CPMI report, 29 October 2026: sets out four central bank roles (issuer, operator, overseer, catalyst) as tokenised deposits, stablecoins and non-bank PSPs develop, and supports settlement in central bank money for systemically important systems."
+        "CPMI report, 29 October 2026: sets out four central bank roles (issuer, operator, overseer, catalyst) as tokenised deposits, stablecoins and non-bank PSPs develop, and supports settlement in central bank money for systemically important systems.",
+        "CPMI Brief No 14 (18 December 2026) reports a survey of 104 central banks: 79% are exploring tokenised wholesale central bank money, retail CBDCs or both, with work shifting towards wholesale. BIS Paper No 179 (21 December 2026) compares how US, EU and UK reserve rules shape stablecoins' balance-sheet effects (authors' views)."
       ],
       "timeline": [
         {
@@ -1832,6 +1855,16 @@
         {
           "date": "2026-10-29",
           "label": "CPMI report on central bank money in the evolving payment system",
+          "done": true
+        },
+        {
+          "date": "2026-12-18",
+          "label": "CPMI Brief 14: 2025 survey on tokenisation, retail CBDCs and crypto",
+          "done": true
+        },
+        {
+          "date": "2026-12-21",
+          "label": "BIS Paper 179 on stablecoins across regulatory regimes",
           "done": true
         }
       ],
@@ -1854,9 +1887,14 @@
           "label": "BIS/CPMI — roles of central banks and central bank money report",
           "url": "https://www.bis.org/publications/roles-central-banks-and-central-bank-money-evolving-payment-system",
           "quality": "primary"
+        },
+        {
+          "label": "BIS — CPMI Brief No 14 (18 Dec 2026)",
+          "url": "https://www.bis.org/publications/cpmi-brief-14-setting-foundation---results-2025-bis-survey-tokenisation--retail-central-bank-digital",
+          "quality": "primary"
         }
       ],
-      "updated": "2026-11-02"
+      "updated": "2026-12-24"
     }
   ],
   "updates": [
@@ -5532,6 +5570,219 @@
           "quality": "primary"
         }
       ]
+    },
+    {
+      "id": "2026-12-23-us-treasury-genius-state-similarity-final-rule",
+      "region": "us",
+      "date": "2026-12-23",
+      "added": "2026-12-24",
+      "authority": "US Treasury",
+      "type": "Final rule",
+      "title": "Treasury finalises GENIUS Act principles for 'substantially similar' state stablecoin regimes and a 12-month transitional safe harbour",
+      "summary": "Treasury issued a final rule setting the broad-based principles against which a state's payment stablecoin regime is judged substantially similar to the federal framework. It also gives existing state-licensed issuers a transitional safe harbour of up to 12 months while their state's certification is processed.",
+      "what_changed": [
+        "Finalises the principles first proposed on 3 April 2026. States review their regimes against them and then certify to the Stablecoin Certification Review Committee.",
+        "Issuers with up to USD 10bn in consolidated outstanding issuance may opt for state supervision where the state regime qualifies.",
+        "Existing state-licensed issuers may keep operating for up to 12 months while the state's substantial-similarity certification proceeds.",
+        "Treasury will announce when the Committee starts accepting certifications. States can prepare using the Committee's interim final rule on forms and procedures (91 FR 61688, 30 September 2026)."
+      ],
+      "who": "State regulators and state-licensed payment stablecoin issuers, and firms planning to issue under a state regime.",
+      "dates": "Issued 23 December 2026. The release does not state an effective date. The GENIUS Act itself takes effect on 18 January 2027.",
+      "tracker": "genius",
+      "links": [
+        {
+          "label": "US Treasury — GENIUS Act final rule on state-level regimes and transitional safe harbour (23 Dec 2026)",
+          "url": "https://home.treasury.gov/news/press-releases/sb0721",
+          "quality": "primary"
+        },
+        {
+          "label": "US Treasury — final rule text (PDF)",
+          "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "Federal Register — Certification Review Committee interim final rule (30 Sep 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/09/30/2026-19966/forms-and-procedures-for-review-of-state-certifications-by-the-stablecoin-certification-review",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-us-fincen-whistleblower-final-rule",
+      "region": "us",
+      "date": "2026-12-21",
+      "added": "2026-12-24",
+      "authority": "FinCEN",
+      "type": "Final rule",
+      "title": "FinCEN finalises AML and sanctions whistleblower award programme rule",
+      "summary": "FinCEN issued a final rule putting into operation the whistleblower award programme under 31 U.S.C. 5323, as amended by the AML Act 2020 and the AML Whistleblower Improvement Act. Awards are generally 10–30% of monetary sanctions collected.",
+      "what_changed": [
+        "Awards apply where original information leads to a Treasury or DOJ action under the BSA, IEEPA, TWEA or the Kingpin Act that yields monetary sanctions over USD 1m; certain related actions also qualify.",
+        "Sets procedures for submitting tips and award applications, eligibility criteria and how claims are adjudicated. Awards are paid only from amounts actually collected.",
+        "Confirms anti-retaliation protections, with complaints to the Department of Labor and, in some cases, federal court. The programme gives no amnesty or immunity.",
+        "Treasury highlights Iran-related BSA/sanctions violations by proxies outside Iran and fraud-linked BSA or sanctions violations as priority areas."
+      ],
+      "who": "Financial institutions and other persons subject to the BSA and US sanctions, and their employees.",
+      "dates": "Announced 21 December 2026. Effective 30 days after Federal Register publication (date not yet confirmed). FinCEN expects first payouts in June 2027.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "FinCEN — Treasury takes final step to begin whistleblower awards (21 Dec 2026)",
+          "url": "https://www.fincen.gov/news/news-releases/treasury-press-release-treasury-takes-final-step-begin-whistleblower-awards/",
+          "quality": "primary"
+        },
+        {
+          "label": "FinCEN — Whistleblower final rule (PDF)",
+          "url": "https://www.fincen.gov/sites/default/files/100/Whistleblower-Final-Rule.pdf",
+          "quality": "primary"
+        },
+        {
+          "label": "ABA Banking Journal — FinCEN finalises rule to pay whistleblowers",
+          "url": "https://bankingjournal.aba.com/2026/12/fincen-finalizes-rule-to-pay-whistleblowers-for-financial-crime-tips/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-eu-esas-board-of-appeal-dora-interxion",
+      "region": "eu",
+      "date": "2026-12-22",
+      "added": "2026-12-24",
+      "authority": "Joint Board of Appeal of the ESAs",
+      "type": "Appeal decision",
+      "title": "ESAs' Board of Appeal upholds InterXion's designation as a critical ICT third-party provider under DORA",
+      "summary": "The Joint Board of Appeal unanimously dismissed InterXion HeadQuarters B.V.'s appeal against the ESAs' 11 November 2025 decision designating it a critical ICT third-party service provider. It is the first time a joint ESAs decision has been challenged before the Board.",
+      "what_changed": [
+        "InterXion (Digital Realty group) argued that data-centre and colocation services are not ICT services, and challenged the information and calculation methodology used to assess criticality.",
+        "The Board held that InterXion provides and continuously operates an essential component of the integrated systems through which ICT services are delivered, so its services qualify.",
+        "It found the ESAs were right to use financial entities' registers of information as the primary, mandatory data source, and that the thresholds were met even under alternative calculations.",
+        "The designation stands in full, so InterXion remains subject to ESA oversight as a CTPP."
+      ],
+      "who": "ICT third-party providers to EU financial entities, particularly data-centre and infrastructure providers, and financial entities relying on them.",
+      "dates": "Decision announced 22 December 2026.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "EBA — Joint Board of Appeal dismisses InterXion appeal on DORA designation (22 Dec 2026)",
+          "url": "https://www.eba.europa.eu/publications-and-media/press-releases/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation",
+          "quality": "primary"
+        },
+        {
+          "label": "ESMA — same announcement",
+          "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-uk-persia-international-bank-administration-ofsi-licence",
+      "region": "uk",
+      "date": "2026-12-22",
+      "added": "2026-12-24",
+      "authority": "Bank of England / PRA / OFSI",
+      "type": "Supervisory action and sanctions licence",
+      "title": "Sanctioned Iranian-owned Persia International Bank seeks administration; OFSI issues general licence for the insolvency",
+      "summary": "Persia International Bank Plc, a UK subsidiary of Bank Mellat and Bank Tejarat subject to UK sanctions reimposed in September 2025, has applied to court for an administration order. OFSI has issued a general licence permitting payments and other steps connected with the insolvency proceedings.",
+      "what_changed": [
+        "The bank's board notified the Bank of England and PRA on 22 December 2026. The Bank and PRA indicated they are minded not to object; the PRA has imposed business restrictions, including limits on accepting deposits.",
+        "If the court grants the order, the FSCS will pay eligible deposits up to £120,000 (£240,000 for eligible joint accounts), subject to sanctions.",
+        "OFSI General Licence INT/2026/11801274, issued 23 December 2026 under regulation 40 of the Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019, allows insolvency practitioners and others to make or receive payments and take steps connected with the proceedings."
+      ],
+      "who": "Insolvency practitioners, counterparties and depositors of Persia International Bank, and firms handling related payments.",
+      "dates": "Notification 22 December 2026; general licence 23 December 2026. Administration depends on the court's order.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "Bank of England — statement on Persia International Bank Plc (22 Dec 2026)",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+          "quality": "primary"
+        },
+        {
+          "label": "OFSI — General Licence INT/2026/11801274 (23 Dec 2026)",
+          "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611801274",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-uk-hmt-digit-trading-settlement",
+      "region": "uk",
+      "date": "2026-12-21",
+      "added": "2026-12-24",
+      "authority": "HM Treasury",
+      "type": "Market infrastructure announcement",
+      "title": "HM Treasury confirms trading, pricing and settlement arrangements for the DIGIT digital gilt pilot",
+      "summary": "HM Treasury said Bloomberg and Tradeweb will support trading and pricing of DIGIT, its digitally native gilt pilot, with on-chain settlement on HSBC Orion or LSEG DSD and a link between the two platforms.",
+      "what_changed": [
+        "DIGIT will be issued on a platform operating within the Digital Securities Sandbox and settle on-chain via HSBC Orion or LSEG DSD; an interoperability link lets investors access it through either.",
+        "Bloomberg and Tradeweb plan to show pricing from the day of issuance and support end-of-day reference prices.",
+        "DIGIT will be listed and admitted to trading on the London Stock Exchange's main market. It is a short-dated pilot outside the main debt management programme."
+      ],
+      "who": "Gilt investors, dealers, custodians and tokenisation platform operators.",
+      "dates": "Announced 21 December 2026. Issuance is due by the end of Q1 2027; an investor event is planned early in 2027.",
+      "tracker": null,
+      "links": [
+        {
+          "label": "HM Treasury — Bloomberg, LSEG and Tradeweb to support trading in UK digital instrument (21 Dec 2026)",
+          "url": "https://www.gov.uk/government/news/bloomberg-lseg-and-tradeweb-to-support-trading-in-uk-digital-instrument",
+          "quality": "primary"
+        },
+        {
+          "label": "HM Treasury — Digital Gilt Instrument (DIGIT) collection",
+          "url": "https://www.gov.uk/government/collections/digital-gilt-instrument-digit",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-global-cpmi-brief-14-cbdc-tokenisation-survey",
+      "region": "global",
+      "date": "2026-12-18",
+      "added": "2026-12-24",
+      "authority": "BIS / CPMI",
+      "type": "Survey report",
+      "title": "CPMI publishes results of the 2025 BIS survey on tokenisation, retail CBDCs and crypto",
+      "summary": "CPMI Brief No 14 reports the 2025 BIS survey of 104 central banks. It finds central bank work shifting from retail CBDCs towards tokenised wholesale central bank money, alongside expanding stablecoin regulatory frameworks.",
+      "what_changed": [
+        "79% of respondents (82 central banks) were exploring tokenised wholesale central bank money, retail CBDCs or both.",
+        "Tokenised asset transactions have mostly settled in commercial bank deposits and central bank money; payment use of stablecoins remains limited.",
+        "Stablecoin regulatory frameworks continued to expand, and commercial banks were considering issuing stablecoins and/or tokenised deposits."
+      ],
+      "who": "Central banks, payment system operators and banks considering tokenised money.",
+      "dates": "Published 18 December 2026.",
+      "tracker": "bis-monetary",
+      "links": [
+        {
+          "label": "BIS — CPMI Brief No 14: results of the 2025 BIS survey on tokenisation, retail CBDCs and crypto (18 Dec 2026)",
+          "url": "https://www.bis.org/publications/cpmi-brief-14-setting-foundation---results-2025-bis-survey-tokenisation--retail-central-bank-digital",
+          "quality": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-global-bis-paper-179-stablecoin-regimes",
+      "region": "global",
+      "date": "2026-12-21",
+      "added": "2026-12-24",
+      "authority": "BIS",
+      "type": "Research paper",
+      "title": "BIS paper compares how US, EU and UK stablecoin reserve rules shift balance-sheet effects",
+      "summary": "BIS Paper No 179 traces how stablecoin issuance moves through the balance sheets of households, banks, dealers, money market funds, the treasury and the central bank under the US, EU and UK regimes. The authors argue that reserve-asset rules determine who absorbs stablecoin growth.",
+      "what_changed": [
+        "Under treasury-bill backing, issuance leaves the monetary base, government debt and total bank deposits unchanged; net pressure on the bill market depends on an 'offset ratio'.",
+        "Where stablecoins replace banknotes, the public sector loses interest income; backing with unremunerated central bank deposits removes that cost proportionately.",
+        "The authors argue that backing requirements are effectively macroeconomic choices, not only prudential ones. The views are the authors' and not necessarily those of the BIS."
+      ],
+      "who": "Policymakers and regulators designing stablecoin reserve requirements; stablecoin issuers and banks.",
+      "dates": "Published 21 December 2026.",
+      "tracker": "bis-monetary",
+      "links": [
+        {
+          "label": "BIS — Paper No 179: Stablecoin 101, a sectoral analysis across regulatory regimes (21 Dec 2026)",
+          "url": "https://bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes",
+          "quality": "primary"
+        }
+      ]
     }
   ],
   "upcoming": [
@@ -5908,6 +6159,26 @@
       "region": "us",
       "title": "Comments due on SEC broker-dealer crypto financial responsibility proposal",
       "tracker": "sec-crypto"
+    },
+    {
+      "date": "2027-01-03",
+      "region": "us",
+      "title": "119th Congress ends; CLARITY Act lapses unless enacted",
+      "tracker": "clarity"
+    },
+    {
+      "date": "2027-03-31",
+      "approx": true,
+      "region": "uk",
+      "title": "DIGIT digital gilt pilot to be issued (by end of Q1 2027)",
+      "tracker": null
+    },
+    {
+      "date": "2027-06-30",
+      "approx": true,
+      "region": "us",
+      "title": "FinCEN expects first AML/sanctions whistleblower award payouts (June 2027)",
+      "tracker": null
     }
   ]
 }
